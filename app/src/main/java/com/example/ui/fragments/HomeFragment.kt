@@ -13,7 +13,11 @@ import androidx.core.view.doOnLayout
 import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
+import com.adkit.AdKit
+import com.adkit.attach
 import com.example.R
+import com.example.ads.AdRemoteConfig
+import com.example.ads.Placements
 import com.example.calculation.HijriCalendarHelper
 import com.example.calculation.PrayerCalculator
 import com.example.databinding.FragmentHomeBinding
@@ -31,259 +35,336 @@ import java.util.Calendar
 
 class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::inflate) {
 
-  private val viewModel: SakinahViewModel by activityViewModels()
-  private var currentActivePrayerType: PrayerType? = null
+    private val viewModel: SakinahViewModel by activityViewModels()
+    private var currentActivePrayerType: PrayerType? = null
 
-  override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-    super.onViewCreated(view, savedInstanceState)
-    applyShimmerEffect(binding.btnOpenPremium)
-    setupClickListeners()
-    observeViewModel()
-  }
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        applyShimmerEffect(binding.btnOpenPremium)
+//        applyShimmerEffectOnTime(binding.pillHeroCountdown)
+        binding.adsFramelayout.attach(viewLifecycleOwner, Placements.dashboardBanner)
+        AdKit.interstitials.preload(Placements.mainInter)
+        setupClickListeners()
+        observeViewModel()
+    }
 
-  private fun applyShimmerEffect(view: View) {
+    private fun applyShimmerEffect(view: View) {
 
-    val shimmerDrawable = ShimmerDrawable()
+        val shimmerDrawable = ShimmerDrawable()
 
-    view.doOnLayout {
+        view.doOnLayout {
 
-      // IMPORTANT:
-      // Give the drawable the actual size of the view.
-      shimmerDrawable.setBounds(
-        0,
-        0,
-        view.width,
-        view.height
-      )
+            // IMPORTANT:
+            // Give the drawable the actual size of the view.
+            shimmerDrawable.setBounds(
+                0,
+                0,
+                view.width,
+                view.height
+            )
 
-      view.overlay.add(shimmerDrawable)
+            view.overlay.add(shimmerDrawable)
 
-      val animator = ValueAnimator.ofFloat(0f, 1f).apply {
+            val animator = ValueAnimator.ofFloat(0f, 1f).apply {
 
-        duration = 1600L
+                duration = 1600L
 
-        repeatCount = ValueAnimator.INFINITE
-        repeatMode = ValueAnimator.RESTART
+                repeatCount = ValueAnimator.INFINITE
+                repeatMode = ValueAnimator.RESTART
 
-        interpolator = LinearInterpolator()
+                interpolator = LinearInterpolator()
 
-        addUpdateListener { animation ->
+                addUpdateListener { animation ->
 
-          val progress = animation.animatedValue as Float
+                    val progress = animation.animatedValue as Float
 
-          shimmerDrawable.setProgress(progress)
-        }
-      }
-
-      animator.start()
-
-      view.addOnAttachStateChangeListener(
-        object : View.OnAttachStateChangeListener {
-
-          override fun onViewAttachedToWindow(v: View) {
-            if (!animator.isRunning) {
-              animator.start()
+                    shimmerDrawable.setProgress(progress)
+                }
             }
-          }
 
-          override fun onViewDetachedFromWindow(v: View) {
-            animator.cancel()
-            view.overlay.remove(shimmerDrawable)
-          }
+            animator.start()
+
+            view.addOnAttachStateChangeListener(
+                object : View.OnAttachStateChangeListener {
+
+                    override fun onViewAttachedToWindow(v: View) {
+                        if (!animator.isRunning) {
+                            animator.start()
+                        }
+                    }
+
+                    override fun onViewDetachedFromWindow(v: View) {
+                        animator.cancel()
+                        view.overlay.remove(shimmerDrawable)
+                    }
+                }
+            )
         }
-      )
-    }
-  }
-  private fun setupClickListeners() {
-    binding.layoutLocationSelector.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.citySelectFragment)
     }
 
-    parentFragmentManager.setFragmentResultListener(
-      CitySelectFragment.REQUEST_KEY_CITY_SELECTION,
-      viewLifecycleOwner
-    ) { _, _ ->
-      // Location update is already published to viewModel.uiState
-    }
+    private fun applyShimmerEffectOnTime(view: View) {
 
+        val shimmerDrawable = ShimmerDrawable()
 
+        view.doOnLayout {
 
+            // IMPORTANT:
+            // Give the drawable the actual size of the view.
+            shimmerDrawable.setBounds(
+                0,
+                0,
+                view.width,
+                view.height,
+            )
 
+            view.overlay.add(shimmerDrawable)
 
-    binding.btnOpenPremium.setOnClickListener {
-      startActivity(Intent(requireContext(), PremiumActivity::class.java))
-    }
+            val animator = ValueAnimator.ofFloat(0f, 1f).apply {
 
-    binding.btnOpenAppSettings.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.appSettingsFragment)
-    }
+                duration = 2600L
 
-    binding.btnHeroPrayerTimes.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.prayerSettingsFragment)
-    }
+                repeatCount = ValueAnimator.INFINITE
+                repeatMode = ValueAnimator.RESTART
 
+                interpolator = LinearInterpolator()
 
-    binding.cardUtilAllahNames.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.allahNamesFragment)
-    }
+                addUpdateListener { animation ->
 
-    binding.cardUtilTasbeeh.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.tasbeehFragment)
-    }
+                    val progress = animation.animatedValue as Float
 
-    binding.cardUtilQibla.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.qiblaFragment)
-    }
+                    shimmerDrawable.setProgress(progress)
+                }
+            }
 
-    binding.cardUtilDuas.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.duaCategoriesFragment)
-    }
+            animator.start()
 
-    binding.cardUtilLiveMakkah.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.liveMakkahFragment)
-    }
+            view.addOnAttachStateChangeListener(
+                object : View.OnAttachStateChangeListener {
 
-    binding.cardUtilLiveMadinah.setOnClickListener {
-      findNavController().navigateWithSlide(R.id.liveMadinahFragment)
-    }
+                    override fun onViewAttachedToWindow(v: View) {
+                        if (!animator.isRunning) {
+                            animator.start()
+                        }
+                    }
 
-  }
-
-  private fun observeViewModel() {
-    viewLifecycleOwner.lifecycleScope.launch {
-      viewModel.uiState.collectLatest { state ->
-        binding.tvLocationCity.text = "${state.selectedCity.name}, ${state.selectedCity.country}"
-        binding.tvLocationCountry.text = "${state.selectedCity.country} • Aladhan API"
-
-        val cal = Calendar.getInstance().apply {
-          set(Calendar.YEAR, state.selectedCalendarDateYear)
-          set(Calendar.MONTH, state.selectedCalendarDateMonth - 1)
-          set(Calendar.DAY_OF_MONTH, state.selectedCalendarDateDay)
+                    override fun onViewDetachedFromWindow(v: View) {
+                        animator.cancel()
+                        view.overlay.remove(shimmerDrawable)
+                    }
+                }
+            )
         }
-        val hijri = HijriCalendarHelper.getHijriDate(cal)
-        binding.tvHijriDate.text = hijri.formatted(state.selectedLanguage)
-        binding.tvGregorianDate.text = HijriCalendarHelper.formatGregorianDate(cal, state.selectedLanguage)
-
-        binding.tvCardTasbeehSubtitle.text = "Dhikr & Counter"
-        binding.tvCardQiblaSubtitle.text = "Compass to Kaaba"
-
-      }
     }
 
+    private fun setupClickListeners() {
+        binding.layoutLocationSelector.setOnClickListener {
+            findNavController().navigateWithSlide(R.id.citySelectFragment)
+        }
+
+        parentFragmentManager.setFragmentResultListener(
+            CitySelectFragment.REQUEST_KEY_CITY_SELECTION,
+            viewLifecycleOwner
+        ) { _, _ ->
+            // Location update is already published to viewModel.uiState
+        }
 
 
-    viewModel.isApiLoadingLiveData.observe(viewLifecycleOwner) { loading ->
-      binding.pbApiLoading.visibility = if (loading) View.VISIBLE else View.GONE
+
+
+
+        binding.btnOpenPremium.setOnClickListener {
+            startActivity(Intent(requireContext(), PremiumActivity::class.java))
+        }
+
+        binding.btnOpenAppSettings.setOnClickListener {
+            findNavController().navigateWithSlide(R.id.appSettingsFragment)
+        }
+
+        binding.btnHeroPrayerTimes.setOnClickListener {
+            navigateWithMainInter(R.id.prayerSettingsFragment)
+        }
+
+
+        binding.cardUtilAllahNames.setOnClickListener {
+            navigateWithMainInter(R.id.allahNamesFragment)
+        }
+
+        binding.cardUtilTasbeeh.setOnClickListener {
+            navigateWithMainInter(R.id.tasbeehFragment)
+        }
+
+        binding.cardUtilQibla.setOnClickListener {
+            navigateWithMainInter(R.id.qiblaFragment)
+        }
+
+        binding.cardUtilDuas.setOnClickListener {
+            navigateWithMainInter(R.id.duaCategoriesFragment)
+        }
+
+        binding.cardUtilLiveMakkah.setOnClickListener {
+            navigateWithMainInter(R.id.liveMakkahFragment)
+        }
+
+        binding.cardUtilLiveMadinah.setOnClickListener {
+            navigateWithMainInter(R.id.liveMadinahFragment)
+        }
+
     }
 
-    viewModel.scheduleLiveData.observe(viewLifecycleOwner) { schedule ->
-      renderSchedule(schedule)
+    private fun navigateWithMainInter(destinationId: Int) {
+        if (AdKit.config.flags.bool(AdRemoteConfig.IS_INTER_ENABLE, true)) {
+            AdKit.interstitials.showOnAction(requireActivity(), Placements.mainInter) {
+                if (isAdded) findNavController().navigateWithSlide(destinationId)
+            }
+        } else {
+            findNavController().navigateWithSlide(destinationId)
+        }
     }
-  }
 
-  private fun renderSchedule(schedule: PrayerCalculator.DailyPrayerSchedule) {
-    val current = schedule.currentPrayer
-    val next = schedule.nextPrayer
+    private fun observeViewModel() {
+        viewLifecycleOwner.lifecycleScope.launch {
+            viewModel.uiState.collectLatest { state ->
+                binding.tvLocationCity.text =
+                    "${state.selectedCity.name}, ${state.selectedCity.country}"
+                binding.tvLocationCountry.text = getString(R.string.aladhan_api_source, state.selectedCity.country)
 
-    val activePrayer = current ?: next
-    val isCurrent = current != null
-    currentActivePrayerType = if (isCurrent) activePrayer.type else null
+                val cal = Calendar.getInstance().apply {
+                    set(Calendar.YEAR, state.selectedCalendarDateYear)
+                    set(Calendar.MONTH, state.selectedCalendarDateMonth - 1)
+                    set(Calendar.DAY_OF_MONTH, state.selectedCalendarDateDay)
+                }
+                val hijri = HijriCalendarHelper.getHijriDate(cal)
+                binding.tvHijriDate.text = hijri.formatted(state.selectedLanguage)
+                binding.tvGregorianDate.text =
+                    HijriCalendarHelper.formatGregorianDate(cal, state.selectedLanguage)
 
-    binding.tvHeroLabel.text = if (isCurrent) {
-      "CURRENT PRAYER"
-    } else {
-      "UPCOMING PRAYER"
+                binding.tvCardTasbeehSubtitle.text = getString(R.string.tasbeeh_subtitle)
+                binding.tvCardQiblaSubtitle.text = getString(R.string.qibla_subtitle)
+
+            }
+        }
+
+
+
+        viewModel.isApiLoadingLiveData.observe(viewLifecycleOwner) { loading ->
+            binding.pbApiLoading.visibility = if (loading) View.VISIBLE else View.GONE
+        }
+
+        viewModel.scheduleLiveData.observe(viewLifecycleOwner) { schedule ->
+            renderSchedule(schedule)
+        }
     }
-    binding.dotHeroStatus.setBackgroundResource(
-      if (isCurrent) R.drawable.bg_dot_active else R.drawable.bg_dot_inactive
-    )
+
+    private fun renderSchedule(schedule: PrayerCalculator.DailyPrayerSchedule) {
+        val current = schedule.currentPrayer
+        val next = schedule.nextPrayer
+
+        val activePrayer = current ?: next
+        val isCurrent = current != null
+        currentActivePrayerType = if (isCurrent) activePrayer.type else null
+
+        binding.tvHeroLabel.text = if (isCurrent) {
+            getString(R.string.current_prayer)
+        } else {
+            getString(R.string.upcoming_prayer)
+        }
+        binding.dotHeroStatus.setBackgroundResource(
+            if (isCurrent) R.drawable.bg_dot_active else R.drawable.bg_dot_inactive
+        )
 
 //    binding.tvHeroArabic.text = activePrayer.type.arabicName
-    binding.tvHeroTime.text = activePrayer.type.name.lowercase().replaceFirstChar { it.uppercase() }
-    binding.tvHeroInterval.text = if (isCurrent) {
-      "Started ${activePrayer.timeFormatted}"
-    } else {
-      "Starts ${activePrayer.timeFormatted}"
-    }
-    binding.tvHeroIntervalEnd.text = "Ends ${activePrayer.endFormatted}"
+        binding.tvHeroTime.text = activePrayer.type.getName(requireContext())
+        binding.tvHeroInterval.text = if (isCurrent) {
+            getString(R.string.started_time_format, activePrayer.timeFormatted)
+        } else {
+            getString(R.string.starts_time_format, activePrayer.timeFormatted)
+        }
+        binding.tvHeroIntervalEnd.text = getString(R.string.ends_time_format, activePrayer.endFormatted)
 
-    val rawRemaining = activePrayer.remainingTimeFormatted
-    val cleanRemaining = rawRemaining
-      .replace("Ends in ", "")
-      .replace("In ", "")
-      .trim()
-    binding.tvHeroCountdown.text = if (cleanRemaining.isNotEmpty()) cleanRemaining else rawRemaining
-    binding.tvHeroCountdownLabel.text = "Remaining"
-
-
-    binding.tvSunriseTime.text = schedule.sunrise.timeFormatted
+        val rawRemaining = activePrayer.remainingTimeFormatted
+        val cleanRemaining = rawRemaining
+            .replace("Ends in ", "")
+            .replace("In ", "")
+            .trim()
+        binding.tvHeroCountdown.text =
+            if (cleanRemaining.isNotEmpty()) cleanRemaining else rawRemaining
+        binding.tvHeroCountdownLabel.text = getString(R.string.remaining)
 
 
-    updateHeroPrayerItems(schedule, current?.type)
-  }
 
-  private fun updateHeroPrayerItems(
-    schedule: PrayerCalculator.DailyPrayerSchedule,
-    currentPrayerType: PrayerType?
-  ) {
-    updatePrayerItem(
-      binding.layoutPrayerFajr,
-      binding.tvPrayerNameFajr,
-      binding.tvPrayerTimeFajr,binding.img1,
-      schedule.fajr,
-      currentPrayerType == PrayerType.FAJR
-    )
-    updatePrayerItem(
-      binding.layoutPrayerDhuhr,
-      binding.tvPrayerNameDhuhr,
-      binding.tvPrayerTimeDhuhr,binding.img2,
-      schedule.dhuhr,
-      currentPrayerType == PrayerType.DHUHR
-    )
-    updatePrayerItem(
-      binding.layoutPrayerAsr,
-      binding.tvPrayerNameAsr,
-      binding.tvPrayerTimeAsr,binding.img3,
-      schedule.asr,
-      currentPrayerType == PrayerType.ASR
-    )
-    updatePrayerItem(
-      binding.layoutPrayerMaghrib,
-      binding.tvPrayerNameMaghrib,
-      binding.tvPrayerTimeMaghrib,binding.img4,
-      schedule.maghrib,
-      currentPrayerType == PrayerType.MAGHRIB
-    )
-    updatePrayerItem(
-      binding.layoutPrayerIsha,
-      binding.tvPrayerNameIsha,
-      binding.tvPrayerTimeIsha,binding.img5,
-      schedule.isha,
-      currentPrayerType == PrayerType.ISHA
-    )
-  }
 
-  private fun updatePrayerItem(
-    container: View,
-    tvName: TextView,
-    tvTime: TextView,
-    dot: ImageView,
-    item: PrayerTimeItem,
-    isCurrent: Boolean
-  ) {
-    val context = container.context
-    tvTime.text = item.timeFormatted
-    if (isCurrent) {
-      container.setBackgroundResource(R.drawable.bg_hero_prayer_item_active)
-      tvName.setTextColor(ContextCompat.getColor(context, R.color.hero_pill_text))
-      tvTime.setTextColor(ContextCompat.getColor(context, R.color.text_primary))
-      dot.setImageResource(R.drawable.bg_prayer_line_active)
-    } else {
-      container.background = null
-      tvName.setTextColor(ContextCompat.getColor(context, R.color.text_secondary))
-      tvTime.setTextColor(ContextCompat.getColor(context, R.color.text_secondary))
-      dot.setImageResource(R.drawable.bg_prayer_line_inactive)
+        updateHeroPrayerItems(schedule, current?.type)
     }
 
-  }
+    private fun updateHeroPrayerItems(
+        schedule: PrayerCalculator.DailyPrayerSchedule,
+        currentPrayerType: PrayerType?
+    ) {
+        updatePrayerItem(
+            binding.layoutPrayerFajr,
+            binding.tvPrayerNameFajr,
+            binding.tvPrayerTimeFajr,
+            binding.img1,
+            schedule.fajr,
+            currentPrayerType == PrayerType.FAJR
+        )
+        updatePrayerItem(
+            binding.layoutPrayerDhuhr,
+            binding.tvPrayerNameDhuhr,
+            binding.tvPrayerTimeDhuhr,
+            binding.img2,
+            schedule.dhuhr,
+            currentPrayerType == PrayerType.DHUHR
+        )
+        updatePrayerItem(
+            binding.layoutPrayerAsr,
+            binding.tvPrayerNameAsr,
+            binding.tvPrayerTimeAsr,
+            binding.img3,
+            schedule.asr,
+            currentPrayerType == PrayerType.ASR
+        )
+        updatePrayerItem(
+            binding.layoutPrayerMaghrib,
+            binding.tvPrayerNameMaghrib,
+            binding.tvPrayerTimeMaghrib,
+            binding.img4,
+            schedule.maghrib,
+            currentPrayerType == PrayerType.MAGHRIB
+        )
+        updatePrayerItem(
+            binding.layoutPrayerIsha,
+            binding.tvPrayerNameIsha,
+            binding.tvPrayerTimeIsha,
+            binding.img5,
+            schedule.isha,
+            currentPrayerType == PrayerType.ISHA
+        )
+    }
+
+    private fun updatePrayerItem(
+        container: View,
+        tvName: TextView,
+        tvTime: TextView,
+        dot: com.example.waveview.WaveView,
+        item: PrayerTimeItem,
+        isCurrent: Boolean
+    ) {
+        val context = container.context
+        tvTime.text = item.timeFormatted
+        if (isCurrent) {
+            container.setBackgroundResource(R.drawable.bg_hero_prayer_item_active)
+            tvName.setTextColor(ContextCompat.getColor(context, R.color.hero_pill_text))
+            tvTime.setTextColor(ContextCompat.getColor(context, R.color.text_primary))
+            dot.setImageResource(R.drawable.bg_prayer_line_active)
+            dot.setWaveColor(ContextCompat.getColor(context, R.color.pro_badge_gold))
+            dot.startWaveAnimation()
+        } else {
+            container.background = null
+            tvName.setTextColor(ContextCompat.getColor(context, R.color.text_secondary))
+            tvTime.setTextColor(ContextCompat.getColor(context, R.color.text_secondary))
+            dot.setImageResource(R.drawable.bg_prayer_line_inactive)
+            dot.stopWaveAnimation()
+        }
+    }
 }

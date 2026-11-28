@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Sakinah</string>
+    <string name="app_name">Gebetszeiten &amp; Tasbeeh</string>
     <string name="sakinah_plus">Sakinah Plus</string>
 
     <!-- General / Navigation -->
@@ -94,12 +94,8 @@
     <string name="tasbeeh_mode">TASBIH-MODUS</string>
     <string name="tap_to_increment">Tippen Sie auf Perle, Taste oder Bildschirm zum Zählen</string>
 
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 
     <!-- Settings Screen Additional -->
-    <string name="sakinah_plus_vip">Sakinah Plus VIP</string>
-    <string name="sakinah_plus_vip_subtitle">Werbefrei, Adhan-Audio &amp; Widgets</string>
-    <string name="go_premium_arrow">Premium werden →</string>
     <string name="fiqh_val_default">Hanafi • Karatschi</string>
     <string name="prayer_notif_subtitle">Adhan-Audio, Vibrationen &amp; Zeitanpassungen</string>
     <string name="share_subtitle">Teilen Sie Frieden &amp; Ruhe mit Familie &amp; Freunden</string>
@@ -181,9 +177,15 @@
     <string name="official_broadcast">Offizielle 24/7 HD-Übertragung</string>
     <string name="live_badge_24_7">LIVE 24/7</string>
     <string name="watching_count">48,2 Tsd. Zuschauer</string>
+    <!-- Live Stream -->
+    <string name="live_makkah_arabic_title">بث مباشر من المسجد الحرام بمكة المكرمة</string>
+    <string name="live_madinah_arabic_title">بث مباشر من المسجد النبوي الشريف</string>
     <string name="masjid_al_haram">Masjid al-Haram, Mekka</string>
     <string name="saudi_quran_tv">Saudi Quran TV (قناة القرآن الكريم)</string>
-    <string name="makkah_stream_desc">Kontinuierliche 24/7 Live-Übertragung von Gebeten, Tawaf und Koranrezitationen aus der Kaaba.</string>
+    <string name="makkah_stream_desc">Kontinuierliche 24/7-Liveübertragung von Gebeten, Tawaf und Koranrezitationen aus der Heiligen Kaaba.</string>
+    <string name="masjid_nabawi">Al-Masjid an-Nabawi, Medina</string>
+    <string name="saudi_sunnah_tv">Saudi Sunnah TV (قناة السنة النبوية)</string>
+    <string name="madinah_stream_desc">Kontinuierliche 24/7-Liveübertragung von Gebeten, Rawdah-Besuchen und Rezitationen aus der Prophetenmoschee.</string>
     <string name="watch_stream_youtube">In Full HD auf YouTube ansehen ↗</string>
 
     <!-- Premium Screen Extra -->
@@ -216,5 +218,706 @@
     <string name="yearly_billed_desc">1,66 € / Monat jährlich abgerechnet</string>
     <string name="lifetime_sadaqah">Lebenslange Sadaqah Jariyah</string>
     <string name="lifetime_perpetual_desc">Dauerhafte Mitgliedschaft mit Einmalzahlung</string>
+
+    <string name="splash_disclaimer">Diese App kann Werbung enthalten.</string>
+    <string name="fajr">Fadschr</string>
+    <string name="dhuhr">Dhuhr</string>
+    <string name="asr">Asr</string>
+    <string name="maghrib">Maghrib</string>
+    <string name="isha">Ischa</string>
+    <string name="hanafi">Hanafi</string>
+    <string name="shafi_i_maliki_hanbali">Schafi&#8217;i, Maliki, Hanbali</string>
+    <string name="notification_mode">Benachrichtigungsmodus</string>
+    <string name="madhab_method">Madhab / Methode</string>
+    <string name="calculation_source">Berechnungsquelle</string>
+    <string name="method_format">Methode: %1$s</string>
+    <string name="madhab_format">Madhab: %1$s</string>
+    <string name="hanafi_asr_desc">Asr beginnt, wenn der Schatten doppelt so lang ist wie das Objekt</string>
+    <string name="karachi_method_desc">Verwendet in: Pakistan, Bangladesch, Indien, Afghanistan</string>
+    <string name="used_in_format">Verwendet in: %1$s</string>
+    <string name="masjid_al_haram_24_7">Masjid al-Haram • 24/7</string>
+    <string name="al_masjid_an_nabawi_24_7">Al-Masjid an-Nabawi • 24/7</string>
+    <string name="ends_time_format">Endet %1$s</string>
+    <string name="started_time_format">Begann %1$s</string>
+    <string name="starts_time_format">Beginnt %1$s</string>
+    <string name="aladhan_api_source">%1$s • Aladhan API</string>
+    <string name="watch_on_youtube">Auf YouTube ansehen</string>
+    <string name="full_hd_official_channel">Full HD • Offizieller Kanal</string>
+    <string name="streaming_live_from_format">Live-Streaming aus %1$s</string>
+    <string name="starts_caps">BEGINNT</string>
+    <string name="ends_caps">ENDET</string>
+    <string name="sunnah_guidance">Sunnah-Anleitung</string>
+    <string name="bearing_from_north_format">Richtung: %1$d° von Norden</string>
+    <string name="rotate_phone_format">Handy %1$s drehen (%2$d° zur Ausrichtung)</string>
+    <string name="choose_compass_style">Kompassstil wählen</string>
+    <string name="turn_left">Links</string>
+    <string name="turn_right">Rechts</string>
+    <string name="kaaba_caps">KAABA</string>
+    <string name="qibla_caps">QIBLA</string>
+    <string name="compass_classic_gold">Klassisches Gold</string>
+    <string name="compass_emerald_modern">Smaragd Modern</string>
+    <string name="compass_astrolabe">Islamisches Astrolab</string>
+    <string name="compass_kaaba_arrow">Kaaba Falken-Pfeil</string>
+    <string name="compass_night_celestial">Mitternacht Himmlisch</string>
+    <string name="tasbeeh_mode_plus">+ TASBEEH-MODUS</string>
+    <string name="quick_dhikr_switcher_plus">+ Schnell-Dhikr-Umschalter</string>
+    <string name="quick_dhikr_caps">SCHNELL-DHIKR</string>
+    <string name="tasbeeh_lap_target_format">Runde %1$d • Ziel %2$d</string>
+    <string name="tasbeeh_target_completed_format">MashaAllah! Ziel %1$d erreicht! Runde %2$d beginnt</string>
+    <string name="presets_count_format">%1$d Voreinstellungen</string>
+    <string name="counts_format">%1$d Zähler</string>
+    <string name="tap_bead_caps">PERLE TIPPEN</string>
+    <string name="zikr_list">Dhikr-Liste</string>
+    <string name="select_dhikr_to_count">Dhikr zum Zählen auswählen</string>
+    <string name="tap_center_balloon">MITTELBALLON TIPPEN</string>
+    <string name="total_sessions_done_format">Gesamte Sitzungen: %1$d</string>
+    <string name="tap_center_to_pop_next">Mitte tippen für nächsten</string>
+    <string name="floating_balloons">SCHWEBENDE BALLONS</string>
+    <string name="count_target_completed_format">%1$d / %2$d abgeschlossen</string>
+    <string name="count_caps">ZÄHLER</string>
+    <string name="of_target_format">VON %1$d</string>
+    <string name="style_seeds_title">Olivenholz-Perlenkette</string>
+    <string name="style_hand_title">Handklicker</string>
+    <string name="style_balloons_title">Schwebende Ballons</string>
+    <string name="style_minimal_title">Minimaler Zahler</string>
+    <string name="style_circular_title">Kreisring</string>
+    <string name="style_premium_title">Premium Dunkel</string>
+    <string name="dhikr_trans_subhanallah">Gepriesen sei Allah</string>
+    <string name="dhikr_trans_alhamdulillah">Lob sei Allah</string>
+    <string name="dhikr_trans_allahuakbar">Allah ist der Größte</string>
+    <string name="dhikr_trans_lailahaillallah">Es gibt keine Gottheit außer Allah</string>
+    <string name="dhikr_trans_astaghfirullah">Ich bitte Allah um Vergebung</string>
+    <string name="dhikr_trans_subhanallah_bihamdihi">Gepriesen sei Allah und aller Dank gehört Ihm</string>
+    <string name="dhikr_trans_hawqala">Es gibt keine Kraft und Macht außer durch Allah</string>
+    <string name="dhikr_trans_salawat">O Allah, sende Segen auf Muhammad</string>
+    <string name="dhikr_trans_subhanallahiladheem">Gepriesen sei Allah, der Gewaltige</string>
+    <string name="dhikr_trans_hasbunallah">Allah genügt uns, und Er ist der beste Verwalter</string>
+    <string name="dua_count_single">1 Dua</string>
+    <string name="duas_count_format">%1$d Duas</string>
+    <string name="dua_cat_morning_evening">Morgen &amp; Abend</string>
+    <string name="dua_cat_desc_morning_evening">Göttlicher Schutz, geistiges Licht und Dankbarkeit für Morgen und Abend.</string>
+    <string name="dua_cat_prayer">Gebet &amp; Nach dem Salah</string>
+    <string name="dua_cat_desc_prayer">Bittgebete in Sujood, Ruku, Tashahhud und Sunnah-Dhikr nach Fard-Gebeten.</string>
+    <string name="dua_cat_protection">Schutz &amp; Zuflucht</string>
+    <string name="dua_cat_desc_protection">Zuflucht vor dem bösen Blick, Neid, Shaytan und unsichtbarem Schaden.</string>
+    <string name="dua_cat_forgiveness">Vergebung &amp; Reue</string>
+    <string name="dua_cat_desc_forgiveness">Sayyid al-Istighfar und herzliche Bitten um göttliche Barmherzigkeit.</string>
+    <string name="dua_cat_anxiety">Angst &amp; Schwierigkeiten</string>
+    <string name="dua_cat_desc_anxiety">Seelenfrieden und Widerstandskraft gegen Trauer, Leid und Schulden.</string>
+    <string name="dua_cat_sleep">Schlaf &amp; Nacht</string>
+    <string name="dua_cat_desc_sleep">Aufwachen mit Lobpreis, schlafen in Frieden und Nachtschutz.</string>
+    <string name="dua_cat_travel">Reise &amp; Unterwegs</string>
+    <string name="dua_cat_desc_travel">Segen auf der Straße, beim Aufbruch und sichere Rückkehr.</string>
+    <string name="dua_cat_daily_life">Alltag &amp; Essen</string>
+    <string name="dua_cat_desc_daily_life">Eintreten des Hauses, vor und nach den Mahlzeiten und tägliche Gewohnheiten.</string>
+    <string name="dua_cat_quranic">Koranische Rabbana-Duas</string>
+    <string name="dua_cat_desc_quranic">Zeitlose Bittgebete, die Allah im Edlen Koran offenbart hat.</string>
+    <string name="dua_cat_health">Gesundheit &amp; Krankheit</string>
+    <string name="dua_cat_desc_health">Authentische Prophetische Ruqyah, Heilung von Krankheiten und Krankenbesuche.</string>
+    <string name="dua_cat_family">Eltern &amp; Familie</string>
+    <string name="dua_cat_desc_family">Mitgefühl für Eltern, rechtschaffene Ehepartner und gesegnete Nachkommen.</string>
+    <string name="dua_cat_guidance">Führung &amp; Istikhara</string>
+    <string name="dua_cat_desc_guidance">Göttliche Beratung für wichtige Entscheidungen und Festigkeit des Glaubens.</string>
+    <string name="listen_learn_reflect">Hören • Lernen • Nachdenken</string>
+    <string name="play_start_listening">Abspielen &amp; Zuhören</string>
+    <string name="spiritual_significance">SPIRITUELLE BEDEUTUNG</string>
+    <string name="name_number_format">NAME #%1$d</string>
+    <string name="search_by_name_or_meaning">Nach Name oder Bedeutung suchen...</string>
+    <string name="search_results_format">SUCHERGEBNISSE (%1$d)</string>
+    <string name="selected">Ausgewählt</string>
+    <string name="city_country_gmt_format">%1$s • GMT %2$s</string>
+    <string name="search_duas_hint">Duas oder Kategorien suchen...</string>
+    <string name="benefit_format">Nutzen: %1$s</string>
+    <string name="category_morning_evening">Morgen &amp; Abend</string>
+    <string name="category_morning_evening_desc">Tägliche Morgen- und Abendfestung des Gläubigen</string>
+    <string name="deen_premium">DEEN PREMIUM</string>
+    <string name="elevate_your">Erhebe deine</string>
+    <string name="daily_worship">Tägliche Andacht</string>
+    <string name="premium_hero_subtitle">Ununterbrochene Gebetszeiten und genaue Qibla</string>
+    <string name="feature_ad_free_exp">Werbefreie Erfahrung</string>
+    <string name="feature_ad_free_short">Werbefrei</string>
+    <string name="feature_fast_access">Blitzschneller Zugang</string>
+    <string name="feature_fast_access_short">Schnellzugang</string>
+    <string name="feature_no_ads_forever">Keine Werbung für immer 💎</string>
+    <string name="feature_instant_load_times">Sofortige Ladezeiten\n(immer)</string>
+    <string name="feature_faster_load_times">Schnellere Ladezeiten</string>
+    <string name="feature_early_access">Früher Zugang\nzu Funktionen</string>
+    <string name="feature_multi_device_sync">Multi-Gerät-Synchronisation</string>
+    <string name="one_month_payment">Monatszahlung</string>
+    <string name="one_time_payment_caps">Einmalige Zahlung</string>
+    <string name="lifetime_plan_title">Lebenslanger Plan</string>
+    <string name="per_once">/ einmalig</string>
+    <string name="recommended">EMPFOHLEN</string>
+    <string name="premium_disclaimer_monthly">Sie werden monatlich belastet. Das Abonnement verlängert sich automatisch. Sie können jederzeit kündigen.</string>
+    <string name="premium_disclaimer_renew">Sie werden einmalig belastet. Das Abonnement verlängert sich automatisch. Jederzeit kündbar.</string>
+    <string name="btn_select_yearly">JÄHRLICH WÄHLEN</string>
+    <string name="btn_go_lifetime">LEBENSLANG WÄHLEN</string>
+    <string name="onboarding_title_1_tag">GENAU &amp; LOKALISIERT</string>
+    <string name="onboarding_title_1">Gebetszeiten kennen</string>
+    <string name="onboarding_desc_1">Genauer täglicher Gebetskalender, präzise berechnet für Ihren Standort, Sonnenstand und Fiqh-Einstellungen.</string>
+    <string name="error_no_browser">Gerät hat keinen Browser</string>
+    <string name="rate_dialog_title">Bewerte unsere App</string>
+    <string name="rate_dialog_subtitle">Tippe auf die Sterne, um uns bei Google Play zu bewerten. Dein Feedback hilft uns zu verbessern!</string>
+    <string name="rate_dialog_btn_rate">Bewerten</string>    <string name="style_active">✓ Aktiv</string>
+    <string name="tap_style_to_preview">Tippe oben auf einen Stil zur Vorschau und dann auf Anwenden</string>
+    <string name="notif_mode_sound">Alarm / Ton</string>
+    <string name="notif_mode_vibrate">Vibrieren</string>
+    <string name="notif_mode_silent">Lautlos</string>
+    <string name="notif_mode_off">Aus</string>
+    <string name="tasbeeh_click_ring">Klingeln</string>
+    <string name="madhab_hanafi_sub">Schatten erreicht doppelte Objektlänge</string>
+    <string name="madhab_hanafi_desc">Asr beginnt später, wenn der Schatten eines Objekts doppelt so lang ist wie das Objekt plus Mittagsschatten.</string>
+    <string name="madhab_shafi_sub">Standardschatten erreicht Objektlänge</string>
+    <string name="madhab_shafi_desc">Asr beginnt früher, wenn der Schatten eines Objekts seiner Länge plus Mittagsschatten entspricht.</string>
+    <string name="calc_karachi_name">Universität für Islamische Wissenschaften, Karatschi</string>
+    <string name="calc_karachi_short">Karatschi</string>
+    <string name="calc_karachi_region">Pakistan, Indien, Bangladesch, Afghanistan</string>
+    <string name="calc_umm_al_qura_name">Umm-al-Qura-Universität, Mekka</string>
+    <string name="calc_umm_al_qura_short">Umm al-Qura</string>
+    <string name="calc_umm_al_qura_region">Saudi-Arabien, Arabische Halbinsel</string>
+    <string name="calc_mwl_name">Islamische Weltliga</string>
+    <string name="calc_mwl_short">MWL</string>
+    <string name="calc_mwl_region">Europa, Ferner Osten, Teile der USA</string>
+    <string name="calc_egypt_name">Ägyptische Vermessungsbehörde</string>
+    <string name="calc_egypt_short">Ägyptische Behörde</string>
+    <string name="calc_egypt_region">Ägypten, Afrika, Syrien, Libanon</string>
+    <string name="calc_isna_name">Islamic Society of North America</string>
+    <string name="calc_isna_short">ISNA</string>
+    <string name="calc_isna_region">Nordamerika (USA &amp; Kanada)</string>
+    <string name="calc_dubai_name">Golf / Dubai Awqaf</string>
+    <string name="calc_dubai_short">Dubai Awqaf</string>
+    <string name="calc_dubai_region">VAE, Golfstaaten</string>
+    <string name="notif_prayer_time_title">%1$s Gebetszeit (%2$s)</string>
+    <string name="notif_prayer_time_body">Es ist jetzt Zeit für das %1$s-Gebet in %2$s.</string>
+    <string name="onboarding_title_2">Allah gedenken / Tasbeeh</string>
+    <string name="onboarding_desc_2">Verrichten Sie Ihren täglichen Dhikr mit einem digitalen Tasbeeh-Zähler samt Voreinstellungen und Zielverfolgung.</string>
+    <string name="onboarding_title_2_tag">DIGITALER TASBEEH &amp; DHIKR</string>
+    <string name="onboarding_title_3">Qibla &amp; Führung</string>
+    <string name="onboarding_desc_3">Finden Sie die genaue Richtung zur Kaaba mit einem präzisen Kompass sowie täglichen Duas und islamischem Kalender.</string>
+    <string name="onboarding_title_3_tag">QIBLA-KOMPASS &amp; DUAS</string>
+    <string name="continuing_with_plan_format">Weiter mit %1$s...</string>
+    <string name="terms_toast_message">Nutzungsbedingungen: Werbefreier islamischer Begleiter.</string>
+    <string name="privacy_toast_message">Datenschutz: Wir respektieren Ihre Privatsphäre. Keine Datenweitergabe.</string>
+    <string name="added_to_favorites">Zu Favoriten hinzugefügt</string>
+    <string name="removed_from_favorites">Aus Favoriten entfernt</string>
+    <string name="reference_prefix">Quelle: </string>
+    <string name="share_supplication">Bittgebet teilen</string>
+
+    <!-- Dua Items Localized Strings -->
+
+    <!-- Morning Duas -->
+    <string name="dua_morning_praise_title">Morgenlob &amp; Herrschaft</string>
+    <string name="dua_morning_praise_trans">Wir sind in den Morgen eingetreten und die Herrschaft gehört Allah, und aller Dank gebührt Allah. Niemand hat das Recht, angebetet zu werden, außer Allah allein, ohne Teilhaber. Ihm gehört die Herrschaft und der Lobpreis, und Er hat Macht über alle Dinge. Mein Herr, ich bitte Dich um das Gute dieses Tages und das, was danach kommt, und ich suche Zuflucht bei Dir vor dem Bösen dieses Tages und dem, was danach kommt. Mein Herr, ich suche Zuflucht bei Dir vor Faulheit und den Beschwernissen des Alters. Mein Herr, ich suche Zuflucht bei Dir vor der Bestrafung im Feuer und der Bestrafung im Grab.</string>
+    <string name="dua_morning_praise_benefit">Verankert das Herz in Dankbarkeit, göttlicher Souveränität und vollständiger geistiger Zuflucht beim Anbruch des Morgens.</string>
+
+    <string name="dua_morning_bika_asbahna_title">Bekenntnis des Lebens und der Auferstehung</string>
+    <string name="dua_morning_bika_asbahna_trans">O Allah, durch Dich treten wir in den Morgen ein und durch Dich in den Abend; durch Dich leben wir und durch Dich sterben wir, und zu Dir ist die endgültige Auferstehung.</string>
+    <string name="dua_morning_bika_asbahna_benefit">Jeden Morgen rezitiert, um das bewusste Bewusstsein zu erneuern, dass Existenz, Lebensunterhalt und Wiederbelebung vollständig von Allah abhängen.</string>
+
+    <string name="dua_morning_afiyah_protection_title">Bittgebet um Wohlergehen &amp; Schutz von allen Seiten</string>
+    <string name="dua_morning_afiyah_protection_trans">O Allah, ich bitte Dich um Vergebung und Wohlergehen in dieser Welt und im Jenseits. O Allah, ich bitte Dich um Vergebung und Wohlergehen in meiner Religion, meinen weltlichen Angelegenheiten, meiner Familie und meinem Vermögen. O Allah, verbirg meine Fehler und beruhige meine Ängste. O Allah, schütze mich von vorn, von hinten, von rechts, von links und von oben; und ich suche Zuflucht in Deiner Größe davor, von unten verschluckt zu werden.</string>
+    <string name="dua_morning_afiyah_protection_benefit">Der Gesandte Allahs (Friede und Segen Allahs auf ihm) ließ diesen umfassenden Sechsrichtungsschutz jeden Morgen und Abend niemals aus.</string>
+
+    <string name="dua_morning_contentment_title">Zufriedenheit mit Allah, dem Islam und dem Propheten</string>
+    <string name="dua_morning_contentment_trans">Ich bin zufrieden mit Allah als meinem Herrn, mit dem Islam als meiner Religion und mit Muhammad (Friede und Segen Allahs auf ihm) als meinem Propheten.</string>
+    <string name="dua_morning_contentment_benefit">Wer dies dreimal jeden Morgen und Abend rezitiert, dem ist es eine Pflicht Allahs, ihn am Tag der Auferstehung zufriedenzustellen.</string>
+
+    <string name="dua_morning_ya_hayyu_title">Flehen an den Ewig-Lebenden um vollständige Führung</string>
+    <string name="dua_morning_ya_hayyu_trans">O Ewig-Lebender, o Sich-Selbst-Erhaltender, durch Deine Barmherzigkeit suche ich Hilfe. Richte für mich alle meine Angelegenheiten und lass mich nicht einmal für den Wimpernschlag eines Auges mir selbst überlassen.</string>
+    <string name="dua_morning_ya_hayyu_benefit">Lindert das Gefühl der Hilflosigkeit und gewährleistet göttliche Fürsorge über den psychologischen und geistigen Zustand des Menschen.</string>
+
+    <string name="dua_morning_hasbiyallah_title">Allah als Genüge (Hasbiyallahu)</string>
+    <string name="dua_morning_hasbiyallah_trans">Allah genügt mir; niemand hat das Recht angebetet zu werden außer Ihm. Auf Ihn vertraue ich, und Er ist der Herr des erhabenen Thrones.</string>
+    <string name="dua_morning_hasbiyallah_benefit">Wer dies siebenmal morgens und abends rezitiert, dem wird Allah in allem, was ihn betrifft, genügen.</string>
+
+    <string name="dua_morning_bismillahil_ladhi_title">Vollständiger Schild gegen Unheil</string>
+    <string name="dua_morning_bismillahil_ladhi_trans">Im Namen Allahs, durch dessen Namen nichts auf der Erde noch im Himmel schaden kann, und Er ist der Allhörende, der Allwissende.</string>
+    <string name="dua_morning_bismillahil_ladhi_benefit">Dreimal morgens und abends rezitiert; kein plötzliches Unglück oder Giftschaden wird den Diener treffen.</string>
+
+    <string name="dua_morning_sayyid_istighfar_entry_title">Sayyid al-Istighfar am Morgen</string>
+    <string name="dua_morning_sayyid_istighfar_entry_trans">O Allah, Du bist mein Herr, niemand hat das Recht angebetet zu werden außer Dir. Du hast mich erschaffen und ich bin Dein Diener, und ich halte so gut ich kann an Deinem Bund und Deiner Verheißung fest. Ich suche Zuflucht bei Dir vor dem Bösen dessen, was ich getan habe. Ich anerkenne Deine Gunst mir gegenüber, und ich anerkenne meine Sünde; vergib mir also, denn niemand vergibt Sünden außer Dir.</string>
+    <string name="dua_morning_sayyid_istighfar_entry_benefit">Wer dies mit Überzeugung am Morgen rezitiert und an jenem Tag stirbt, gelangt ins Paradies.</string>
+
+    <!-- Prayer Duas -->
+    <string name="dua_prayer_istiftah_title">Eröffnungsdua des Salah (Du\'a al-Istiftah)</string>
+    <string name="dua_prayer_istiftah_trans">Preis sei Dir, o Allah, und Lobpreis. Gesegnet ist Dein Name und erhaben ist Deine Majestät, und es gibt keinen, der die Anbetung verdient, außer Dir.</string>
+    <string name="dua_prayer_istiftah_benefit">Nach dem Eröffnungs-Takbeer und vor der Rezitation der Sure Al-Fatiha in Pflicht- und freiwilligen Gebeten rezitiert.</string>
+
+    <string name="dua_prayer_ruku_title">Bittgebet im Ruku (Verbeugung)</string>
+    <string name="dua_prayer_ruku_trans">Gepriesen sei mein Herr, der Allmächtige.</string>
+    <string name="dua_prayer_ruku_benefit">Dreimal (oder öfter) rezitiert während der tiefen Verbeugung in ehrfürchtiger Unterwerfung vor Allahs Größe.</string>
+
+    <string name="dua_prayer_rising_ruku_title">Lobpreis beim Aufstehen aus der Verbeugung</string>
+    <string name="dua_prayer_rising_ruku_trans">Unser Herr, Dir gebührt aller Dank, ein reicher, schöner und gesegneter Dank.</string>
+    <string name="dua_prayer_rising_ruku_benefit">Der Prophet (Friede und Segen Allahs auf ihm) sah über dreißig Engel, die darum wetteiferten, diesen herrlichen Lobpreis als Erste aufzuschreiben.</string>
+
+    <string name="dua_prayer_sujood_title">Bittgebet im Sujood (Niederwerfung)</string>
+    <string name="dua_prayer_sujood_trans">Gepriesen sei mein Herr, der Allerhöchste.</string>
+    <string name="dua_prayer_sujood_benefit">Dreimal (oder öfter) in der Niederwerfung rezitiert – der nächste Moment, den ein Diener je seinem Schöpfer sein kann.</string>
+
+    <string name="dua_prayer_sujood_forgiveness_title">Bittgebet um vollständige Vergebung im Sujood</string>
+    <string name="dua_prayer_sujood_forgiveness_trans">O Allah, vergib mir alle meine Sünden: die kleinen und die großen, die früheren und die letzten, die offenen und die verborgenen.</string>
+    <string name="dua_prayer_sujood_forgiveness_benefit">Ein umfassendes prophetisches Bittgebet in der Niederwerfung, das jede Kategorie von Vergehen reinigt.</string>
+
+    <string name="dua_prayer_between_sujood_title">Dua zwischen den zwei Niederwerfungen (Jalsah)</string>
+    <string name="dua_prayer_between_sujood_trans">Mein Herr, vergib mir; mein Herr, vergib mir. O Allah, vergib mir, erbarme Dich meiner, gewähre mir Wohlergehen, leite mich und versorge mich.</string>
+    <string name="dua_prayer_between_sujood_benefit">Umfasst geistliche Vergebung, körperliches Wohlergehen, göttliche Führung und rechtmäßigen Lebensunterhalt.</string>
+
+    <string name="dua_prayer_before_tasleem_title">Schutz vor vier Übeln vor dem Tasleem</string>
+    <string name="dua_prayer_before_tasleem_trans">O Allah, ich suche Zuflucht bei Dir vor der Bestrafung der Hölle, vor der Bestrafung im Grab, vor den Versuchungen des Lebens und des Todes und vor der bösen Versuchung des falschen Messias (Dajjal).</string>
+    <string name="dua_prayer_before_tasleem_benefit">Der Prophet (Friede und Segen Allahs auf ihm) empfahl nachdrücklich, dies nach dem letzten Tashahhud vor dem Abschluss des Gebets zu rezitieren.</string>
+
+    <string name="dua_prayer_after_tasleem_title">Bittgebet unmittelbar nach dem Tasleem</string>
+    <string name="dua_prayer_after_tasleem_trans">Ich bitte Allah um Vergebung (dreimal). O Allah, Du bist der Friede und von Dir kommt der Friede. Gesegnet bist Du, o Herr der Erhabenheit und Ehrwürdigkeit.</string>
+    <string name="dua_prayer_after_tasleem_benefit">Der erste Sunnah-Dhikr, der nach jedem Pflichtgebet gesprochen wird.</string>
+
+    <string name="dua_prayer_muadh_dhikr_title">Bittgebet um Hilfe beim Gottesdienst (Mu\'adh)</string>
+    <string name="dua_prayer_muadh_dhikr_trans">O Allah, hilf mir, Dich zu gedenken, Dir Dankbarkeit zu erweisen und Dich auf bestmögliche Weise anzubeten.</string>
+    <string name="dua_prayer_muadh_dhikr_benefit">Der Prophet (Friede und Segen Allahs auf ihm) hielt die Hand von Mu\'adh ibn Dschabal mit Zuneigung und riet ihm, dieses Bittgebet nach jedem Gebet niemals auszulassen.</string>
+
+    <!-- Protection Duas -->
+    <string name="dua_protection_ayat_kursi_title">Ayat al-Kursi (Der Thronvers)</string>
+    <string name="dua_protection_ayat_kursi_trans">Allah! Niemand hat das Recht angebetet zu werden außer Ihm, dem Ewig-Lebenden, dem Sich-Selbst-Erhaltenden. Weder Schlummer noch Schlaf überkommen Ihn. Ihm gehört alles, was in den Himmeln und auf der Erde ist. Wer kann bei Ihm Fürsprache einlegen außer mit Seiner Erlaubnis? Er weiß, was vor ihnen und was nach ihnen ist, und sie erfassen nichts von Seinem Wissen, außer was Er will. Sein Kursi erstreckt sich über die Himmel und die Erde, und ihre Erhaltung ermüdet Ihn nicht. Und Er ist der Allerhöchste, der Allergrößte.</string>
+    <string name="dua_protection_ayat_kursi_benefit">Der größte Vers im Koran. Wer ihn nach jedem Gebet rezitiert, steht zwischen ihm und dem Paradies nichts außer dem Tod.</string>
+
+    <string name="dua_protection_evil_eye_children_title">Zuflucht vor dem bösen Blick und Dämonen</string>
+    <string name="dua_protection_evil_eye_children_trans">Ich suche Zuflucht in den vollkommenen Worten Allahs vor jedem Teufel und giftigen Kriechtier sowie vor jedem neidischen, schädlichen Blick.</string>
+    <string name="dua_protection_evil_eye_children_benefit">Das Bittgebet, das Prophet Ibrahim über Ishaq und Isma\'il rezitierte, und das der Prophet Muhammad (Friede und Segen Allahs auf ihm) über Al-Hasan und Al-Husain rezitierte.</string>
+
+    <string name="dua_protection_three_times_title">Schutz im Namen Allahs</string>
+    <string name="dua_protection_three_times_trans">Im Namen Allahs, durch dessen Namen nichts auf der Erde noch im Himmel schaden kann, und Er ist der Allhörende, der Allwissende.</string>
+    <string name="dua_protection_three_times_benefit">Schützt den Gläubigen vollständig vor Schaden, Giftstoffen und unerwarteten Unglücken, wenn es dreimal rezitiert wird.</string>
+
+    <string name="dua_protection_words_of_allah_title">Zuflucht in den vollkommenen Worten Allahs</string>
+    <string name="dua_protection_words_of_allah_trans">Ich suche Zuflucht in den vollkommenen Worten Allahs vor dem Bösen dessen, was Er erschaffen hat.</string>
+    <string name="dua_protection_words_of_allah_benefit">Wer an einer Unterkunft haltmacht und dies rezitiert, dem wird nichts schaden, bis er diesen Ort verlässt.</string>
+
+    <string name="dua_protection_leaving_home_title">Dua beim Verlassen des Hauses</string>
+    <string name="dua_protection_leaving_home_trans">Im Namen Allahs, ich vertraue auf Allah; es gibt keine Kraft und keine Macht außer durch Allah.</string>
+    <string name="dua_protection_leaving_home_benefit">Die Engel sagen zum Gläubigen: „Du wurdest geleitet, verteidigt und beschützt", und Satan weicht von seinem Weg zurück.</string>
+
+    <string name="dua_protection_evil_companions_title">Zuflucht vor verderblichen Nachbarn und treulosen Freunden</string>
+    <string name="dua_protection_evil_companions_trans">O Allah, ich suche Zuflucht bei Dir vor einem bösen Nachbarn, vor einem Gefährten, der mein Haar vor dem Alter ergrauen lässt, vor einem Kind, das zu meinem Meister wird, vor Reichtum, der mir zur Qual wird, und vor einem betrügerischen Freund, dessen Augen mich beobachten und dessen Herz mich überwacht: sieht er etwas Gutes, verbirgt er es, und sieht er etwas Schlechtes, verbreitet er es.</string>
+    <string name="dua_protection_evil_companions_benefit">Schützt vor giftigen sozialen Beziehungen, Verleumdung, häuslicher Qual und treulosem Umgang.</string>
+
+    <!-- Forgiveness Duas -->
+    <string name="dua_sayyid_istighfar_title">Sayyid al-Istighfar (Die Herrin der Vergebungsbitten)</string>
+    <string name="dua_sayyid_istighfar_trans">O Allah, Du bist mein Herr, niemand hat das Recht angebetet zu werden außer Dir. Du hast mich erschaffen und ich bin Dein Diener, und ich halte so gut ich kann an Deinem Bund und Deiner Verheißung fest. Ich suche Zuflucht bei Dir vor dem Bösen dessen, was ich getan habe. Ich anerkenne Deine Gunst mir gegenüber, und ich anerkenne meine Sünde; vergib mir also, denn niemand vergibt Sünden außer Dir.</string>
+    <string name="dua_sayyid_istighfar_benefit">Die erhabenste Form der Reue. Garantiert das Paradies für jeden, der es mit aufrichtiger Überzeugung rezitiert.</string>
+
+    <string name="dua_forgiveness_yunus_title">Dua des Propheten Yunus (Dhun-Nun) im Wal</string>
+    <string name="dua_forgiveness_yunus_trans">Es gibt keinen, der die Anbetung verdient, außer Dir; gepriesen seist Du! Wahrlich, ich gehörte zu den Ungerechten.</string>
+    <string name="dua_forgiveness_yunus_benefit">Kein Gläubiger ruft Allah jemals mit diesem Bittgebet in einer Schwierigkeit oder Not an, außer dass Allah ihn erleichtert.</string>
+
+    <string name="dua_forgiveness_adam_hawwa_title">Dua von Adam &amp; Hawwa um aufrichtige Reue</string>
+    <string name="dua_forgiveness_adam_hawwa_trans">Unser Herr! Wir haben uns selbst Unrecht getan. Wenn Du uns nicht vergibst und Dich unser nicht erbarmst, werden wir gewiss zu den Verlierern gehören.</string>
+    <string name="dua_forgiveness_adam_hawwa_benefit">Die grundlegenden Worte der Reue, die Allah Adam und Hawwa lehrte, als sie Seine Vergebung suchten.</string>
+
+    <string name="dua_forgiveness_abu_bakr_title">Bittgebet, das Abu Bakr as-Siddiq gelehrt wurde</string>
+    <string name="dua_forgiveness_abu_bakr_trans">O Allah, ich habe meiner Seele schweres Unrecht zugefügt, und niemand kann Sünden vergeben außer Dir. Gewähre mir daher Vergebung von Dir, und erbarme Dich meiner; wahrlich Du bist der Oft-Vergebende, der Barmherzigste.</string>
+    <string name="dua_forgiveness_abu_bakr_benefit">Direkt vom Gesandten Allahs (Friede und Segen Allahs auf ihm) an Abu Bakr gelehrt, um es in seinen Gebeten zu rezitieren.</string>
+
+    <string name="dua_forgiveness_general_cleansing_title">Istighfar zur vollständigen Tilgung vergangener Sünden</string>
+    <string name="dua_forgiveness_general_cleansing_trans">Ich bitte Allah den Allmächtigen um Vergebung, außer dem es keine Gottheit gibt, den Ewig-Lebenden, den Sich-Selbst-Erhaltenden, und ich wende mich in Reue an Ihn.</string>
+    <string name="dua_forgiveness_general_cleansing_benefit">Wer dies rezitiert, dem werden die Sünden vergeben, selbst wenn er vor einer vorrückenden Armee geflohen wäre.</string>
+
+    <string name="dua_forgiveness_kaffaratul_majlis_title">Sühne für Vergehen in Versammlungen (Kaffaratul-Majlis)</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_trans">Preis sei Dir, o Allah, und Lobpreis. Ich bezeuge, dass es keine Gottheit gibt, die die Anbetung verdient, außer Dir. Ich bitte Dich um Vergebung und wende mich in Reue an Dich.</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_benefit">Sühnt jedes unnütze Wort, jeden Fehler oder jedes leere Gespräch, das bei einer Sitzung oder Versammlung vorkam.</string>
+
+    <!-- Anxiety Duas -->
+    <string name="dua_anxiety_relief_title">Dua zur Linderung von Sorge, Faulheit &amp; Schulden</string>
+    <string name="dua_anxiety_relief_trans">O Allah, ich suche Zuflucht bei Dir vor Angst und Trauer, vor Unfähigkeit und Faulheit, vor Feigheit und Geiz, vor der Last der Schulden und davor, von Menschen überwältigt zu werden.</string>
+    <string name="dua_anxiety_relief_benefit">Umfassendes Bittgebet für seelische Ruhe, Produktivität, finanzielle Freiheit und Würde.</string>
+
+    <string name="dua_anxiety_karb_title">Dua in schwerer Not (Du\'a al-Karb)</string>
+    <string name="dua_anxiety_karb_trans">Es gibt keine Gottheit, die die Anbetung verdient, außer Allah, dem Gewaltigen, dem Sanftmütigen. Niemand hat das Recht angebetet zu werden außer Allah, dem Herrn des erhabenen Thrones. Niemand hat das Recht angebetet zu werden außer Allah, dem Herrn der Himmel und dem Herrn der Erde und dem Herrn des edlen Thrones.</string>
+    <string name="dua_anxiety_karb_benefit">Vom Propheten (Friede und Segen Allahs auf ihm) rezitiert, wann immer ihn intensive seelische Not oder eine Krise befiel.</string>
+
+    <string name="dua_anxiety_making_hard_easy_title">Bittgebet, wenn etwas schwierig wird</string>
+    <string name="dua_anxiety_making_hard_easy_trans">O Allah, nichts ist leicht außer dem, was Du leicht machst, und Du machst die Schwierigkeit leicht, wenn Du willst.</string>
+    <string name="dua_anxiety_making_hard_easy_benefit">Vor schwierigen Prüfungen, komplizierten Aufgaben, harten Vorstellungsgesprächen und komplexen Hindernissen rezitiert.</string>
+
+    <string name="dua_anxiety_debt_settlement_title">Bittgebet um Befreiung von Schulden</string>
+    <string name="dua_anxiety_debt_settlement_trans">O Allah, genüge mir mit dem, was erlaubt ist, gegenüber dem, was verboten ist, und bereichere mich durch Deine Gnade, sodass ich niemanden außer Dir brauche.</string>
+    <string name="dua_anxiety_debt_settlement_benefit">Ali (möge Allah mit ihm zufrieden sein) sagte: „Selbst wenn deine Schulden so groß wie der Berg Seer wären, würde Allah sie in deinem Namen begleichen."</string>
+
+    <string name="dua_anxiety_rahmataka_arju_title">Flehen um göttliche Barmherzigkeit in allen Angelegenheiten</string>
+    <string name="dua_anxiety_rahmataka_arju_trans">O Allah, ich erhoffe Deine Barmherzigkeit; lass mich daher nicht einmal für den Wimpernschlag eines Auges mir selbst überlassen. Richte für mich alle meine Angelegenheiten; es gibt keine Gottheit, die die Anbetung verdient, außer Dir.</string>
+    <string name="dua_anxiety_rahmataka_arju_benefit">Das Bittgebet des Bedrängten; schützt das Herz vor Hilflosigkeit, Verzweiflung und Depression.</string>
+
+    <string name="dua_anxiety_in_affliction_title">Bittgebet beim Hören beunruhigender Nachrichten oder bei Verlust</string>
+    <string name="dua_anxiety_in_affliction_trans">Wahrlich, wir gehören Allah und wahrlich zu Ihm kehren wir zurück. O Allah, belohne mich in meiner Prüfung und gewähre mir als Ersatz etwas Besseres.</string>
+    <string name="dua_anxiety_in_affliction_benefit">Umm Salamah rezitierte dies beim Tod von Abu Salamah, und Allah schenkte ihr den Propheten Muhammad (Friede und Segen Allahs auf ihm) als Ehemann.</string>
+
+    <!-- Sleep Duas -->
+    <string name="dua_sleep_dua_title">Dua beim Zubettgehen</string>
+    <string name="dua_sleep_dua_trans">In Deinem Namen, o Allah, sterbe ich und lebe ich.</string>
+    <string name="dua_sleep_dua_benefit">Vertraut die Seele Allah an, bevor man in den Schlummer fällt, der der kleine Tod ist.</string>
+
+    <string name="dua_sleep_side_dusting_title">Dua beim Legen auf die rechte Seite</string>
+    <string name="dua_sleep_side_dusting_trans">In Deinem Namen, mein Herr, lege ich meine Seite nieder und in Deinem Namen erhebe ich sie wieder. Wenn Du meine Seele nimmst, erbarme Dich ihrer, und wenn Du sie zurückschickst, beschütze sie, wie Du Deine rechtschaffenen Diener beschützt.</string>
+    <string name="dua_sleep_side_dusting_benefit">Das Sunnah-Gebet beim dreimaligen Ausschütteln der Matratze, bevor man sich auf die rechte Seite legt.</string>
+
+    <string name="dua_sleep_fitrah_surrender_title">Vollständige Hingabe der Seele (Dua auf der Fitra)</string>
+    <string name="dua_sleep_fitrah_surrender_trans">O Allah, ich habe meine Seele Dir übergeben, meine Angelegenheiten Dir anvertraut, mein Gesicht Dir zugewandt und meinen Rücken auf Dich gestützt, aus Sehnsucht und Ehrfurcht vor Dir. Es gibt keine Zuflucht und kein Entkommen vor Dir außer zu Dir. Ich glaube an Dein Buch, das Du offenbart hast, und an Deinen Propheten, den Du gesandt hast.</string>
+    <string name="dua_sleep_fitrah_surrender_benefit">Der Prophet (Friede und Segen Allahs auf ihm) wies an, dass dies die letzten Worte vor dem Schlaf sein sollen; wer in jener Nacht stirbt, stirbt im reinen Glauben.</string>
+
+    <string name="dua_sleep_waking_up_title">Bittgebet beim Aufwachen</string>
+    <string name="dua_sleep_waking_up_trans">Aller Dank gebührt Allah, Der uns nach dem Tod wieder zum Leben erweckt hat, und zu Ihm ist die endgültige Auferstehung.</string>
+    <string name="dua_sleep_waking_up_benefit">Der erste bewusste Atemzug der Dankbarkeit beim Begrüßen eines neuen Lebenstages und der Möglichkeit zu guten Taten.</string>
+
+    <string name="dua_sleep_turning_restless_title">Bittgebet beim Umdrehen oder unruhigem Aufwachen</string>
+    <string name="dua_sleep_turning_restless_trans">Es gibt keine Gottheit, die die Anbetung verdient, außer Allah, dem Einen, dem Allbezwingenden, dem Herrn der Himmel und der Erde und allem, was zwischen ihnen ist, dem Mächtigen, dem ewig Vergebenden.</string>
+    <string name="dua_sleep_turning_restless_benefit">Vom Propheten (Friede und Segen Allahs auf ihm) rezitiert, wann immer er aufwachte und sich in der Nacht umdrehte.</string>
+
+    <!-- Travel Duas -->
+    <string name="dua_travel_dua_title">Dua für eine Reise (Besteigen eines Fahrzeugs)</string>
+    <string name="dua_travel_dua_trans">Gepriesen sei Der, Der uns dies unterworfen hat, obwohl wir nicht in der Lage gewesen wären, es selbst zu bändigen, und zu unserem Herrn kehren wir gewiss zurück.</string>
+    <string name="dua_travel_dua_benefit">Rezitiert beim Einsteigen in jedes Fahrzeug, Auto, Flugzeug, Zug oder Schiff für eine Reise.</string>
+
+    <string name="dua_travel_complete_journey_title">Vollständiges Reisebittgebet um Schutz</string>
+    <string name="dua_travel_complete_journey_trans">O Allah, wir bitten Dich auf dieser Reise um Rechtschaffenheit, Gottesfurcht und Taten, die Dir gefallen. O Allah, erleichtere uns diese Reise und verringere ihre Entfernung. O Allah, Du bist der Reisegefährte und der Hüter der Familie. O Allah, ich suche Zuflucht bei Dir vor den Beschwerden der Reise, traurigen Anblicken und einer schlechten Rückkehr bezüglich Besitz und Familie.</string>
+    <string name="dua_travel_complete_journey_benefit">Hüllt den Reisenden, das Fahrzeug, das Gepäck und die zurückgebliebenen Lieben in göttlichen Schutz.</string>
+
+    <string name="dua_travel_entrusting_resident_title">Dua des Reisenden für die Zurückbleibenden</string>
+    <string name="dua_travel_entrusting_resident_trans">Ich vertraue dich Allah an, Dessen Anvertrautes niemals verloren geht.</string>
+    <string name="dua_travel_entrusting_resident_benefit">Was der Obhut des Allmächtigen anvertraut wird, ist vor Vernichtung und Schaden bewahrt.</string>
+
+    <string name="dua_travel_return_home_title">Bittgebet bei sicherer Rückkehr von der Reise</string>
+    <string name="dua_travel_return_home_trans">Wir kehren zurück, reuevoll, anbetend und unseren Herrn lobpreisend.</string>
+    <string name="dua_travel_return_home_benefit">Nach sicherer Rückkehr in die Heimatstadt oder das Zuhause nach einer Reise rezitiert.</string>
+
+    <string name="dua_travel_entering_town_title">Dua beim Eintreten in eine neue Stadt oder ein neues Ziel</string>
+    <string name="dua_travel_entering_town_trans">O Allah, Herr der sieben Himmel und was sie überschatten, Herr der sieben Erden und was sie tragen, Herr der Teufel und wen sie in die Irre führen, und Herr der Winde und was sie verstreuen: Ich bitte Dich um das Gute dieser Stadt, das Gute ihrer Bewohner und das Gute, was sich in ihr befindet; und ich suche Zuflucht bei Dir vor ihrem Bösen, dem Bösen ihrer Bewohner und dem Bösen, was sich in ihr befindet.</string>
+    <string name="dua_travel_entering_town_benefit">Schützt den Reisenden vor fremden Krankheiten, unehrlichen Einwohnern und Missgeschicken am neuen Bestimmungsort.</string>
+
+    <!-- Food Duas -->
+    <string name="dua_food_before_eating_title">Dua vor dem Essen &amp; Trinken</string>
+    <string name="dua_food_before_eating_trans">Im Namen Allahs. O Allah, segne für uns, was Du uns beschert hast, und bewahre uns vor der Bestrafung des Feuers.</string>
+    <string name="dua_food_before_eating_benefit">Ruft Barakah (Segen) auf das Essen herab, nährt den Körper und hält den Teufel davon ab, an der Mahlzeit teilzunehmen.</string>
+
+    <string name="dua_food_forgot_bismillah_title">Wenn man die Bismillah am Anfang der Mahlzeit vergessen hat</string>
+    <string name="dua_food_forgot_bismillah_trans">Im Namen Allahs, an seinem Anfang und an seinem Ende.</string>
+    <string name="dua_food_forgot_bismillah_benefit">Stellt den göttlichen Segen der Mahlzeit wieder her, selbst wenn es erst auf halbem Weg beim Essen bemerkt wird.</string>
+
+    <string name="dua_food_after_eating_title">Dua nach dem Beenden einer Mahlzeit (vergangene Sünden vergeben)</string>
+    <string name="dua_food_after_eating_trans">Aller Dank gebührt Allah, Der mich gespeist und mir dies ohne jede Kraft oder Stärke meinerseits beschert hat.</string>
+    <string name="dua_food_after_eating_benefit">Der Prophet (Friede und Segen Allahs auf ihm) sagte, wer dies nach dem Essen rezitiert, dem werden seine vergangenen kleinen Sünden vergeben.</string>
+
+    <!-- Daily Life Duas -->
+    <string name="dua_daily_washroom_enter_title">Dua vor dem Betreten der Toilette</string>
+    <string name="dua_daily_washroom_enter_trans">Im Namen Allahs. O Allah, ich suche Zuflucht bei Dir vor unreinen männlichen und weiblichen Dämonen.</string>
+    <string name="dua_daily_washroom_enter_benefit">Errichtet einen geistlichen Schleier zwischen menschlicher Schamhaftigkeit und dem Blick unsichtbarer Dschinn.</string>
+
+    <string name="dua_daily_washroom_exit_title">Dua nach dem Verlassen der Toilette</string>
+    <string name="dua_daily_washroom_exit_trans">Ich bitte Dich um Vergebung. Aller Dank gebührt Allah, Der den schädlichen Abfall von mir entfernt und mir Erleichterung und Gesundheit geschenkt hat.</string>
+    <string name="dua_daily_washroom_exit_benefit">Drückt tiefe Dankbarkeit für das Wunder der Verdauungsausscheidung und der körperlichen Gesundheit aus.</string>
+
+    <string name="dua_daily_enter_home_title">Dua beim Betreten des Hauses</string>
+    <string name="dua_daily_enter_home_trans">Im Namen Allahs treten wir ein und im Namen Allahs verlassen wir es, und auf unseren Herrn vertrauen wir.</string>
+    <string name="dua_daily_enter_home_benefit">Verhindert, dass Satan das Haus betritt oder die Nacht mit der Familie verbringt.</string>
+
+    <string name="dua_daily_wearing_clothes_title">Dua beim Anziehen neuer Kleidung</string>
+    <string name="dua_daily_wearing_clothes_trans">Aller Dank gebührt Allah, Der mich mit diesem Kleidungsstück bekleidet und es mir ohne jede Kraft oder Stärke meinerseits beschert hat.</string>
+    <string name="dua_daily_wearing_clothes_benefit">Fördert Demut, Dankbarkeit für Bescheidenheit und sühnt vergangene Fehler.</string>
+
+    <!-- Quranic Duas -->
+    <string name="dua_quranic_rabbana_atina_title">Güte in beiden Welten (Rabbana Atina)</string>
+    <string name="dua_quranic_rabbana_atina_trans">Unser Herr, gib uns in dieser Welt das Gute und im Jenseits das Gute, und bewahre uns vor der Strafe des Feuers.</string>
+    <string name="dua_quranic_rabbana_atina_benefit">Das häufigste Bittgebet des Propheten Muhammad (Friede und Segen Allahs auf ihm), das alles Gute dieses Lebens und des nächsten vereint.</string>
+
+    <string name="dua_quranic_la_tuzigh_title">Standhaftigkeit des Herzens vor der Abweichung</string>
+    <string name="dua_quranic_la_tuzigh_trans">Unser Herr! Lass unsere Herzen nicht abweichen, nachdem Du uns geleitet hast, und gewähre uns Barmherzigkeit von Dir; denn Du bist der Allspender.</string>
+    <string name="dua_quranic_la_tuzigh_benefit">Bewahrt das Herz vor Zweifeln, Heuchelei, Verwirrung und geistlichem Verfall.</string>
+
+    <string name="dua_quranic_zidni_ilma_title">Bittgebet um Zunahme an Wissen</string>
+    <string name="dua_quranic_zidni_ilma_trans">Mein Herr! Vermehre mir nützliches Wissen.</string>
+    <string name="dua_quranic_zidni_ilma_benefit">Die einzige weltliche Angelegenheit, in der Allah Seinen Propheten (Friede und Segen Allahs auf ihm) direkt anwies, um eine Zunahme zu beten.</string>
+
+    <string name="dua_quranic_patience_firmness_title">Geduld und Sieg über Widrigkeiten</string>
+    <string name="dua_quranic_patience_firmness_trans">Unser Herr! Schütte über uns Geduld aus, mache unsere Schritte fest und gewähre uns den Sieg über das ungläubige Volk.</string>
+    <string name="dua_quranic_patience_firmness_benefit">Von der rechtschaffenen Armee Taluts gegen Goliath gebetet; inspiriert Mut und unbeirrbaren Glauben.</string>
+
+    <string name="dua_quranic_perfect_light_title">Vollendung des Lichts am Tag des Gerichts</string>
+    <string name="dua_quranic_perfect_light_trans">Unser Herr, vollende für uns unser Licht und vergib uns; wahrlich Du hast Macht über alle Dinge.</string>
+    <string name="dua_quranic_perfect_light_benefit">Die Bitte der Gläubigen, die die Brücke (Sirat) überqueren, wenn das Licht der Heuchler erlischt.</string>
+
+    <string name="dua_quranic_musa_speech_title">Leichtigkeit bei Aufgaben und Redegewandtheit (Prophet Musa)</string>
+    <string name="dua_quranic_musa_speech_trans">Mein Herr! Weite mir meine Brust, erleichtere mir meine Aufgabe und löse den Knoten in meiner Zunge, damit sie meine Worte verstehen.</string>
+    <string name="dua_quranic_musa_speech_benefit">Beseitigt Angst vor Präsentationen, Reden, Prüfungen und einschüchternden Verantwortlichkeiten.</string>
+
+    <!-- Health Duas -->
+    <string name="dua_health_ayyoob_healing_title">Bittgebet des Propheten Ayyub um Heilung</string>
+    <string name="dua_health_ayyoob_healing_trans">Wahrlich, Not hat mich befallen, und Du bist der Barmherzigste der Barmherzigen.</string>
+    <string name="dua_health_ayyoob_healing_benefit">Das demütige Bittgebet, durch das Allah den Propheten Ayyub von jahrelanger schwerer chronischer Krankheit heilte.</string>
+
+    <string name="dua_health_prophetic_ruqyah_title">Prophetische Ruqyah bei Krankheit (Adh-hibil-Ba\'s)</string>
+    <string name="dua_health_prophetic_ruqyah_trans">O Allah, Herr der Menschheit, entferne die Krankheit und heile ihn; Du bist der Heiler, es gibt keine Heilung außer Deiner, eine Heilung, die keine Krankheit zurücklässt.</string>
+    <string name="dua_health_prophetic_ruqyah_benefit">Vom Gesandten Allahs (Friede und Segen Allahs auf ihm) rezitiert, während er sanft seine rechte Hand über den Kranken strich.</string>
+
+    <string name="dua_health_hand_on_pain_title">Hand auf den Bereich des körperlichen Schmerzes legen</string>
+    <string name="dua_health_hand_on_pain_trans">Im Namen Allahs (dreimal). Ich suche Zuflucht bei Allah und Seiner Macht vor dem Bösen dessen, was ich spüre und fürchte (siebenmal).</string>
+    <string name="dua_health_hand_on_pain_benefit">Vom Propheten (Friede und Segen Allahs auf ihm) an Uthman ibn Abi al-Aas für starke körperliche Schmerzen gelehrt; er wurde sofort geheilt.</string>
+
+    <string name="dua_health_visiting_sick_title">Bittgebet beim Besuch eines Kranken</string>
+    <string name="dua_health_visiting_sick_trans">Kein Schaden; möge es eine Reinigung sein, wenn Allah will. Ich bitte Allah, den Gewaltigen, Herrn des erhabenen Thrones, Dich zu heilen.</string>
+    <string name="dua_health_visiting_sick_benefit">Wer einen Kranken besucht und dies siebenmal rezitiert, dem gewährt Allah Heilung, es sei denn, es ist seine festgesetzte Zeit.</string>
+
+    <string name="dua_health_seeing_afflicted_title">Dua beim Anblick einer geprüften Person</string>
+    <string name="dua_health_seeing_afflicted_trans">Aller Dank gebührt Allah, Der mich vor dem bewahrt hat, womit Er dich geprüft hat, und mich über viele Seiner Geschöpfe bevorzugt hat.</string>
+    <string name="dua_health_seeing_afflicted_benefit">Wer eine geprüfte Person sieht und dies leise bei sich rezitiert, wird vor jener Prüfung sein Leben lang geschützt.</string>
+
+    <!-- Family Duas -->
+    <string name="dua_family_parents_mercy_title">Bittgebet um Barmherzigkeit für die Eltern</string>
+    <string name="dua_family_parents_mercy_trans">Mein Herr! Erbarme Dich ihrer beiden, wie sie mich aufgezogen und gehegt haben, als ich klein war.</string>
+    <string name="dua_family_parents_mercy_benefit">Die göttliche koranische Anweisung zur Kindesliebe und dauerhaften Fürsorge für lebende und verstorbene Eltern.</string>
+
+    <string name="dua_family_parents_forgiveness_title">Vergebung für Eltern und alle Gläubigen</string>
+    <string name="dua_family_parents_forgiveness_trans">Unser Herr! Vergib mir und meinen Eltern sowie den Gläubigen am Tag, an dem die Abrechnung stattfindet.</string>
+    <string name="dua_family_parents_forgiveness_benefit">Das herzliche Bittgebet des Propheten Ibrahim, das die gesamte Familie in ewiger Vergebung vereint.</string>
+
+    <string name="dua_family_righteous_offspring_title">Dua um rechtschaffene Kinder (Prophet Zakariyya)</string>
+    <string name="dua_family_righteous_offspring_trans">Mein Herr! Schenke mir von Dir aus rechtschaffene Nachkommen; wahrlich Du bist der Allerhörende des Bittgebets.</string>
+    <string name="dua_family_righteous_offspring_benefit">Beantwortet durch die wundersame Geburt des Propheten Yahya; bringt fromme und ehrenwerte Nachkommen.</string>
+
+    <string name="dua_family_comfort_of_eyes_title">Ehepartner und Kinder als Augentrost</string>
+    <string name="dua_family_comfort_of_eyes_trans">Unser Herr! Schenke uns von unseren Ehepartnern und unseren Nachkommen den Trost unserer Augen und mache uns zu Führern der Rechtschaffenen.</string>
+    <string name="dua_family_comfort_of_eyes_benefit">Das ausgezeichnete Erkennungszeichen der wahren Diener des Allerbarmersten (Ibadur-Rahman).</string>
+
+    <string name="dua_family_gratitude_parents_title">Dankbarkeit für Eltern und rechtschaffene Generationen</string>
+    <string name="dua_family_gratitude_parents_trans">Mein Herr, befähige mich, Dir für Deine Gunst dankbar zu sein, die Du mir und meinen Eltern erwiesen hast, und Rechtschaffenheit zu tun, die Dir gefällt, und mache meine Nachkommen rechtschaffen. Wahrlich, ich habe mich Dir in Reue zugewandt, und wahrlich, ich gehöre zu den Muslimen.</string>
+    <string name="dua_family_gratitude_parents_benefit">Bringt tiefen Frieden, Barakah über Generationen und göttliche Annahme lebenslanger guter Taten.</string>
+
+    <!-- Guidance Duas -->
+    <string name="dua_guidance_istikharah_complete_title">Das vollständige Dua der Istikhara (Suche nach Führung bei Entscheidungen)</string>
+    <string name="dua_guidance_istikharah_complete_trans">O Allah, ich berate mich mit Dir durch Dein Wissen und suche Fähigkeit durch Deine Macht und bitte Dich um Deine große Gunst. Denn Du hast Macht und ich habe keine, Du weißt und ich weiß nicht, und Du bist der Kenner des Verborgenen. O Allah, wenn Du weißt, dass diese Angelegenheit gut für mich ist hinsichtlich meiner Religion, meines Lebensunterhalts und des Endes meiner Angelegenheiten, dann bestimme sie für mich, erleichtere sie mir und segne sie für mich. Und wenn Du weißt, dass diese Angelegenheit schlecht für mich ist hinsichtlich meiner Religion, meines Lebensunterhalts und des Endes meiner Angelegenheiten, dann wende sie von mir ab und wende mich von ihr ab, und bestimme für mich das Gute, wo immer es sein mag, und lass mich damit zufrieden sein.</string>
+    <string name="dua_guidance_istikharah_complete_benefit">Der Prophet (Friede und Segen Allahs auf ihm) lehrte dieses Bittgebet den Sahabah, wie er eine Sure aus dem Koran lehrte, für alle Entscheidungen.</string>
+
+    <string name="dua_guidance_piety_chastity_title">Bittgebet um Führung, Frömmigkeit &amp; Selbstgenügsamkeit</string>
+    <string name="dua_guidance_piety_chastity_trans">O Allah, ich bitte Dich um Führung, Frömmigkeit, Keuschheit und Selbstgenügsamkeit.</string>
+    <string name="dua_guidance_piety_chastity_benefit">Vereint alle grundlegenden Säulen der geistlichen Erhöhung, des aufrechten Charakters und der Unabhängigkeit von Menschen.</string>
+
+    <string name="dua_guidance_turner_of_hearts_title">Standhaftigkeit des Herzens (Ya Muqallibal-Quloob)</string>
+    <string name="dua_guidance_turner_of_hearts_trans">O Wender der Herzen, mache mein Herz standhaft in Deiner Religion.</string>
+    <string name="dua_guidance_turner_of_hearts_benefit">Das häufigste Bittgebet, das der Prophet (Friede und Segen Allahs auf ihm) in seinem gesamten Leben sprach.</string>
+
+    <string name="dua_guidance_director_of_hearts_title">Herzen zur göttlichen Gehorsamkeit lenken</string>
+    <string name="dua_guidance_director_of_hearts_trans">O Allah, Lenker der Herzen, lenke unsere Herzen zu Deinem Gehorsam.</string>
+    <string name="dua_guidance_director_of_hearts_benefit">Der Prophet (Friede und Segen Allahs auf ihm) erklärte, dass alle Herzen zwischen zwei Fingern des Allerbarmersten sind und Er sie wendet, wie Er will.</string>
+
+    <string name="dua_guidance_straight_path_title">Bittgebet um Geradheit und Rechtschaffenheit</string>
+    <string name="dua_guidance_straight_path_trans">O Allah, leite mich und halte mich aufrecht.</string>
+    <string name="dua_guidance_straight_path_benefit">Vom Propheten (Friede und Segen Allahs auf ihm) an Ali ibn Abi Talib gelehrt, der sagte: „Sage: O Allah, leite mich und halte mich aufrecht; und durch Führung behalte im Sinn, dem rechten Weg zu folgen, und durch Aufrechterhaltenwerden die Geradheit eines Pfeils."</string>
+
+
+    <!-- Allah's 99 Names - Meanings and Explanations -->
+    <string name="name_meaning_1">Der Allbarmherzige</string>
+    <string name="name_exp_1">Der Eine, der für alle Schöpfung in dieser Welt reichlich Barmherzigkeit besitzt.</string>
+    <string name="name_meaning_2">Der Besonders Barmherzige</string>
+    <string name="name_exp_2">Der Eine, der den Gläubigen reichliche und beständige Barmherzigkeit schenkt.</string>
+    <string name="name_meaning_3">Der König</string>
+    <string name="name_exp_3">Der Souveräne Eigentümer und Absolute Herrscher über alle Schöpfung und Herrschaft.</string>
+    <string name="name_meaning_4">Der Allheilige</string>
+    <string name="name_exp_4">Der Reine, der völlig frei von jeder Unvollkommenheit oder jedem Mangel ist.</string>
+    <string name="name_meaning_5">Die Quelle des Friedens</string>
+    <string name="name_exp_5">Der Spender von Frieden und Sicherheit, der frei von allen Mängeln ist.</string>
+    <string name="name_meaning_6">Der Einflößer des Glaubens</string>
+    <string name="name_exp_6">Der Garant der Sicherheit, der allen Gläubigen gegenüber alle Versprechen erfüllt.</string>
+    <string name="name_meaning_7">Der Hüter</string>
+    <string name="name_exp_7">Der Aufseher und Beschützer, der alle Dinge bezeugt und bewahrt.</string>
+    <string name="name_meaning_8">Der Allmächtige</string>
+    <string name="name_exp_8">Der Unbesiegbare, dessen Macht und Kraft nicht überwunden werden kann.</string>
+    <string name="name_meaning_9">Der Zwingherr</string>
+    <string name="name_exp_9">Der Wiederherstellende, der alle zerbrochenen Dinge repariert und Seinen absoluten Willen durchsetzt.</string>
+    <string name="name_meaning_10">Der Erhabene</string>
+    <string name="name_exp_10">Der Eine, der wahrhaft groß und über alle Schöpfung erhaben ist.</string>
+    <string name="name_meaning_11">Der Schöpfer</string>
+    <string name="name_exp_11">Der Eine, der alles aus der Nichtexistenz ins Dasein bringt.</string>
+    <string name="name_meaning_12">Der Urheber</string>
+    <string name="name_exp_12">Der Macher, der in vollkommenen Proportionen ohne vorheriges Vorbild erschafft.</string>
+    <string name="name_meaning_13">Der Gestalter</string>
+    <string name="name_exp_13">Der Designer, der jedem erschaffenen Wesen eine unverwechselbare Form und Schönheit verleiht.</string>
+    <string name="name_meaning_14">Der Allverzeihende</string>
+    <string name="name_exp_14">Der Eine, der ununterbrochen Sünden vergibt und Mängel verbirgt.</string>
+    <string name="name_meaning_15">Der Bezwinger</string>
+    <string name="name_exp_15">Der Meister, der vollständige Herrschaft über alle Schöpfung besitzt.</string>
+    <string name="name_meaning_16">Der Schenkende</string>
+    <string name="name_exp_16">Der Geber, der ununterbrochen Gaben gewährt, ohne eine Gegenleistung zu fordern.</string>
+    <string name="name_meaning_17">Der Versorger</string>
+    <string name="name_exp_17">Der Eine, der Geist, Körper und Seele versorgt.</string>
+    <string name="name_meaning_18">Der Öffner</string>
+    <string name="name_exp_18">Der Öffner der Tore der Barmherzigkeit, des Sieges und des Wissens.</string>
+    <string name="name_meaning_19">Der Allwissende</string>
+    <string name="name_exp_19">Der Allwissende, dessen Wissen das Offenbare und das Verborgene umfasst.</string>
+    <string name="name_meaning_20">Der Zurückhaltende</string>
+    <string name="name_exp_20">Der Eine, der den Lebensunterhalt gemäß göttlicher Weisheit einschränkt.</string>
+    <string name="name_meaning_21">Der Erweiterernde</string>
+    <string name="name_exp_21">Der Eine, der Herzen und Versorgung großzügig erweitert und ausbreitet.</string>
+    <string name="name_meaning_22">Der Erniedrigende</string>
+    <string name="name_exp_22">Der Eine, der Unterdrücker demütigt und wen auch immer Er will erniedrigt.</string>
+    <string name="name_meaning_23">Der Erhebende</string>
+    <string name="name_exp_23">Der Eine, der Gläubige in Würde, Glauben und Status erhöht.</string>
+    <string name="name_meaning_24">Der Ehrenverleihende</string>
+    <string name="name_exp_24">Der Spender von Ehre und Ansehen für diejenigen, die der Rechtschaffenheit folgen.</string>
+    <string name="name_meaning_25">Der Entehrende</string>
+    <string name="name_exp_25">Der Eine, der Arroganz und Vergehen Schande bringt.</string>
+    <string name="name_meaning_26">Der Allhörende</string>
+    <string name="name_exp_26">Der Eine, der jeden Laut, jedes Gebet und jeden geflüsterten Gedanken hört.</string>
+    <string name="name_meaning_27">Der Allsehende</string>
+    <string name="name_exp_27">Der Eine, der jede verborgene Bewegung und geheime Handlung wahrnimmt.</string>
+    <string name="name_meaning_28">Der Unparteiische Richter</string>
+    <string name="name_exp_28">Der Oberste Schiedsrichter, dessen Urteil nicht außer Kraft gesetzt werden kann.</string>
+    <string name="name_meaning_29">Der Vollkommen Gerechte</string>
+    <string name="name_exp_29">Die Verkörperung absoluter Gerechtigkeit, die niemandem Unrecht tut.</string>
+    <string name="name_meaning_30">Der Feinsinnige, Der Gütige</string>
+    <string name="name_exp_30">Der Kenner feiner Tiefen, der auf unsichtbare Weise Freundlichkeit gewährt.</string>
+    <string name="name_meaning_31">Der Allbewusste</string>
+    <string name="name_exp_31">Der Eine, der die innere Wirklichkeit und die Geheimnisse von allem kennt.</string>
+    <string name="name_meaning_32">Der Höchst Nachsichtige</string>
+    <string name="name_exp_32">Der Eine, der es nicht eilig hat zu bestrafen und Zeit zur Reue gewährt.</string>
+    <string name="name_meaning_33">Der Prächtige</string>
+    <string name="name_exp_33">Der Erhabene, dessen Größe das menschliche Verständnis übersteigt.</string>
+    <string name="name_meaning_34">Der Vergebende</string>
+    <string name="name_exp_34">Der Eine, dessen Vergebung die größten Sünden der Gläubigen bedeckt.</string>
+    <string name="name_meaning_35">Der Höchst Dankbare</string>
+    <string name="name_exp_35">Der Eine, der sogar für die kleinsten guten Taten reichlich belohnt.</string>
+    <string name="name_meaning_36">Der Allerhöchste</string>
+    <string name="name_exp_36">Der über alle Schöpfung in Rang, Autorität und Status Erhabene.</string>
+    <string name="name_meaning_37">Der Größte</string>
+    <string name="name_exp_37">Der Unendlich Große, dessen Majestät alle Vorstellungskraft übersteigt.</string>
+    <string name="name_meaning_38">Der Bewahrende</string>
+    <string name="name_exp_38">Der Hüter, der das Universum schützt und alle Handlungen aufzeichnet.</string>
+    <string name="name_meaning_39">Der Ernährer</string>
+    <string name="name_exp_39">Der Eine, der alles Leben mit Nahrung und Stärke versorgt.</string>
+    <string name="name_meaning_40">Der Abrechnende</string>
+    <string name="name_exp_40">Der Eine, der allen genügt, die auf Ihn vertrauen, und vollständige Rechenschaft ablegt.</string>
+    <string name="name_meaning_41">Der Erhabene</string>
+    <string name="name_exp_41">Der Majestätische, der herrliche Größe, Erhabenheit und Vollkommenheit besitzt.</string>
+    <string name="name_meaning_42">Der Großzügige</string>
+    <string name="name_exp_42">Der Freigebige, der grenzenlose Segnungen gewährt, ohne darum gebeten zu werden.</string>
+    <string name="name_meaning_43">Der Wachsame</string>
+    <string name="name_exp_43">Der Allbeobachtende Hüter, vor dem nichts im Himmel oder auf Erden verborgen ist.</string>
+    <string name="name_meaning_44">Der Antwortende</string>
+    <string name="name_exp_44">Der Hörer, der auf die Bitten und Gebete derer reagiert, die in Not sind.</string>
+    <string name="name_meaning_45">Der Alles Umfassende</string>
+    <string name="name_exp_45">Der Unendliche, dessen Barmherzigkeit, Wissen und Herrschaft keine Grenzen haben.</string>
+    <string name="name_meaning_46">Der Allweise</string>
+    <string name="name_exp_46">Der Besitzer höchster Weisheit in jedem Ratschluss und jeder Schöpfung.</string>
+    <string name="name_meaning_47">Der Liebende</string>
+    <string name="name_exp_47">Der Herzliche, der die Rechtschaffenen liebt und aller Hingabe würdig ist.</string>
+    <string name="name_meaning_48">Der Allherrliche</string>
+    <string name="name_exp_48">Der Höchst Ehrwürdige, dessen Wesen und Taten voller Würde und Pracht sind.</string>
+    <string name="name_meaning_49">Der Auferweckende</string>
+    <string name="name_exp_49">Der Eine, der die Toten am Tag der Auferstehung zum Leben erweckt.</string>
+    <string name="name_meaning_50">Der Zeuge</string>
+    <string name="name_exp_50">Der Oberste Zeuge, der alle Ereignisse und menschlichen Taten beobachtet.</string>
+    <string name="name_meaning_51">Die Wahrheit</string>
+    <string name="name_exp_51">Die Absolute Wirklichkeit, deren Existenz unbestreitbar, ewig und unveränderlich ist.</string>
+    <string name="name_meaning_52">Der Treuhänder</string>
+    <string name="name_exp_52">Der Zuverlässige Hüter, dem die gesamte Schöpfung vollständiges Vertrauen schenken kann.</string>
+    <string name="name_meaning_53">Der Allstarke</string>
+    <string name="name_exp_53">Der Besitzer unerschöpflicher Kraft, die niemals schwächer wird oder nachlässt.</string>
+    <string name="name_meaning_54">Der Feste</string>
+    <string name="name_exp_54">Der Standfeste, dessen Macht unbesiegbar und völlig unerschütterlich ist.</string>
+    <string name="name_meaning_55">Der Schützende Freund</string>
+    <string name="name_exp_55">Der Unterstützende Verbündete, der die Gläubigen bewacht, hilft und leitet.</string>
+    <string name="name_meaning_56">Der Lobenswerte</string>
+    <string name="name_exp_56">Der Eine, dem alle Verehrung, Dankbarkeit und Lobpreis von jedem Wesen gebühren.</string>
+    <string name="name_meaning_57">Der Buchhalter</string>
+    <string name="name_exp_57">Der Wissende, der jedes Detail und jede Handlung in der Existenz zählt und aufzeichnet.</string>
+    <string name="name_meaning_58">Der Urheber der Schöpfung</string>
+    <string name="name_exp_58">Der Initiator, der das Universum aus dem Nichts ohne Präzedenzfall erschaffen hat.</string>
+    <string name="name_meaning_59">Der Wiederherstellende</string>
+    <string name="name_exp_59">Der Eine, der alle Schöpfung nach ihrem Tod wieder zum Leben erweckt.</string>
+    <string name="name_meaning_60">Der Lebenspender</string>
+    <string name="name_exp_60">Der Schöpfer, der Lebewesen Leben, Bewusstsein und Geist verleiht.</string>
+    <string name="name_meaning_61">Der Todbringer</string>
+    <string name="name_exp_61">Der Schöpfer des Todes, der das bestimmte Ende jeder lebenden Seele festlegt.</string>
+    <string name="name_meaning_62">Der Ewig Lebendige</string>
+    <string name="name_exp_62">Der Ewig Lebende, der keine Ruhe braucht und niemals vergehen wird.</string>
+    <string name="name_meaning_63">Der Selbstbestehende</string>
+    <string name="name_exp_63">Der Erhalter, der die Existenz von allem aufrechthält und stützt.</string>
+    <string name="name_meaning_64">Der Wahrnehmende</string>
+    <string name="name_exp_64">Der Findende, der mühelos herbeiführt und besitzt, was auch immer Er begehrt.</string>
+    <string name="name_meaning_65">Der Glänzende</string>
+    <string name="name_exp_65">Der Edle und Prächtige, dessen Großzügigkeit und Glanz grenzenlos sind.</string>
+    <string name="name_meaning_66">Der Eine</string>
+    <string name="name_exp_66">Der Einzigartige, der in Seinen Eigenschaften keinen Partner, Gleichen oder Gefährten hat.</string>
+    <string name="name_meaning_67">Der Unteilbare</string>
+    <string name="name_exp_67">Die Einzige Singuläre Wirklichkeit ohne Teile, Anfang oder Ende.</string>
+    <string name="name_meaning_68">Die Ewige Zuflucht</string>
+    <string name="name_exp_68">Der Selbstgenügsame, von dem die gesamte Schöpfung für jeden ihrer Bedürfnisse abhängt.</string>
+    <string name="name_meaning_69">Der Fähige</string>
+    <string name="name_exp_69">Der Allmächtige, der die Fähigkeit hat, alles gemäß Seinem Willen auszuführen.</string>
+    <string name="name_meaning_70">Der Bestimmende</string>
+    <string name="name_exp_70">Der Allmächtige, dessen höchste Autorität und Macht jeden Ratschluss beherrschen.</string>
+    <string name="name_meaning_71">Der Beschleuniger</string>
+    <string name="name_exp_71">Der Eine, der das, was Er will, in göttlicher Weisheit und Timing vorwärtsbringt.</string>
+    <string name="name_meaning_72">Der Verzögernde</string>
+    <string name="name_exp_72">Der Eine, der das, was Er will, gemäß Gerechtigkeit aufschiebt und zurückhält.</string>
+    <string name="name_meaning_73">Der Erste</string>
+    <string name="name_exp_73">Der Ewige, dessen Existenz aller Schöpfung vorausging und keinen Anfang hatte.</string>
+    <string name="name_meaning_74">Der Letzte</string>
+    <string name="name_exp_74">Der Beständige, dessen Existenz für immer fortbesteht, nachdem alle Schöpfung endet.</string>
+    <string name="name_meaning_75">Der Offenkundige</string>
+    <string name="name_exp_75">Der Deutliche, dessen Zeichen und Macht im gesamten Universum klar sichtbar sind.</string>
+    <string name="name_meaning_76">Der Verborgene</string>
+    <string name="name_exp_76">Der Unsichtbare, der vor menschlichen Augen verhüllt ist, aber die tiefsten Geheimnisse kennt.</string>
+    <string name="name_meaning_77">Der Regierende</string>
+    <string name="name_exp_77">Der Souveräne Herrscher, der die gesamte Schöpfung verwaltet und lenkt.</string>
+    <string name="name_meaning_78">Der Höchst Erhabene</string>
+    <string name="name_exp_78">Der Erhabene, weit über alle menschliche Vorstellungskraft und jeden Mangel erhöht.</string>
+    <string name="name_meaning_79">Die Quelle der Güte</string>
+    <string name="name_exp_79">Der Wohltätige, dessen Rechtschaffenheit und reichliche Güte alles umfasst.</string>
+    <string name="name_meaning_80">Der Stets Vergebende</string>
+    <string name="name_exp_80">Der Eine, der die aufrichtige Reue zurückkehrender Diener ständig annimmt.</string>
+    <string name="name_meaning_81">Der Rächer</string>
+    <string name="name_exp_81">Der Vergeltende, der unreuige Tyrannen und Unterdrücker gerechterweise bestraft.</string>
+    <string name="name_meaning_82">Der Erlass Gebende</string>
+    <string name="name_exp_82">Der Auslöscher von Sünden, der Vergehen vollständig tilgt und Schuld erlässt.</string>
+    <string name="name_meaning_83">Der Allergnädigste</string>
+    <string name="name_exp_83">Der Mitfühlende, dessen zarte Barmherzigkeit und Mitleid kämpfende Herzen trösten.</string>
+    <string name="name_meaning_84">Herr der Herrschaft</string>
+    <string name="name_exp_84">Der Ewige Eigentümer aller Souveränität, Königreiche und Herrschaft.</string>
+    <string name="name_meaning_85">Herr der Herrlichkeit und Ehre</string>
+    <string name="name_exp_85">Der Besitzer majestätischer Ehrfurcht, höchster Verehrung und großzügiger Ehre.</string>
+    <string name="name_meaning_86">Der Gerechte</string>
+    <string name="name_exp_86">Der Unparteiische Richter, der vollkommene Billigkeit und Ausgewogenheit herstellt.</string>
+    <string name="name_meaning_87">Der Versammelnde</string>
+    <string name="name_exp_87">Der Versammler, der am Tag des Gerichts die gesamte Menschheit zusammenbringt.</string>
+    <string name="name_meaning_88">Der Selbstgenügsame</string>
+    <string name="name_exp_88">Der Reiche, der nichts braucht, während alle im Himmel und auf Erden Ihn brauchen.</string>
+    <string name="name_meaning_89">Der Bereicherernde</string>
+    <string name="name_exp_89">Der Spender von Reichtum, Zufriedenheit und Befriedigung an wen auch immer Er will.</string>
+    <string name="name_meaning_90">Der Abwehrer des Schadens</string>
+    <string name="name_exp_90">Der Beschützer, der vor Schaden schützt und durch göttliche Weisheit zurückhält.</string>
+    <string name="name_meaning_91">Der Drangsalernde</string>
+    <string name="name_exp_91">Der Eine, dessen Weisheit Schwierigkeiten und Prüfungen zulässt, um Gläubige zu läutern.</string>
+    <string name="name_meaning_92">Der Günstige</string>
+    <string name="name_exp_92">Der Schöpfer aller Güte, Nutzen und Segnungen in der Existenz.</string>
+    <string name="name_meaning_93">Das Licht</string>
+    <string name="name_exp_93">Der Erleuchter des Kosmos und der Führende, der Licht in die Herzen bringt.</string>
+    <string name="name_meaning_94">Der Führende</string>
+    <string name="name_exp_94">Der Spender von Führung, der Suchende auf den Weg der Wahrheit lenkt.</string>
+    <string name="name_meaning_95">Der Unvergleichliche Urheber</string>
+    <string name="name_exp_95">Der Urheber wunderbarer, beispielloser Schöpfungen und universeller Harmonie.</string>
+    <string name="name_meaning_96">Der Beständige</string>
+    <string name="name_exp_96">Der Ewige, dessen Existenz für immer fortdauert, nachdem alle Schöpfung vergeht.</string>
+    <string name="name_meaning_97">Der Höchste Erbe</string>
+    <string name="name_exp_97">Der Letzte Erbe, an den alle Königreiche zurückkehren, wenn das Leben aufhört.</string>
+    <string name="name_meaning_98">Der Wegweisende</string>
+    <string name="name_exp_98">Der Höchste Führende, der alle Angelegenheiten mit unfehlbarer Weisheit lenkt.</string>
+    <string name="name_meaning_99">Der Geduldigste</string>
+    <string name="name_exp_99">Der Zeitlose, der es nicht eilig hat und in vollkommener göttlicher Geduld handelt.</string>
+
+
+    <string name="_100_ads_free_prayer_times_qibla_amp_tasbeeh">100% werbefreie Gebetszeiten, Qibla und Tasbeeh</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="warship">Gottesdienst</string>
+    <string name="without_distractions">Ohne Ablenkungen</string>
+    <string name="enjoy_a_peaceful_100_ads_free_experience">Genießen Sie ein ruhiges, 100% werbefreies Erlebnis</string>
+    <string name="smoother_amp_faster"><![CDATA[Flüssiger und schneller]]></string>
+
 
 </resources>

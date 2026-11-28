@@ -8,7 +8,9 @@ import androidx.core.content.ContextCompat
 import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
+import com.adkit.attach
 import com.example.R
+import com.example.ads.Placements
 import com.example.calculation.HijriCalendarHelper
 import com.example.calculation.PrayerCalculator
 import com.example.databinding.FragmentPrayerSettingsBinding
@@ -28,6 +30,8 @@ class PrayerSettingsFragment : BaseFragment<FragmentPrayerSettingsBinding>(Fragm
 
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
     super.onViewCreated(view, savedInstanceState)
+
+    binding.adSlotPrayerTimes.attach(viewLifecycleOwner, Placements.prayerTimesBanner)
 
     binding.btnPrayerSettingsBack.setOnClickListener {
       findNavController().navigateUp()
@@ -54,8 +58,8 @@ class PrayerSettingsFragment : BaseFragment<FragmentPrayerSettingsBinding>(Fragm
         }
         binding.tvDateFormatted.text = HijriCalendarHelper.formatGregorianDate(cal, state.selectedLanguage)
 
-        binding.tvFooterMadhab.text = "Madhab: ${state.selectedMadhab.displayName}"
-        binding.tvFooterMethod.text = "Method: ${state.calculationMethod.shortName}"
+        binding.tvFooterMadhab.text = getString(R.string.madhab_format, state.selectedMadhab.getDisplayName(requireContext()))
+        binding.tvFooterMethod.text = getString(R.string.method_format, state.calculationMethod.getShortName(requireContext()))
 
         currentSchedule?.let { schedule ->
           renderPrayerItems(schedule)
@@ -86,7 +90,7 @@ class PrayerSettingsFragment : BaseFragment<FragmentPrayerSettingsBinding>(Fragm
       val itemBinding = ItemPrayerSettingRowBinding.inflate(inflater, binding.llPrayersContainer, false)
       val currentMode = state.notificationModes[prayer.type] ?: PrayerNotificationMode.SOUND
 
-      itemBinding.tvPrayerSettingName.text = prayer.type.englishName
+      itemBinding.tvPrayerSettingName.text = prayer.type.getName(requireContext())
       itemBinding.tvPrayerSettingArabic.text = prayer.type.arabicName
       itemBinding.tvPrayerSettingTime.text = prayer.timeFormatted
 
@@ -106,9 +110,6 @@ class PrayerSettingsFragment : BaseFragment<FragmentPrayerSettingsBinding>(Fragm
         updateNotificationModeIcon(itemBinding.btnModeSilent, nextMode)
       }
 
-      itemBinding.root.setOnClickListener {
-        viewModel.openPrayerDetail(prayer)
-      }
 
       binding.llPrayersContainer.addView(itemBinding.root)
     }

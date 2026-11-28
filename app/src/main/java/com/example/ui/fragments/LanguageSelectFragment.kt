@@ -1,11 +1,14 @@
 package com.example.ui.fragments
 
 import android.os.Bundle
+import android.util.Log
 import android.view.View
 import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.GridLayoutManager
+import com.adkit.attach
+import com.example.ads.Placements
 import com.example.databinding.FragmentLanguageSelectBinding
 import com.example.ui.adapters.LanguageAdapter
 import com.example.viewmodel.SakinahViewModel
@@ -25,27 +28,45 @@ class LanguageSelectFragment : BaseFragment<FragmentLanguageSelectBinding>(Fragm
       findNavController().navigateUp()
     }
 
-    val currentLang = viewModel.uiState.value.selectedLanguage
-    languageAdapter = LanguageAdapter(currentLang) { selected ->
-      viewModel.selectLanguage(selected)
+    val currentLang = currentlyActiveLanguage()
+    if (viewModel.uiState.value.selectedLanguage != currentLang) {
+      viewModel.selectLanguage(currentLang)
+    }
+    var pendingLanguage = currentLang
+
+    languageAdapter = LanguageAdapter(pendingLanguage) { selected ->
+      pendingLanguage = selected
       languageAdapter?.updateSelectedLanguage(selected)
     }
 
     binding.rvLanguages.layoutManager = GridLayoutManager(requireContext(), 2)
     binding.rvLanguages.adapter = languageAdapter
+    binding.adSlotLanguage.attach(viewLifecycleOwner, Placements.languageBanner)
 
     binding.btnLanguageApply.setOnClickListener {
-      val lang = viewModel.uiState.value.selectedLanguage
-      com.example.service.SakinahPreferences.saveLanguage(requireContext(), lang)
-      val appLocale = androidx.core.os.LocaleListCompat.forLanguageTags(lang.code)
+      Log.d("LanguageActivity_screen", "onViewCreated: language :${pendingLanguage.nativeName}")
+      viewModel.selectLanguage(pendingLanguage)
+      com.example.service.SakinahPreferences.saveLanguage(requireContext(), pendingLanguage)
+      val appLocale = androidx.core.os.LocaleListCompat.forLanguageTags(pendingLanguage.code)
       androidx.appcompat.app.AppCompatDelegate.setApplicationLocales(appLocale)
       findNavController().navigateUp()
     }
+  }
 
-    viewLifecycleOwner.lifecycleScope.launch {
-      viewModel.uiState.collectLatest { state ->
-        languageAdapter?.updateSelectedLanguage(state.selectedLanguage)
+  private fun currentlyActiveLanguage(): com.example.model.AppLanguage {
+    val appCompatLocales = androidx.appcompat.app.AppCompatDelegate.getApplicationLocales()
+    if (!appCompatLocales.isEmpty) {
+      val activeTag = appCompatLocales.toLanguageTags()
+      val match = com.example.model.AppLanguage.entries.firstOrNull { lang ->
+        activeTag == lang.code ||
+          activeTag.startsWith(lang.code + "-") ||
+          activeTag.startsWith(lang.code + "_")
+      }
+      if (match != null) {
+        com.example.service.SakinahPreferences.saveLanguage(requireContext(), match)
+        return match
       }
     }
+    return com.example.service.SakinahPreferences.getSavedLanguage(requireContext())
   }
 }

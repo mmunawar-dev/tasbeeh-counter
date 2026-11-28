@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="AdSlotView">
+        <!-- Max height of an inline fixed banner (format code 2) in this slot. Default 132dp. -->
+        <attr name="adkit_bannerMaxHeight" format="dimension" />
+    </declare-styleable>
+</resources>

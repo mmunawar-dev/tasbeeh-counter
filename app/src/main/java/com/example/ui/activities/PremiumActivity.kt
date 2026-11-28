@@ -57,14 +57,10 @@ class PremiumActivity : AppCompatActivity() {
 
     // Continue CTA
     binding.btnPremiumContinue.setOnClickListener {
-      val planName = when (selectedPlan) {
-        PremiumPlan.LIFETIME -> "Lifetime Plan"
-        PremiumPlan.WEEKLY   -> "Monthly Plan"
-        else                 -> selectedPlan.title
-      }
+      val planName = selectedPlan.getTitle(this)
       Toast.makeText(
         this,
-        "Continuing with $planName...",
+        getString(R.string.continuing_with_plan_format, planName),
         Toast.LENGTH_SHORT
       ).show()
       finish()
@@ -74,7 +70,7 @@ class PremiumActivity : AppCompatActivity() {
     binding.txtTermCondition.setOnClickListener {
       Toast.makeText(
         this,
-        "Terms & Conditions: Ad-free pure Islamic companion.",
+        getString(R.string.terms_toast_message),
         Toast.LENGTH_SHORT
       ).show()
     }
@@ -82,7 +78,7 @@ class PremiumActivity : AppCompatActivity() {
     binding.btnTermsConditions.setOnClickListener {
       Toast.makeText(
         this,
-        "Privacy Policy: We respect your privacy. No personal data sold.",
+        getString(R.string.privacy_toast_message),
         Toast.LENGTH_SHORT
       ).show()
     }

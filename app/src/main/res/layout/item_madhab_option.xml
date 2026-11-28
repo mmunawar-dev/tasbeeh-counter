@@ -49,7 +49,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:fontFamily="@font/montserrat_family"
-                android:text="Asr begins when shadow is twice the object length"
+                android:text="@string/hanafi_asr_desc"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
         </LinearLayout>

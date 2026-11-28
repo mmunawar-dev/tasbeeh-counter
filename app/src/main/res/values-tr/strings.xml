@@ -1,5 +1,5 @@
-<resources>
-    <string name="app_name">Sakinah</string>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Namaz Vakitleri &amp; Tesbih</string>
     <string name="sakinah_plus">Sakinah Plus</string>
 
     <!-- General / Navigation -->
@@ -94,12 +94,8 @@
     <string name="tasbeeh_mode">TESBİH MODU</string>
     <string name="tap_to_increment">Zikri artırmak için taneye, düğmeye veya ekrana dokunun</string>
 
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 
     <!-- Settings Screen Additional -->
-    <string name="sakinah_plus_vip">Sakinah Plus VIP</string>
-    <string name="sakinah_plus_vip_subtitle">Reklamsız, ezan sesi &amp; widgetlar</string>
-    <string name="go_premium_arrow">Premium\'a Geç →</string>
     <string name="fiqh_val_default">Hanefi • Karaçi</string>
     <string name="prayer_notif_subtitle">Ezan sesleri, titreşimler ve vakit ayarları</string>
     <string name="share_subtitle">Huzuru aileniz ve dostlarınızla paylaşın</string>
@@ -181,9 +177,15 @@
     <string name="official_broadcast">Resmi 24/7 HD Yayın</string>
     <string name="live_badge_24_7">CANLI 24/7</string>
     <string name="watching_count">48.2K kişi izliyor</string>
+    <!-- Live Stream -->
+    <string name="live_makkah_arabic_title">بث مباشر من المسجد الحرام بمكة المكرمة</string>
+    <string name="live_madinah_arabic_title">بث مباشر من المسجد النبوي الشريف</string>
     <string name="masjid_al_haram">Mescid-i Haram, Mekke</string>
     <string name="saudi_quran_tv">Suudi Kur\'an TV (قناة القرآن الكريم)</string>
-    <string name="makkah_stream_desc">Kâbe-i Muazzama\'dan 24 saat kesintisiz namazlar, tavaf ve Kur\'an tilavetleri.</string>
+    <string name="makkah_stream_desc">Kutsal Kabe\'den namazların, tavafın ve Kur\'an tilavetlerinin kesintisiz 24/7 canlı yayını.</string>
+    <string name="masjid_nabawi">Mescid-i Nebevi, Medine</string>
+    <string name="saudi_sunnah_tv">Suudi Sünnet TV (قناة السنة النبوية)</string>
+    <string name="madinah_stream_desc">Peygamber Mescidi\'nden namazların, Ravza-i Mutahhara ziyaretlerinin ve huzurlu tilavetlerin kesintisiz 24/7 canlı yayını.</string>
     <string name="watch_stream_youtube">YouTube\'da Full HD İzle ↗</string>
 
     <!-- Premium Screen Extra -->
@@ -216,5 +218,704 @@
     <string name="yearly_billed_desc">Yıllık $1.66 / ay olarak faturalandırılır</string>
     <string name="lifetime_sadaqah">Ömür Boyu Sadaka-i Cariye</string>
     <string name="lifetime_perpetual_desc">Tek seferlik kalıcı üyelik</string>
+
+    <string name="splash_disclaimer">Bu uygulama reklam içerebilir.</string>
+    <string name="fajr">Sabah</string>
+    <string name="dhuhr">Öğle</string>
+    <string name="asr">İkindi</string>
+    <string name="maghrib">Akşam</string>
+    <string name="isha">Yatsı</string>
+    <string name="hanafi">Hanefi</string>
+    <string name="shafi_i_maliki_hanbali">Şafi&#8217;i, Maliki, Hanbeli</string>
+    <string name="notification_mode">Bildirim Modu</string>
+    <string name="madhab_method">Mezhep / Yöntem</string>
+    <string name="calculation_source">Hesaplama Kaynağı</string>
+    <string name="method_format">Yöntem: %1$s</string>
+    <string name="madhab_format">Mezhep: %1$s</string>
+    <string name="hanafi_asr_desc">İkindi, gölge cismin iki katı olduğunda başlar</string>
+    <string name="karachi_method_desc">Kullanıldığı yerler: Pakistan, Bangladeş, Hindistan, Afganistan</string>
+    <string name="used_in_format">Kullanıldığı yerler: %1$s</string>
+    <string name="masjid_al_haram_24_7">Mescid-i Haram • 7/24</string>
+    <string name="al_masjid_an_nabawi_24_7">Mescid-i Nebevi • 7/24</string>
+    <string name="ends_time_format">%1$s bitiyor</string>
+    <string name="started_time_format">%1$s başladı</string>
+    <string name="starts_time_format">%1$s başlıyor</string>
+    <string name="aladhan_api_source">%1$s • Aladhan API</string>
+    <string name="watch_on_youtube">YouTube\'da İzle</string>
+    <string name="full_hd_official_channel">Full HD • Resmi Kanal</string>
+    <string name="streaming_live_from_format">%1$s\'dan canlı yayın</string>
+    <string name="starts_caps">BAŞLIYOR</string>
+    <string name="ends_caps">BİTİYOR</string>
+    <string name="sunnah_guidance">Sünnet Rehberi</string>
+    <string name="bearing_from_north_format">Yön: Kuzeyden %1$d°</string>
+    <string name="rotate_phone_format">Telefonu %1$s çevirin (%2$d° hizalamak için)</string>
+    <string name="choose_compass_style">Pusula Stili Seç</string>
+    <string name="turn_left">Sol</string>
+    <string name="turn_right">Sağ</string>
+    <string name="kaaba_caps">KABE</string>
+    <string name="qibla_caps">KIBLE</string>
+    <string name="compass_classic_gold">Klasik Altın</string>
+    <string name="compass_emerald_modern">Zümrüt Modern</string>
+    <string name="compass_astrolabe">İslami Astrolap</string>
+    <string name="compass_kaaba_arrow">Kabe Şahin Oku</string>
+    <string name="compass_night_celestial">Gece Yarısı Semavi</string>
+    <string name="tasbeeh_mode_plus">+ TESBİH MODU</string>
+    <string name="quick_dhikr_switcher_plus">+ Hızlı Zikir Değiştirici</string>
+    <string name="quick_dhikr_caps">HIZLI ZİKİR</string>
+    <string name="tasbeeh_lap_target_format">Tur %1$d • Hedef %2$d</string>
+    <string name="tasbeeh_target_completed_format">MaşaAllah! %1$d. hedef tamamlandı! %2$d. tur başlıyor</string>
+    <string name="presets_count_format">%1$d Önayar</string>
+    <string name="counts_format">%1$d Sayım</string>
+    <string name="tap_bead_caps">TANEYE DOKUN</string>
+    <string name="zikr_list">Zikir Listesi</string>
+    <string name="select_dhikr_to_count">Saymak için Zikir seçin</string>
+    <string name="tap_center_balloon">MERKEZ BALONA DOKUN</string>
+    <string name="total_sessions_done_format">Toplam Oturum: %1$d</string>
+    <string name="tap_center_to_pop_next">Sonraki için merkeze dokun</string>
+    <string name="floating_balloons">UÇAN BALONLAR</string>
+    <string name="count_target_completed_format">%1$d / %2$d tamamlandı</string>
+    <string name="count_caps">SAYIM</string>
+    <string name="of_target_format">%1$d\'DEN</string>
+    <string name="style_seeds_title">Zeytin Tanesi Tesbih</string>
+    <string name="style_hand_title">El Sayac\'ı</string>
+    <string name="style_balloons_title">U\çan Balonlar</string>
+    <string name="style_minimal_title">Minimal Say\aç</string>
+    <string name="style_circular_title">Dairesel Tesbih</string>
+    <string name="style_premium_title">Premium Koyu</string>
+    <string name="dhikr_trans_subhanallah">Allah\'ı tenzih ederim</string>
+    <string name="dhikr_trans_alhamdulillah">Hamd Allah\'a aittir</string>
+    <string name="dhikr_trans_allahuakbar">Allah en büyüktür</string>
+    <string name="dhikr_trans_lailahaillallah">Allah\'tan başka ilah yoktur</string>
+    <string name="dhikr_trans_astaghfirullah">Allah\'tan bağışlanma dilerim</string>
+    <string name="dhikr_trans_subhanallah_bihamdihi">Allah\'ı tenzih ederim ve O\'na hamdederim</string>
+    <string name="dhikr_trans_hawqala">Allah\'tan başka güç ve kuvvet yoktur</string>
+    <string name="dhikr_trans_salawat">Ya Allah, Muhammed\'e salât eyle</string>
+    <string name="dhikr_trans_subhanallahiladheem">Yüce Allah\'ı tenzih ederim</string>
+    <string name="dhikr_trans_hasbunallah">Allah bize yeter, O ne güzel vekildir</string>
+    <string name="dua_count_single">1 Dua</string>
+    <string name="duas_count_format">%1$d Dua</string>
+    <string name="dua_cat_morning_evening">Sabah &amp; Akşam</string>
+    <string name="dua_cat_desc_morning_evening">Sabah ve akşam için ilahi koruma, manevi ışık ve şükür.</string>
+    <string name="dua_cat_prayer">Namaz &amp; Salahtan Sonra</string>
+    <string name="dua_cat_desc_prayer">Secde, rükü, teşehhüd ve farz sonrası sünnet zikirler.</string>
+    <string name="dua_cat_protection">Koruma &amp; Sığınak</string>
+    <string name="dua_cat_desc_protection">Nazar, haset, şeytan ve görünmez zarardan sığınak.</string>
+    <string name="dua_cat_forgiveness">Bağışlanma &amp; Tövbe</string>
+    <string name="dua_cat_desc_forgiveness">Seyyid\'ül İstiğfar ve ilahi rahmet için yalvarmalar.</string>
+    <string name="dua_cat_anxiety">Kaygı &amp; Zorluk</string>
+    <string name="dua_cat_desc_anxiety">Hüzün, sıkıntı ve borç karşısında huzur ve dayanıklılık.</string>
+    <string name="dua_cat_sleep">Uyku &amp; Gece</string>
+    <string name="dua_cat_desc_sleep">Hamdle uyanmak, huzurla yatmak ve gece koruması.</string>
+    <string name="dua_cat_travel">Yolculuk &amp; Seyahat</string>
+    <string name="dua_cat_desc_travel">Yoldaki bereketler ve sağ salim eve dönüş.</string>
+    <string name="dua_cat_daily_life">Günlük Hayat &amp; Yemek</string>
+    <string name="dua_cat_desc_daily_life">Eve girerken, yemek öncesi ve sonrası dualar ve günlük alışkanlıklar.</string>
+    <string name="dua_cat_quranic">Kur\'ani Rabbena Duaları</string>
+    <string name="dua_cat_desc_quranic">Allah\'ın Kur\'an-ı Kerim\'de bildirdiği ebedi dualar.</string>
+    <string name="dua_cat_health">Sağlık &amp; Hastalık</string>
+    <string name="dua_cat_desc_health">Peygamber\'in otantik Rukye\'si, şifa ve hasta ziyareti.</string>
+    <string name="dua_cat_family">Anne-Baba &amp; Aile</string>
+    <string name="dua_cat_desc_family">Anne-babaya şefkat, iyi eş ve hayırlı nesil için dualar.</string>
+    <string name="dua_cat_guidance">Hidayet &amp; İstihare</string>
+    <string name="dua_cat_desc_guidance">Önemli kararlar için ilahi danışma ve imanın sağlamlığı.</string>
+    <string name="listen_learn_reflect">Dinle • Öğren • Düşün</string>
+    <string name="play_start_listening">Çal &amp; Dinlemeye Başla</string>
+    <string name="spiritual_significance">MANEVİ ANLAMI</string>
+    <string name="name_number_format">İSİM #%1$d</string>
+    <string name="search_by_name_or_meaning">İsim veya anlamı ara...</string>
+    <string name="search_results_format">ARAMA SONUÇLARI (%1$d)</string>
+    <string name="selected">Seçildi</string>
+    <string name="city_country_gmt_format">%1$s • GMT %2$s</string>
+    <string name="search_duas_hint">Dua veya kategorileri ara...</string>
+    <string name="benefit_format">Faydası: %1$s</string>
+    <string name="category_morning_evening">Sabah &amp; Akşam</string>
+    <string name="category_morning_evening_desc">Müminin günlük sabah ve akşam kalesi</string>
+    <string name="deen_premium">DİN PREMİUM</string>
+    <string name="elevate_your">Günlük</string>
+    <string name="daily_worship">İbadetinizi Yükseltin</string>
+    <string name="premium_hero_subtitle">Kesintisiz namaz vakitleri ve doğru kıble</string>
+    <string name="feature_ad_free_exp">Reklamsız Deneyim</string>
+    <string name="feature_ad_free_short">Reklamsız</string>
+    <string name="feature_fast_access">Yıldırım Hızında Erişim</string>
+    <string name="feature_fast_access_short">Hızlı Erişim</string>
+    <string name="feature_no_ads_forever">Sonsuza dek reklam yok 💎</string>
+    <string name="feature_instant_load_times">Anında yükleme\n(her zaman)</string>
+    <string name="feature_faster_load_times">Daha hızlı yükleme</string>
+    <string name="feature_early_access">Erken erişim\nözelliklerine</string>
+    <string name="feature_multi_device_sync">Çoklu cihaz senkronizasyonu</string>
+    <string name="one_month_payment">Aylık ödeme</string>
+    <string name="one_time_payment_caps">Tek seferlik ödeme</string>
+    <string name="lifetime_plan_title">Ömür Boyu Plan</string>
+    <string name="per_once">/ bir kez</string>
+    <string name="recommended">ÖNERİLEN</string>
+    <string name="premium_disclaimer_monthly">Her ay ücretlendirileceksiniz. Abonelik otomatik yenilenir. İstediğiniz zaman iptal edin.</string>
+    <string name="premium_disclaimer_renew">Bir kez ücretlendirileceksiniz. Abonelik otomatik yenilenir. İstediğiniz zaman iptal edin.</string>
+    <string name="btn_select_yearly">YILLIĞI SEÇ</string>
+    <string name="btn_go_lifetime">ÖMÜR BOYUNU SEÇ</string>
+    <string name="onboarding_title_1_tag">DOĞRU &amp; YERELLEŞTİRİLMİŞ</string>
+    <string name="onboarding_title_1">Namaz Vakitlerini Öğren</string>
+    <string name="onboarding_desc_1">Konumunuz, güneş konumu ve fıkıh tercihleriniz için hassas olarak hesaplanan günlük namaz takvimi.</string>
+    <string name="error_no_browser">Cihazda tarayıcı yok</string>
+    <string name="rate_dialog_title">Uygulamamızı Değerlendirin</string>
+    <string name="rate_dialog_subtitle">Google Play\'de bizi değerlendirmek için yıldızlara dokunun. Geri bildiriminiz gelişmemize yardımcı olur!</string>
+    <string name="rate_dialog_btn_rate">Değerlendir</string>    <string name="style_active">✓ Etkin</string>
+    <string name="tap_style_to_preview">Önizlemek için yukarıdaki herhangi bir stile dokunun, ardından Uygula\'ya dokunun</string>
+    <string name="notif_mode_sound">Alarm / Ses</string>
+    <string name="notif_mode_vibrate">Titreşim</string>
+    <string name="notif_mode_silent">Sessiz</string>
+    <string name="notif_mode_off">Kapalı</string>
+    <string name="tasbeeh_click_ring">Zil</string>
+    <string name="madhab_hanafi_sub">Gölge nesne uzunluğunun iki katına ulaşır</string>
+    <string name="madhab_hanafi_desc">İkindi vakti, bir nesnenin gölgesi öğle gölgesi artı kendi uzunluğunun iki katı olduğunda başlar.</string>
+    <string name="madhab_shafi_sub">Standart gölge nesne uzunluğuna ulaşır</string>
+    <string name="madhab_shafi_desc">İkindi vakti, bir nesnenin gölgesi öğle gölgesi artı kendi uzunluğuna eşit olduğunda daha erken başlar.</string>
+    <string name="calc_karachi_name">İslam Bilimleri Üniversitesi, Karaçi</string>
+    <string name="calc_karachi_short">Karaçi</string>
+    <string name="calc_karachi_region">Pakistan, Hindistan, Bangladeş, Afganistan</string>
+    <string name="calc_umm_al_qura_name">Ümmü\'l-Kura Üniversitesi, Mekke</string>
+    <string name="calc_umm_al_qura_short">Ümmü\'l-Kura</string>
+    <string name="calc_umm_al_qura_region">Suudi Arabistan, Arap Yarımadası</string>
+    <string name="calc_mwl_name">Dünya İslam Birliği</string>
+    <string name="calc_mwl_short">MWL</string>
+    <string name="calc_mwl_region">Avrupa, Uzak Doğu, ABD\'nin bazı bölgeleri</string>
+    <string name="calc_egypt_name">Mısır Genel Harita Kurumu</string>
+    <string name="calc_egypt_short">Mısır Harita</string>
+    <string name="calc_egypt_region">Mısır, Afrika, Suriye, Lübnan</string>
+    <string name="calc_isna_name">Kuzey Amerika İslam Topluluğu</string>
+    <string name="calc_isna_short">ISNA</string>
+    <string name="calc_isna_region">Kuzey Amerika (ABD &amp; Kanada)</string>
+    <string name="calc_dubai_name">Körfez / Dubai Evkaf</string>
+    <string name="calc_dubai_short">Dubai Evkaf</string>
+    <string name="calc_dubai_region">BAE, Körfez Ülkeleri</string>
+    <string name="notif_prayer_time_title">%1$s Namaz Vakti (%2$s)</string>
+    <string name="notif_prayer_time_body">%2$s için şimdi %1$s namazı vaktidir.</string>
+    <string name="onboarding_title_2">Allah\'ı An / Tesbih</string>
+    <string name="onboarding_desc_2">Otantik önayarlar, tesbih tanesi modları ve hedef takibi içeren dijital Tesbih sayacı ile günlük zikrinizi yapın.</string>
+    <string name="onboarding_title_2_tag">DİJİTAL TESBİH &amp; ZİKİR</string>
+    <string name="onboarding_title_3">Kıble &amp; Rehberlik</string>
+    <string name="onboarding_desc_3">Hassas pusula ile Kutsal Kabe\'nin tam yönünü bulun, ayrıca günlük dualar ve İslami takvim.</string>
+    <string name="onboarding_title_3_tag">KIBLE PUSULASI &amp; DUALAR</string>
+    <string name="continuing_with_plan_format">%1$s ile devam ediliyor...</string>
+    <string name="terms_toast_message">Şartlar ve Koşullar: Reklamsız saf İslami yardımcı.</string>
+    <string name="privacy_toast_message">Gizlilik Politikası: Gizliliğinize saygı duyuyoruz. Kişisel veriler satılmaz.</string>
+    <string name="added_to_favorites">Favorilere eklendi</string>
+    <string name="removed_from_favorites">Favorilerden çıkarıldı</string>
+    <string name="reference_prefix">Kaynak: </string>
+    <string name="share_supplication">Duayı Paylaş</string>
+
+    <!-- Dua Items Localized Strings -->
+
+    <!-- Morning / Evening Duas -->
+    <string name="dua_morning_praise_title">Sabah Övgüsü &amp; Mülk</string>
+    <string name="dua_morning_praise_trans">Mülk Allah\'a ait olarak sabaha girdik; tüm hamdler Allah\'a aittir. Allah\'tan başka hakkıyla ibadet edilecek ilah yoktur; O tektir, ortağı yoktur. Mülk O\'na aittir, hamd O\'na aittir ve O\'nun her şeye gücü yeter. Ya Rabbi, bu günün ve sonrasının hayrını Senden isterim; bu günün ve sonrasının şerrinden Sana sığınırım. Ya Rabbi, tembellikten ve yaşlılığın güçlüklerinden Sana sığınırım. Ya Rabbi, cehennemdeki azaptan ve kabirde azaptan Sana sığınırım.</string>
+    <string name="dua_morning_praise_benefit">Şafakta kalbi şükür, ilahi hükümranlık ve tam manevi sığınakla köklendirir.</string>
+
+    <string name="dua_morning_bika_asbahna_title">Hayat ve Yeniden Diriliş İkrarı</string>
+    <string name="dua_morning_bika_asbahna_trans">Allahım, Senin sayende sabaha girdik, Senin sayende akşama girdik; Senin sayende yaşarız, Senin sayende ölürüz ve dönüş ancak Sanadır.</string>
+    <string name="dua_morning_bika_asbahna_benefit">Varlığın, rızkın ve dirilişin tümüyle Allah\'a bağlı olduğunun bilinçli farkındalığını yenilemek için her sabah okunur.</string>
+
+    <string name="dua_morning_afiyah_protection_title">Afiyet &amp; Her Yönden Korunma Duası</string>
+    <string name="dua_morning_afiyah_protection_trans">Allahım, bu dünyada ve ahirette af ve afiyet istiyorum. Allahım, dinim, dünya işlerim, ailem ve malım konusunda af ve afiyet istiyorum. Allahım, ayıplarımı ört, korkularımı gider. Allahım, önümden, arkamdan, sağımdan, solumdan ve üstümden beni koru; büyüklüğüne sığınarak altımdan yutulmaktan Sana sığınırım.</string>
+    <string name="dua_morning_afiyah_protection_benefit">Allah\'ın Rasulü (s.a.v.) bu kapsamlı altı yönlü koruma duasını her sabah ve akşam hiç terk etmezdi.</string>
+
+    <string name="dua_morning_contentment_title">Allah\'a, İslam\'a ve Peygamber\'e Rıza</string>
+    <string name="dua_morning_contentment_trans">Rabbim olarak Allah\'a, dinim olarak İslam\'a ve Peygamberim olarak Muhammed\'e (sallallahu aleyhi ve sellem) razı oldum.</string>
+    <string name="dua_morning_contentment_benefit">Her kim bunu her sabah ve akşam üç kez okursa, Kıyamet Günü\'nde Allah\'ın onu razı etmesi üzerine bir hak olur.</string>
+
+    <string name="dua_morning_ya_hayyu_title">Hayy ve Kayyum\'a Tam Hidayet Niyazı</string>
+    <string name="dua_morning_ya_hayyu_trans">Ey diri olan, ey bizzat var olan! Rahmetinle yardım diliyorum. Tüm işlerimi düzelt ve gözümü açıp kapayacak kadar bile beni kendime bırakma.</string>
+    <string name="dua_morning_ya_hayyu_benefit">Çaresizliği giderir ve kişinin psikolojik ile ruhani halini ilahi güvence altına alır.</string>
+
+    <string name="dua_morning_hasbiyallah_title">Allah\'ın Yeterliliği (Hasbiyallahu)</string>
+    <string name="dua_morning_hasbiyallah_trans">Allah bana yeter; O\'ndan başka hakkıyla ibadet edilecek ilah yoktur. O\'na tevekkül ettim; O yüce arşın Rabbidir.</string>
+    <string name="dua_morning_hasbiyallah_benefit">Her kim sabah ve akşam bunu yedi kez okursa, Allah onu tüm endişelerinde yeterli kılar.</string>
+
+    <string name="dua_morning_bismillahil_ladhi_title">Felaketten Mutlak Koruma</string>
+    <string name="dua_morning_bismillahil_ladhi_trans">Allah\'ın adıyla ki; O\'nun adıyla yerde ve gökte hiçbir şey zarar veremez. O her şeyi işiten ve bilendir.</string>
+    <string name="dua_morning_bismillahil_ladhi_benefit">Sabah-akşam üç kez okunur; kula ani bir musibet veya zehirli bir zarar dokunmaz.</string>
+
+    <string name="dua_morning_sayyid_istighfar_entry_title">Sabah Seyyidü\'l-İstiğfarı</string>
+    <string name="dua_morning_sayyid_istighfar_entry_trans">Allahım, Sen benim Rabbimsin, Senden başka hakkıyla ibadet edilecek ilah yoktur. Beni Sen yarattın ve ben Senin kulunum; gücüm yettiğince ahdine ve vaadine bağlıyım. İşlediğim günahların şerrinden Sana sığınırım. Üzerimdeki nimetini ikrar ediyorum ve günahımı itiraf ediyorum; beni bağışla. Çünkü günahları ancak Sen bağışlarsın.</string>
+    <string name="dua_morning_sayyid_istighfar_entry_benefit">Sabah kalbi inanarak okuyan ve o gün vefat eden kişi cennete girer.</string>
+
+    <!-- Prayer Duas -->
+    <string name="dua_prayer_istiftah_title">Namaz Açılış Duası (Duâ\'ül-İstiftah)</string>
+    <string name="dua_prayer_istiftah_trans">Allah\'ım, Seni tenzih eder ve hamdederim. Senin adın ne kadar mübarektir, şanın ne kadar yücedir. Senden başka hakkıyla ibadet edilecek ilah yoktur.</string>
+    <string name="dua_prayer_istiftah_benefit">Farz ve nafile namazlarda iftitah tekbirinden sonra, Fatiha suresini okumadan önce okunur.</string>
+
+    <string name="dua_prayer_ruku_title">Rükü Duası</string>
+    <string name="dua_prayer_ruku_trans">Yüce Rabbimi tenzih ederim.</string>
+    <string name="dua_prayer_ruku_benefit">Allah\'ın büyüklüğüne derin saygıyla eğilirken üç kez (veya daha fazla) okunur.</string>
+
+    <string name="dua_prayer_rising_ruku_title">Rükü\'dan Kalkarken Okunacak Dua</string>
+    <string name="dua_prayer_rising_ruku_trans">Rabbimiz, hamd Sanadır; bol, güzel ve bereketli bir hamd.</string>
+    <string name="dua_prayer_rising_ruku_benefit">Peygamber (s.a.v.) bu yüce hamdi yazmak için otuzdan fazla meleğin yarıştığını gördü.</string>
+
+    <string name="dua_prayer_sujood_title">Secde Duası</string>
+    <string name="dua_prayer_sujood_trans">Yüce Rabbimi tenzih ederim.</string>
+    <string name="dua_prayer_sujood_benefit">Secde halinde üç kez (veya daha fazla) okunur; kulun Rabbine en yakın olduğu andır.</string>
+
+    <string name="dua_prayer_sujood_forgiveness_title">Secdede Tam Bağışlanma Duası</string>
+    <string name="dua_prayer_sujood_forgiveness_trans">Allahım, günahlarımın tümünü bağışla; küçüğünü ve büyüğünü, ilkini ve sonuncusunu, açığını ve gizlisini.</string>
+    <string name="dua_prayer_sujood_forgiveness_benefit">Her türlü günahı kapsamlı biçimde temizleyen nebevi secde duasıdır.</string>
+
+    <string name="dua_prayer_between_sujood_title">İki Secde Arası Dua (Celse)</string>
+    <string name="dua_prayer_between_sujood_trans">Rabbim beni bağışla, Rabbim beni bağışla. Allahım, beni bağışla, bana merhamet et, bana afiyet ver, bana hidayet ver ve bana rızık ver.</string>
+    <string name="dua_prayer_between_sujood_benefit">Ruhani bağışlanmayı, bedensel afiyeti, ilahi rehberliği ve helal rızkı kapsar.</string>
+
+    <string name="dua_prayer_before_tasleem_title">Selam Vermeden Önce Dört Şerden Korunma</string>
+    <string name="dua_prayer_before_tasleem_trans">Allahım, cehennem azabından, kabir azabından, hayat ve ölüm fitnesinden ve Deccal\'ın kötü fitnesinden Sana sığınırım.</string>
+    <string name="dua_prayer_before_tasleem_benefit">Peygamber (s.a.v.) namazı bitirmeden önce son teşehhütten sonra bu duanın okunmasını kuvvetle tavsiye etmiştir.</string>
+
+    <string name="dua_prayer_after_tasleem_title">Selam Verdikten Sonra Okunacak Dua</string>
+    <string name="dua_prayer_after_tasleem_trans">Allah\'tan bağışlanma dilerim (üç kez). Allahım, Sen selamsın ve selam Senden gelir. Ey Celal ve İkram Sahibi, Sen ne yücesin.</string>
+    <string name="dua_prayer_after_tasleem_benefit">Her farz namazın ardından söylenen ilk sünnet zikirdir.</string>
+
+    <string name="dua_prayer_muadh_dhikr_title">İbadette Yardım Duası (Muaz)</string>
+    <string name="dua_prayer_muadh_dhikr_trans">Allahım, Seni zikretmem, Sana şükretmem ve Sana güzel ibadet etmem için bana yardım et.</string>
+    <string name="dua_prayer_muadh_dhikr_benefit">Peygamber (s.a.v.) Muaz ibn Cebel\'in elini sevgiyle tuttu ve ona her namazın ardından bu duayı hiç terk etmemesini tavsiye etti.</string>
+
+    <!-- Protection Duas -->
+    <string name="dua_protection_ayat_kursi_title">Âyetü\'l-Kürsî</string>
+    <string name="dua_protection_ayat_kursi_trans">Allah! O\'ndan başka hakkıyla ibadet edilecek ilah yoktur. O Hayy\'dır, Kayyum\'dur. O\'nu ne uyuklama, ne de uyku yakalar. Göklerde ve yerde ne varsa O\'nundur. İzni olmaksızın O\'nun katında kim şefaat edebilir ki? O, kullarının önündekini ve arkasındakini bilir. Onlar ise O\'nun ilminden, dilediği kadarından başka hiçbir şeyi kavrayamazlar. O\'nun Kürsüsü gökleri ve yeri kaplamıştır. Onları koruyup gözetmek O\'na ağır gelmez. O yücedir, büyüktür.</string>
+    <string name="dua_protection_ayat_kursi_benefit">Kur\'an\'ın en büyük ayetidir. Her namazın ardından okuyan kimsenin önünde ölümden başka cennete girmesini engelleyecek bir şey kalmaz.</string>
+
+    <string name="dua_protection_evil_eye_children_title">Nazar ve Şeytandan Korunma</string>
+    <string name="dua_protection_evil_eye_children_trans">Her şeytandan, zehirli haşereden ve her nazardan sizi korumak için Allah\'ın eksiksiz kelimeleriyle sığınırım.</string>
+    <string name="dua_protection_evil_eye_children_benefit">Hz. İbrahim\'in İshak ve İsmail üzerine, Hz. Peygamber\'in (s.a.v.) de Hasan ve Hüseyin üzerine okuduğu duadır.</string>
+
+    <string name="dua_protection_three_times_title">Allah\'ın Adıyla Korunma</string>
+    <string name="dua_protection_three_times_trans">Allah\'ın adıyla ki; O\'nun adıyla yerde ve gökte hiçbir şey zarar veremez. O her şeyi işiten ve bilendir.</string>
+    <string name="dua_protection_three_times_benefit">Üç kez okunduğunda mümini zarardan, zehirden ve beklenmedik felaketten tamamen korur.</string>
+
+    <string name="dua_protection_words_of_allah_title">Allah\'ın Eksiksiz Kelimelerine Sığınma</string>
+    <string name="dua_protection_words_of_allah_trans">Yarattığı şeylerin şerrinden Allah\'ın eksiksiz kelimeleriyle sığınırım.</string>
+    <string name="dua_protection_words_of_allah_benefit">Herhangi bir konakta durup bunu okuyan kimseye, oradan ayrılana kadar hiçbir şey zarar veremez.</string>
+
+    <string name="dua_protection_leaving_home_title">Evden Çıkarken Okunacak Dua</string>
+    <string name="dua_protection_leaving_home_trans">Bismillah, Allah\'a tevekkül ettim; güç ve kuvvet ancak Allah iledir.</string>
+    <string name="dua_protection_leaving_home_benefit">Melekler mümini şöyle selamlar: "Yönlendirildin, korunup savunuldun ve muhafaza edildin." Şeytan ise onun yolundan çekilir.</string>
+
+    <string name="dua_protection_evil_companions_title">Kötü Komşu ve Hain Dostlardan Korunma</string>
+    <string name="dua_protection_evil_companions_trans">Allahım, kötü komşudan, ihtiyarlık gelmeden başımı ağartan yol arkadaşından, benim üzerimde efendiye dönüşen evladından, benim için azaba dönüşen malından ve gözleriyle beni izleyen, kalbiyle beni kollayan; iyi bir şey görürse gizleyen, kötü bir şey görürse yayan hain bir dosttan Sana sığınırım.</string>
+    <string name="dua_protection_evil_companions_benefit">Zehirli sosyal ilişkilerden, iftiradan, aile içi azaptan ve hain tanıdıklardan korur.</string>
+
+    <!-- Istighfar / Forgiveness Duas -->
+    <string name="dua_sayyid_istighfar_title">Seyyidü\'l-İstiğfar (Bağışlanmanın Efendisi)</string>
+    <string name="dua_sayyid_istighfar_trans">Allahım, Sen benim Rabbimsin, Senden başka hakkıyla ibadet edilecek ilah yoktur. Beni Sen yarattın ve ben Senin kulunum; gücüm yettiğince ahdine ve vaadine bağlıyım. İşlediğim günahların şerrinden Sana sığınırım. Üzerimdeki nimetini ikrar ediyorum ve günahımı itiraf ediyorum; beni bağışla. Çünkü günahları ancak Sen bağışlarsın.</string>
+    <string name="dua_sayyid_istighfar_benefit">Tevbenin en üstün formülüdür. İçtenlikle okuyan her kimseye cenneti garantiler.</string>
+
+    <string name="dua_forgiveness_yunus_title" tools:ignore="StringEscaping">Hz. Yunus\'un (Zünnun) Balığın Karnındaki Duası</string>
+    <string name="dua_forgiveness_yunus_trans">Senden başka hakkıyla ibadet edilecek ilah yoktur, Seni tenzih ederim! Gerçekten ben zalimlerden oldum.</string>
+    <string name="dua_forgiveness_yunus_benefit">Hiçbir mümin herhangi bir sıkıntı veya bela anında bu dua ile Allah\'a yalvarmaz ki Allah onu o sıkıntıdan kurtarmasın.</string>
+
+    <string name="dua_forgiveness_adam_hawwa_title">Hz. Adem &amp; Hz. Havva\'nın Samimi Tövbe Duası</string>
+    <string name="dua_forgiveness_adam_hawwa_trans">Rabbimiz! Biz kendimize zulmettik. Eğer bizi bağışlamaz ve bize merhamet etmezsen, kesinlikle kaybedenlerden oluruz.</string>
+    <string name="dua_forgiveness_adam_hawwa_benefit">Allah&#8217;ın af dilenirken Hz. Adem ve Hz. Havva\'ya öğrettiği temel pişmanlık ifadeleridir.</string>
+
+    <string name="dua_forgiveness_abu_bakr_title">Hz. Ebu Bekir es-Sıddîk\'a Öğretilen Dua</string>
+    <string name="dua_forgiveness_abu_bakr_trans">Allahım, nefsime çok zulmettim ve günahları ancak Sen bağışlarsın. Katından beni bağışla ve bana merhamet et; şüphesiz Sen Çok Bağışlayan, Çok Merhametli\'sin.</string>
+    <string name="dua_forgiveness_abu_bakr_benefit">Allah\'ın Rasulü (s.a.v.) tarafından Ebu Bekir\'e namazlarında okuması için bizzat öğretilmiştir.</string>
+
+    <string name="dua_forgiveness_general_cleansing_title">Geçmiş Günahların Tamamen Silinmesi İçin İstiğfar</string>
+    <string name="dua_forgiveness_general_cleansing_trans">Kendisinden başka hakkıyla ibadet edilecek ilah olmayan, Hayy ve Kayyum olan Azim Allah\'tan bağışlanma diler ve O\'na tövbe ederim.</string>
+    <string name="dua_forgiveness_general_cleansing_benefit">Kim bunu okursa, bir ordunun önünden kaçmış olsa bile günahları bağışlanır.</string>
+
+    <string name="dua_forgiveness_kaffaratul_majlis_title">Meclislerin Keffareti (Keffaretü\'l-Meclis)</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_trans">Allahım, Seni tenzih eder ve hamdederim. Senden başka hakkıyla ibadet edilecek ilah olmadığına şahadet ederim. Senden bağışlanma diler ve Sana tövbe ederim.</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_benefit">Herhangi bir oturum veya toplantıda geçen her boş söz, dikkatsizlik ve gıybeti kefaret eder.</string>
+
+    <!-- Anxiety / Distress Duas -->
+    <string name="dua_anxiety_relief_title">Sıkıntı, Tembellik &amp; Borçtan Kurtuluş Duası</string>
+    <string name="dua_anxiety_relief_trans">Allahım, kaygı ve kederden, acizlik ve tembellikten, korkaklık ve cimrilikten, borç yükünden ve insanların baskısından Sana sığınırım.</string>
+    <string name="dua_anxiety_relief_benefit">Duygusal huzur, verimlilik, mali özgürlük ve onur için kapsamlı bir dua.</string>
+
+    <string name="dua_anxiety_karb_title">Şiddetli Keder Duası (Duâ\'ül-Karb)</string>
+    <string name="dua_anxiety_karb_trans">Allah\'tan başka hakkıyla ibadet edilecek ilah yoktur; O Azim ve Halim\'dir. Allah\'tan başka hakkıyla ibadet edilecek ilah yoktur; O yüce arşın Rabbidir. Allah\'tan başka hakkıyla ibadet edilecek ilah yoktur; göklerin Rabbi, yerin Rabbi ve şerefli arşın Rabbidir.</string>
+    <string name="dua_anxiety_karb_benefit">Peygamber (s.a.v.) yoğun psikolojik sıkıntı veya kriz anlarında bu duayı okurdu.</string>
+
+    <string name="dua_anxiety_making_hard_easy_title">Zor Olanı Kolaylaştırma Duası</string>
+    <string name="dua_anxiety_making_hard_easy_trans">Allahım, Sen kolaylaştırdığın şeyleri kolay kılarsın; dilersen zorluğu da kolaylaştırırsın.</string>
+    <string name="dua_anxiety_making_hard_easy_benefit">Zorlu sınavlar, karmaşık görevler, ağır mülakalar ve zor engeller öncesinde okunur.</string>
+
+    <string name="dua_anxiety_debt_settlement_title">Borçtan Kurtulma Duası</string>
+    <string name="dua_anxiety_debt_settlement_trans">Allahım, haramın yerine helali bana yeterli kıl ve Senden başkasına muhtaç kalmaktan beni Senin lütfunla zengin eyle.</string>
+    <string name="dua_anxiety_debt_settlement_benefit">Ali (r.a.) şöyle dedi: "Borçların Seer dağı kadar bile olsa, Allah onu senin adına öder."</string>
+
+    <string name="dua_anxiety_rahmataka_arju_title">Tüm İşlerde İlahi Rahmeti Niyaz Etme</string>
+    <string name="dua_anxiety_rahmataka_arju_trans">Allahım, rahmetini umuyorum; gözümü açıp kapayacak kadar bile beni kendime bırakma. Tüm işlerimi düzelt; Senden başka hakkıyla ibadet edilecek ilah yoktur.</string>
+    <string name="dua_anxiety_rahmataka_arju_benefit">Bunalımın duasıdır; kalbi çaresizlikten, umutsuzluktan ve depresyondan korur.</string>
+
+    <string name="dua_anxiety_in_affliction_title">Kötü Haber veya Kayıp Anında Okunacak Dua</string>
+    <string name="dua_anxiety_in_affliction_trans">Şüphesiz biz Allah\'a aitiz ve şüphesiz O\'na döneceğiz. Allahım, bela içinde beni mükafatlandır ve bana ondan daha hayırlısını nasip et.</string>
+    <string name="dua_anxiety_in_affliction_benefit">Ümmü Seleme, Ebu Seleme\'nin vefatı üzerine bunu okudu; Allah ona Peygamber Muhammed\'i (s.a.v.) eş nasip etti.</string>
+
+    <!-- Sleep Duas -->
+    <string name="dua_sleep_dua_title">Yatarken Okunacak Dua</string>
+    <string name="dua_sleep_dua_trans">Allahım, Senin adınla ölür ve yaşarım.</string>
+    <string name="dua_sleep_dua_benefit">Küçük ölüm olan uykuya dalmadan önce ruhu Allah\'a emanet eder.</string>
+
+    <string name="dua_sleep_side_dusting_title">Sağ Tarafa Yatarken Okunacak Dua</string>
+    <string name="dua_sleep_side_dusting_trans">Rabbim, Senin adınla yanımı yatırıyor ve Senin adınla kaldırıyorum. Ruhumu alacak olursan ona merhamet et; geri gönderecek olursan, salihlerin kullarını koruduğun gibi koru.</string>
+    <string name="dua_sleep_side_dusting_benefit">Yatağı üç kez silkeleyip sağ tarafa yatmadan önce okunan sünnet duadır.</string>
+
+    <string name="dua_sleep_fitrah_surrender_title">Ruhun Tam Teslimiyeti (Fıtrat Duası)</string>
+    <string name="dua_sleep_fitrah_surrender_trans">Allahım, ruhumu Sana teslim ettim, işimi Sana ısmarladım, yüzümü Sana döndürdüm ve sırtımı Sana dayadım; Sene duyduğum arzu ve korku nedeniyle. Senden kaçmak ve Sana sığınmak dışında ne kaçış ne de kurtuluş yolu vardır. Seni indirdiğin Kitabına ve gönderdiğin Peygamberine iman ettim.</string>
+    <string name="dua_sleep_fitrah_surrender_benefit">Peygamber (s.a.v.) bunun uykudan önce söylenecek son sözler olmasını emretti; o gece vefat eden kimse saf iman üzere ölmüş olur.</string>
+
+    <string name="dua_sleep_waking_up_title">Uyanırken Okunacak Dua</string>
+    <string name="dua_sleep_waking_up_trans">Bizi öldürdükten sonra yeniden dirilten Allah\'a hamdolsun; dönüş O\'nadır.</string>
+    <string name="dua_sleep_waking_up_benefit">Yeni bir güne kavuşmanın ve salih amel işleme fırsatının şükrüyle atılan ilk bilinçli nefestir.</string>
+
+    <string name="dua_sleep_turning_restless_title">Gece Dönüp Huzursuz Uyanırken Okunacak Dua</string>
+    <string name="dua_sleep_turning_restless_trans">Allah\'tan başka hakkıyla ibadet edilecek ilah yoktur; O Vâhid ve Kahhâr\'dır, göklerin ve yerin ve ikisi arasındakilerin Rabbidir; O Aziz ve Gaffar\'dır.</string>
+    <string name="dua_sleep_turning_restless_benefit">Peygamber (s.a.v.) gece uyanıp döndüğünde bu duayı okurdu.</string>
+
+    <!-- Travel Duas -->
+    <string name="dua_travel_dua_title">Yolculuğa Çıkarken Okunacak Dua (Bineğe Binerken)</string>
+    <string name="dua_travel_dua_trans">Bunu bize boyun eğdiren Allah\'ı tenzih ederim; biz buna güç yetiremezdik. Şüphesiz biz Rabbimize döneceğiz.</string>
+    <string name="dua_travel_dua_benefit">Her araç, otomobil, uçak, tren veya gemiye binerken okunur.</string>
+
+    <string name="dua_travel_complete_journey_title">Koruma İçin Tam Yolculuk Duası</string>
+    <string name="dua_travel_complete_journey_trans">Allahım, bu yolculuğumuzda iyilik, takva ve Seni razı edecek ameller istiyoruz. Allahım, bu yolculuğu bizim için kolaylaştır ve mesafesini kıs. Allahım, Sen yoldaki yoldaşsın ve ailenin koruyucususun. Allahım, yolculuğun zorluğundan, hüzün veren manzaralardan ve mal ile aile konusundaki kötü dönüşten Sana sığınırım.</string>
+    <string name="dua_travel_complete_journey_benefit">Yolcuyu, aracını, bagajını ve geride kalanları ilahi korumayla sarar.</string>
+
+    <string name="dua_travel_entrusting_resident_title">Yolcunun Geride Kalanlara Emanet Duası</string>
+    <string name="dua_travel_entrusting_resident_trans">Sizi, emanetleri hiç kaybolmayan Allah\'a emanet ediyorum.</string>
+    <string name="dua_travel_entrusting_resident_benefit">Yüce Allah\'ın himayesine bırakılan her şey yok olmaktan ve zarardan korunur.</string>
+
+    <string name="dua_travel_return_home_title">Yolculuktan Sağ Salim Dönüşte Okunacak Dua</string>
+    <string name="dua_travel_return_home_trans">Tövbe ederek, ibadet ederek ve Rabbimize hamdederek döndük.</string>
+    <string name="dua_travel_return_home_benefit">Yolculuk sonrası şehrine veya evine sağ salim dönerken okunur.</string>
+
+    <string name="dua_travel_entering_town_title">Yeni Bir Şehre veya Menzile Girerken Okunacak Dua</string>
+    <string name="dua_travel_entering_town_trans">Allahım, yedi göğün ve gölgelediklerinin Rabbi, yedi yerin ve taşıdıklarının Rabbi, şeytanların ve saptırdıklarının Rabbi, rüzgarların ve savurduklarının Rabbi! Bu şehrin hayrını, halkının hayrını ve içindeki şeylerin hayrını Senden istiyorum; bu şehrin şerrinden, halkının şerrinden ve içindeki şeylerin şerrinden Sana sığınırım.</string>
+    <string name="dua_travel_entering_town_benefit">Yolcuyu yabancı hastalıklardan, dürüst olmayan insanlardan ve yeni varış yerindeki talihsizliklerden korur.</string>
+
+    <!-- Food / Daily Life Duas -->
+    <string name="dua_food_before_eating_title">Yemek ve İçecekten Önce Okunacak Dua</string>
+    <string name="dua_food_before_eating_trans">Bismillah. Allahım, bize rızık olarak verdiklerini bize bereketli kıl ve bizi cehennem azabından koru.</string>
+    <string name="dua_food_before_eating_benefit">Yemeğe bereket katar, bedeni besler ve şeytanın sofraya ortak olmasını engeller.</string>
+
+    <string name="dua_food_forgot_bismillah_title">Yemek Başında Besmeleyi Unutanlar İçin</string>
+    <string name="dua_food_forgot_bismillah_trans">Başında da sonunda da Allah\'ın adıyla.</string>
+    <string name="dua_food_forgot_bismillah_benefit">Yemek yarısında hatırlansa bile yemeğin ilahi bereketini geri kazandırır.</string>
+
+    <string name="dua_food_after_eating_title">Yemekten Sonra Okunacak Dua (Geçmiş Günahlar Bağışlanır)</string>
+    <string name="dua_food_after_eating_trans">Beni besleyen ve bunda benim güç veya kuvvetim olmaksızın bana rızık veren Allah\'a hamdolsun.</string>
+    <string name="dua_food_after_eating_benefit">Peygamber (s.a.v.) yemekten sonra bunu okuyanın geçmiş küçük günahlarının bağışlanacağını buyurmuştur.</string>
+
+    <string name="dua_daily_washroom_enter_title">Tuvalete Girerken Okunacak Dua</string>
+    <string name="dua_daily_washroom_enter_trans">Bismillah. Allahım, erkek ve dişi pis şeytanlardan Sana sığınırım.</string>
+    <string name="dua_daily_washroom_enter_benefit">İnsan edepliği ile görünmez cinlerin bakışları arasında ruhani bir perde oluşturur.</string>
+
+    <string name="dua_daily_washroom_exit_title">Tuvaletten Çıkarken Okunacak Dua</string>
+    <string name="dua_daily_washroom_exit_trans">Senden bağışlanma dilerim. Zararlı atıkları benden gidererek bana rahatlık ve sağlık veren Allah\'a hamdolsun.</string>
+    <string name="dua_daily_washroom_exit_benefit">Sindirimin mucizesi ve bedensel sağlık için derin şükranı ifade eder.</string>
+
+    <string name="dua_daily_enter_home_title">Eve Girerken Okunacak Dua</string>
+    <string name="dua_daily_enter_home_trans">Allah\'ın adıyla girdik, Allah\'ın adıyla çıktık ve Rabbimize tevekkül ettik.</string>
+    <string name="dua_daily_enter_home_benefit">Şeytanın eve girmesini ve aileyle geceyi geçirmesini engeller.</string>
+
+    <string name="dua_daily_wearing_clothes_title">Yeni Elbise Giyerken Okunacak Dua</string>
+    <string name="dua_daily_wearing_clothes_trans">Beni bu elbiseyle giydiren ve bende güç veya kuvvet olmaksızın buna rızık veren Allah\'a hamdolsun.</string>
+    <string name="dua_daily_wearing_clothes_benefit">Alçakgönüllülüğü, örtünme nimetine şükrü besler ve geçmiş kusurları kefaret eder.</string>
+
+    <!-- Quranic Duas -->
+    <string name="dua_quranic_rabbana_atina_title">İki Dünyada İyilik (Rabbena Âtinâ)</string>
+    <string name="dua_quranic_rabbana_atina_trans">Rabbimiz! Bize dünyada iyilik ver ve ahirette de iyilik ver; bizi cehennem azabından koru.</string>
+    <string name="dua_quranic_rabbana_atina_benefit">Hz. Peygamber\'in (s.a.v.) en sık okuduğu dua; bu dünyanın ve ahiretin tüm iyiliğini bir araya getirir.</string>
+
+    <string name="dua_quranic_la_tuzigh_title">Kalbin Sapkınlıktan Korunması</string>
+    <string name="dua_quranic_la_tuzigh_trans">Rabbimiz! Bizi hidayete erdirdikten sonra kalplerimizi kaydırma; katından bize rahmet bağışla; şüphesiz Sen Vehhab\'sın.</string>
+    <string name="dua_quranic_la_tuzigh_benefit">Kalbi şüphelerden, ikiyüzlülükten, kafa karışıklığından ve manevi çöküşten korur.</string>
+
+    <string name="dua_quranic_zidni_ilma_title">İlmin Artması İçin Dua</string>
+    <string name="dua_quranic_zidni_ilma_trans">Rabbim! Faydalı ilmimi artır.</string>
+    <string name="dua_quranic_zidni_ilma_benefit">Allah\'ın Peygamberine (s.a.v.) artırmasını emrettiği dünya işlerinden tek şey.</string>
+
+    <string name="dua_quranic_patience_firmness_title">Zorluklara Karşı Sabır ve Zafer</string>
+    <string name="dua_quranic_patience_firmness_trans">Rabbimiz! Üzerimize sabır yağdır, ayaklarımızı sabit kıl ve kâfirler topluluğuna karşı bize yardım et.</string>
+    <string name="dua_quranic_patience_firmness_benefit" tools:ignore="StringEscaping">Calut\'a karşı Talut\'un salih ordusunun duasıdır; cesaret ve sarsılmaz iman aşılar.</string>
+
+    <string name="dua_quranic_perfect_light_title">Kıyamet Günü\'nde Nurun Tamamlanması</string>
+    <string name="dua_quranic_perfect_light_trans">Rabbimiz, nurumuzu tamamla ve bizi bağışla; şüphesiz Sen her şeye kadirsin.</string>
+    <string name="dua_quranic_perfect_light_benefit">Münafıkların ışığı söndüğünde Sırat Köprüsü\'nü geçen müminlerin niyazıdır.</string>
+
+    <string name="dua_quranic_musa_speech_title">Kolaylık ve Konuşma Fesahati (Hz. Musa)</string>
+    <string name="dua_quranic_musa_speech_trans">Rabbim! Göğsümü aç, işimi kolaylaştır, dilimin bağını çöz ki sözümü anlasınlar.</string>
+    <string name="dua_quranic_musa_speech_benefit">Sunum, konuşma, sınav ve göz korkutucu sorumluluklar öncesinde kaygıyı giderir.</string>
+
+    <!-- Health Duas -->
+    <string name="dua_health_ayyoob_healing_title">Hz. Eyyüb\'ün Şifa Duası</string>
+    <string name="dua_health_ayyoob_healing_trans">Gerçekten bana dert dokundu; Sen merhametlilerin en merhametlisisin.</string>
+    <string name="dua_health_ayyoob_healing_benefit">Hz. Eyyüb\'ün yıllar süren ağır hastalığından Allah tarafından iyileştirildiği alçakgönüllü duadır.</string>
+
+    <string name="dua_health_prophetic_ruqyah_title">Hastalık İçin Nebevi Rukye (Ezhibil-Be\'s)</string>
+    <string name="dua_health_prophetic_ruqyah_trans">Allahım, insanların Rabbi! Belayı gider ve onu şifalandır; Sen Şafi\'sin, Senin şifandan başka şifa yoktur; hiçbir hastalık bırakmayan bir şifa.</string>
+    <string name="dua_health_prophetic_ruqyah_benefit">Allah\'ın Rasulü (s.a.v.) sağ elini hasta kişinin üzerinde gezdirirken bu duayı okurdu.</string>
+
+    <string name="dua_health_hand_on_pain_title">Vücutta Ağrıyan Yere El Koymak</string>
+    <string name="dua_health_hand_on_pain_trans">Allah\'ın adıyla (üç kez). Hissettiğim ve korktuğum şeyin şerrinden Allah\'a ve O\'nun kudretine sığınırım (yedi kez).</string>
+    <string name="dua_health_hand_on_pain_benefit">Peygamber (s.a.v.) tarafından Osman ibn Ebi\'l-As\'a şiddetli fiziksel ağrı için öğretilmiş; hemen iyileşmiştir.</string>
+
+    <string name="dua_health_visiting_sick_title">Hasta Ziyaretinde Okunacak Dua</string>
+    <string name="dua_health_visiting_sick_trans">Zarar yok, Allah dilerse bu bir kefaret olsun. Allah\'tan diliyorum ki; Yüce Allah, Muhteşem Arşın Rabbi, seni iyileştirsin.</string>
+    <string name="dua_health_visiting_sick_benefit">Hastayı ziyaret eden ve bunu yedi kez okuyan kimse için, eceli gelmemişse, Allah şifa nasip eder.</string>
+
+    <string name="dua_health_seeing_afflicted_title">Bela İçindeki Birini Görünce Okunacak Dua</string>
+    <string name="dua_health_seeing_afflicted_trans">Seni yakaladığı bela ile beni yakalamayan ve beni yarattıklarının pek çoğundan üstün kılan Allah\'a hamdolsun.</string>
+    <string name="dua_health_seeing_afflicted_benefit">Kim bir bela sahibini görüp bunu sessizce kendi içinde okursa, o bela kendisine ömür boyu dokunmaz.</string>
+
+    <!-- Family Duas -->
+    <string name="dua_family_parents_mercy_title">Anne-Babaya Rahmet Duası</string>
+    <string name="dua_family_parents_mercy_trans">Rabbim! Ben küçükken beni yetiştirip büyüttükleri gibi Sen de onlara rahmet et.</string>
+    <string name="dua_family_parents_mercy_benefit">Yaşayan ve vefat etmiş anne-baba için süregelen sadaka niteliğindeki ilahi Kuran emridir.</string>
+
+    <string name="dua_family_parents_forgiveness_title">Anne-Baba ve Tüm Müminler İçin Bağışlanma Duası</string>
+    <string name="dua_family_parents_forgiveness_trans">Rabbimiz! Hesap kurulacağı günde beni, anne-babamı ve müminleri bağışla.</string>
+    <string name="dua_family_parents_forgiveness_benefit">Hz. İbrahim\'in tüm aileyi ebedi bağışlanmada birleştiren içten duasıdır.</string>
+
+    <string name="dua_family_righteous_offspring_title">Hayırlı Evlat Duası (Hz. Zekeriyya)</string>
+    <string name="dua_family_righteous_offspring_trans">Rabbim! Katından bana güzel bir nesil bağışla; şüphesiz Sen duayı işitensin.</string>
+    <string name="dua_family_righteous_offspring_benefit">Hz. Yahya\'nın mucizevi doğumuyla kabul edildi; salih ve şerefli torunlar getirir.</string>
+
+    <string name="dua_family_comfort_of_eyes_title">Eşler ve Çocukların Göz Nuru Olması</string>
+    <string name="dua_family_comfort_of_eyes_trans">Rabbimiz! Bize eşlerimizden ve soyumuzdan göz nuru olacaklar bağışla ve bizi takvalılara önder kıl.</string>
+    <string name="dua_family_comfort_of_eyes_benefit">Rahman\'ın gerçek kullarının (İbadurrahman) seçkin nişanıdır.</string>
+
+    <string name="dua_family_gratitude_parents_title">Anne-Babaya Şükür ve Dürüst Nesiller</string>
+    <string name="dua_family_gratitude_parents_trans">Rabbim! Bana ve anne-babama verdiğin nimete şükretmemi, Senin razı olacağın salih amel işlememi sağla ve soyumu hayırlı kıl. Şüphesiz Sana tövbe ettim ve ben Müslümanlardanım.</string>
+    <string name="dua_family_gratitude_parents_benefit">Nesiller boyunca derin bir huzur, bereket ve ömür boyu amellerin ilahi kabulünü getirir.</string>
+
+    <!-- Guidance Duas -->
+    <string name="dua_guidance_istikharah_complete_title">İstiharenin Tam Duası (Kararlarda Hidayet Arama)</string>
+    <string name="dua_guidance_istikharah_complete_trans">Allahım, ilminle Senden danışıyorum; kudretinle güç istiyorum ve büyük lütfundan diliyorum. Çünkü Sen güç yetirirsin, ben yetiremem; Sen bilirsin, ben bilemem; Sen gaybi bilensin. Allahım, bu işin benim dinim, geçimim ve işimin sonu için hayırlı olduğunu biliyorsan onu bana nasip et, kolaylaştır ve onda bana bereket ver. Bu işin benim dinim, geçimim ve işimin sonu için kötü olduğunu biliyorsan onu benden uzaklaştır, beni de ondan uzaklaştır; hayır neredeyse onu bana takdir et ve beni ona razı kıl.</string>
+    <string name="dua_guidance_istikharah_complete_benefit">Peygamber (s.a.v.) bu duayı Sahabeye her kararda Kuran\'dan bir sure öğretir gibi öğretirdi.</string>
+
+    <string name="dua_guidance_piety_chastity_title">Hidayet, Takva &amp; Kanaatkârlık Duası</string>
+    <string name="dua_guidance_piety_chastity_trans">Allahım, hidayet, takva, iffet ve kanaatkârlık istiyorum.</string>
+    <string name="dua_guidance_piety_chastity_benefit">Ruhani yükseliş, doğru ahlak ve insanlardan bağımsızlığın tüm temel sütunlarını bir araya getirir.</string>
+
+    <string name="dua_guidance_turner_of_hearts_title">Kalbin Sabitliği (Yâ Mukallibel-Kulûb)</string>
+    <string name="dua_guidance_turner_of_hearts_trans">Ey kalpleri çeviren! Kalbimi Senin dinin üzerinde sabit kıl.</string>
+    <string name="dua_guidance_turner_of_hearts_benefit">Peygamber\'in (s.a.v.) hayatı boyunca en sık okuduğu duadır.</string>
+
+    <string name="dua_guidance_director_of_hearts_title">Kalpleri İlahi İtaate Yönlendirme</string>
+    <string name="dua_guidance_director_of_hearts_trans">Allahım, kalpleri çeviren! Kalplerimizi Senin itaatine yönlendir.</string>
+    <string name="dua_guidance_director_of_hearts_benefit">Peygamber (s.a.v.) tüm kalplerin Rahman\'ın iki parmağı arasında olduğunu ve O\'nun onları dilediği gibi çevirdiğini açıkladı.</string>
+
+    <string name="dua_guidance_straight_path_title">Doğruluk ve Dürüstlük İçin Dua</string>
+    <string name="dua_guidance_straight_path_trans">Allahım, bana hidayet ver ve beni doğru tut.</string>
+    <string name="dua_guidance_straight_path_benefit">Peygamber (s.a.v.) tarafından Ali ibn Ebi Talib\'e öğretildi; Ali (r.a.) şöyle dedi: "Allahım, bana hidayet ver ve beni doğru tut, de; hidayetle doğru yolu izlemeyi, doğrulukla da bir okun düzlüğünü kastet."</string>
+
+    <!-- Allah's 99 Names - Meanings and Explanations -->
+    <string name="name_meaning_1">Rahmân — Sonsuz Merhamet Sahibi</string>
+    <string name="name_exp_1">Bu dünyada tüm yaratılmışlara karşı bol merhameti olan Zat.</string>
+    <string name="name_meaning_2">Rahîm — Özel Merhamet Sahibi</string>
+    <string name="name_exp_2">Müminlere kesintisiz ve bol rahmetini lütfeden Zat.</string>
+    <string name="name_meaning_3">Melik — Mutlak Hükümdar</string>
+    <string name="name_exp_3">Tüm varlıkların ve mülkün egemen sahibi ve mutlak hükümdarı olan Zat.</string>
+    <string name="name_meaning_4">Kuddûs — Her Türlü Noksanlıktan Münezzeh</string>
+    <string name="name_exp_4">Her türlü eksiklik ve kusurdan tamamen arınmış olan saf ve pak Zat.</string>
+    <string name="name_meaning_5">Selâm — Esenlik Kaynağı</string>
+    <string name="name_exp_5">Her türlü hatadan uzak olan, barış ve güvenliği bahşeden Zat.</string>
+    <string name="name_meaning_6">Mü\'min — Güven Veren</string>
+    <string name="name_exp_6">Güvenliğin güvencesi olan ve müminlere tüm vaatlerini yerine getiren Zat.</string>
+    <string name="name_meaning_7">Müheymin — Her Şeyi Gözeten</string>
+    <string name="name_exp_7">Her şeyi gözetip koruyan ve tanıklık eden denetleyici Zat.</string>
+    <string name="name_meaning_8">Azîz — Her Şeye Galip</string>
+    <string name="name_exp_8">Gücü ve kudreti asla alt edilemeyen yenilmez Zat.</string>
+    <string name="name_meaning_9">Cebbâr — Dilediğini Zorla Yaptıran</string>
+    <string name="name_exp_9">Kırılan her şeyi onaran ve mutlak iradesini uygulayan ıslah edici Zat.</string>
+    <string name="name_meaning_10">Mütekebbir — Büyüklük Sahibi</string>
+    <string name="name_exp_10">Gerçek anlamda büyük olan ve tüm yaratılmışın üzerinde yüce olan Zat.</string>
+    <string name="name_meaning_11">Hâlık — Yaratan</string>
+    <string name="name_exp_11">Her şeyi yoktan var eden Zat.</string>
+    <string name="name_meaning_12">Bâri — Yoktan Var Eden</string>
+    <string name="name_exp_12">Önceki bir örnek olmaksızın mükemmel oranlarla yaratan Zat.</string>
+    <string name="name_meaning_13">Musavvir — Şekil Veren</string>
+    <string name="name_exp_13">Yaratılan her varlığa ayrı biçim ve güzellik kazandıran tasarımcı Zat.</string>
+    <string name="name_meaning_14">Gaffâr — Çok Bağışlayan</string>
+    <string name="name_exp_14">Günahları sürekli bağışlayan ve kusurları örten Zat.</string>
+    <string name="name_meaning_15">Kahhâr — Her Şeye Hükmeden</string>
+    <string name="name_exp_15">Tüm yaratılmış üzerinde tam egemenliği olan Zat.</string>
+    <string name="name_meaning_16">Vehhâb — Çok Bağışlayan</string>
+    <string name="name_exp_16">Hiçbir karşılık beklemeksizin sürekli hediyeler veren Zat.</string>
+    <string name="name_meaning_17">Rezzâk — Rızık Veren</string>
+    <string name="name_exp_17">Akıl, beden ve ruha rızık sağlayan Zat.</string>
+    <string name="name_meaning_18">Fettâh — Her Şeyi Açan</string>
+    <string name="name_exp_18">Rahmet, zafer ve ilim kapılarını açan Zat.</string>
+    <string name="name_meaning_19">Alîm — Her Şeyi Bilen</string>
+    <string name="name_exp_19">Bilgisi açık ve gizli her şeyi kuşatan her şeyi bilen Zat.</string>
+    <string name="name_meaning_20">Kâbız — Tutan</string>
+    <string name="name_exp_20">Rızkı ilahi hikmetle kısan Zat.</string>
+    <string name="name_meaning_21">Bâsıt — Genişleten</string>
+    <string name="name_exp_21">Kalpleri ve rızkı cömertçe genişleten ve büyüten Zat.</string>
+    <string name="name_meaning_22">Hâfid — Alçaltan</string>
+    <string name="name_exp_22">Zalimleri alçaltan ve dilediğini aşağıya indiren Zat.</string>
+    <string name="name_meaning_23">Râfi — Yükselten</string>
+    <string name="name_exp_23">Müminleri onur, iman ve statü bakımından yükselten Zat.</string>
+    <string name="name_meaning_24">Muiz — İzzet Veren</string>
+    <string name="name_exp_24">Doğruluk yolunu izleyenlere onur ve itibar bağışlayan Zat.</string>
+    <string name="name_meaning_25">Müzil — Zillete Düşüren</string>
+    <string name="name_exp_25">Kibri ve isyanı rezil eden Zat.</string>
+    <string name="name_meaning_26">Semî — Her Şeyi İşiten</string>
+    <string name="name_exp_26">Her sesi, duayı ve fısıltıyla söylenen düşünceyi işiten Zat.</string>
+    <string name="name_meaning_27">Basîr — Her Şeyi Gören</string>
+    <string name="name_exp_27">Her gizli hareketi ve sır içindeki eylemi gören Zat.</string>
+    <string name="name_meaning_28">Hakem — Hükmeden</string>
+    <string name="name_exp_28">Hükmü bozulamayan yüce hakeme olan Zat.</string>
+    <string name="name_meaning_29">Adl — Tam Adaletli</string>
+    <string name="name_exp_29">Kimseye zulmetmeyen mutlak adaletin somutlaşması olan Zat.</string>
+    <string name="name_meaning_30">Latîf — İnce ve Şefkatli</string>
+    <string name="name_exp_30">İnce derinlikleri bilen ve görünmeyen yollarla lütuf veren Zat.</string>
+    <string name="name_meaning_31">Habîr — Her Şeyden Haberdar</string>
+    <string name="name_exp_31">Her şeyin iç gerçekliğini ve sırlarını bilen Zat.</string>
+    <string name="name_meaning_32">Halîm — Çok Yumuşak Huylu</string>
+    <string name="name_exp_32">Cezalandırmada acele etmeyen ve tövbe için vakit tanıyan Zat.</string>
+    <string name="name_meaning_33">Azîm — Çok Büyük</string>
+    <string name="name_exp_33">İnsan kavrayışını aşan yüce büyüklüğe sahip olan Zat.</string>
+    <string name="name_meaning_34">Gafûr — Çok Affedici</string>
+    <string name="name_exp_34">Bağışlaması müminlerin en büyük günahlarını örten Zat.</string>
+    <string name="name_meaning_35">Şekûr — Şükrün Karşılığını Veren</string>
+    <string name="name_exp_35">En küçük iyi ameller için bile bol bol ödüllendiren Zat.</string>
+    <string name="name_meaning_36">Aliyy — Çok Yüce</string>
+    <string name="name_exp_36">Rütbe, otorite ve statü bakımından tüm yaratılmışın üzerinde yüce olan Zat.</string>
+    <string name="name_meaning_37">Kebîr — Sonsuz Büyük</string>
+    <string name="name_exp_37">Azameti tüm hayal gücünü aşan sonsuz derecede büyük olan Zat.</string>
+    <string name="name_meaning_38">Hafîz — Koruyan ve Muhafaza Eden</string>
+    <string name="name_exp_38">Evreni koruyan ve tüm amelleri kaydeden bekçi Zat.</string>
+    <string name="name_meaning_39">Mukît — Besleyen</string>
+    <string name="name_exp_39">Tüm canlılara besin ve güç sağlayan Zat.</string>
+    <string name="name_meaning_40">Hasîb — Hesap Gören</string>
+    <string name="name_exp_40">Kendisine güvenenlere yeten ve tam hesap tutan Zat.</string>
+    <string name="name_meaning_41">Celîl — Büyük ve Yüce</string>
+    <string name="name_exp_41">Muhteşem ihtişam, yücelik ve mükemmellik sahibi olan Zat.</string>
+    <string name="name_meaning_42">Kerîm — Çok Cömert</string>
+    <string name="name_exp_42">İstenmeksizin sonsuz nimetler bağışlayan bol kerem sahibi Zat.</string>
+    <string name="name_meaning_43">Rakîb — Daima Gözetleyen</string>
+    <string name="name_exp_43">Göklerde ve yerde hiçbir şeyin gizli kalmadığı her şeyi izleyen bekçi Zat.</string>
+    <string name="name_meaning_44">Mücîb — Duaları Kabul Eden</string>
+    <string name="name_exp_44">İhtiyaç sahiplerinin yalvarış ve dualarını işitip cevaplayan Zat.</string>
+    <string name="name_meaning_45">Vâsi — Her Şeyi Kuşatan</string>
+    <string name="name_exp_45">Rahmeti, ilmi ve hükümranlığı sınır tanımayan sonsuz Zat.</string>
+    <string name="name_meaning_46">Hakîm — Her Şeyi Hikmetle Yapan</string>
+    <string name="name_exp_46">Her hükmünde ve yaratışında üstün hikmete sahip olan Zat.</string>
+    <string name="name_meaning_47">Vedûd — Seven</string>
+    <string name="name_exp_47">Salih kullarını seven ve tüm bağlılığa layık olan şefkatli Zat.</string>
+    <string name="name_meaning_48">Mecîd — Çok Şanlı ve Şerefli</string>
+    <string name="name_exp_48">Özü ve eylemleri onur ve görkemle dolu olan en yüce şerefli Zat.</string>
+    <string name="name_meaning_49">Bâis — Yeniden Dirilten</string>
+    <string name="name_exp_49">Kıyamet Günü\'nde ölüleri yeniden dirilten Zat.</string>
+    <string name="name_meaning_50">Şehîd — Her Şeye Tanıklık Eden</string>
+    <string name="name_exp_50">Tüm olayları ve insan eylemlerini gözlemleyen yüce tanık Zat.</string>
+    <string name="name_meaning_51">Hakk — Mutlak Gerçek</string>
+    <string name="name_exp_51">Varlığı inkâr edilemez, ezeli ve değişmez olan mutlak gerçek Zat.</string>
+    <string name="name_meaning_52">Vekîl — Güvenilir Vekil</string>
+    <string name="name_exp_52">Tüm yaratılmışın tam güven duyduğu güvenilir bekçi Zat.</string>
+    <string name="name_meaning_53">Kaviyy — Çok Güçlü</string>
+    <string name="name_exp_53">Hiçbir zaman zayıflamayan veya solmayan tükenmez güce sahip Zat.</string>
+    <string name="name_meaning_54">Metîn — Çok Sağlam</string>
+    <string name="name_exp_54">Gücü yenilmez ve tamamen sarsılmaz olan sebat sahibi Zat.</string>
+    <string name="name_meaning_55">Veliyy — Koruyucu Dost</string>
+    <string name="name_exp_55">Müminleri koruyan, yardım eden ve yönlendiren destekçi müttefik Zat.</string>
+    <string name="name_meaning_56">Hamîd — Övgüye Layık</string>
+    <string name="name_exp_56">Her varlıktan tüm hayranlık, minnet ve övgüyü hak eden Zat.</string>
+    <string name="name_meaning_57">Muhsî — Her Şeyi Sayan</string>
+    <string name="name_exp_57">Varlıktaki her ayrıntıyı ve eylemi numaralandıran ve kaydeden Zat.</string>
+    <string name="name_meaning_58">Mübdi — İlk Yaratan</string>
+    <string name="name_exp_58">Evreni daha önce hiç örneği olmaksızın yoktan yaratan başlatıcı Zat.</string>
+    <string name="name_meaning_59">Muîd — Yeniden Yaratan</string>
+    <string name="name_exp_59">Tüm yaratılmışı yok olduktan sonra yeniden dirilten Zat.</string>
+    <string name="name_meaning_60">Muhyî — Hayat Veren</string>
+    <string name="name_exp_60">Varlıklara hayat, bilinç ve ruh bahşeden Zat.</string>
+    <string name="name_meaning_61">Mümît — Öldüren</string>
+    <string name="name_exp_61">Her canlı ruhun tayin edilmiş sonunu belirleyen ölümü yaratan Zat.</string>
+    <string name="name_meaning_62">Hayy — Daima Diri</string>
+    <string name="name_exp_62">Dinlenmeye ihtiyacı olmayan ve asla yok olmayacak olan ebedi diri Zat.</string>
+    <string name="name_meaning_63">Kayyûm — Her Şeyi Ayakta Tutan</string>
+    <string name="name_exp_63">Her şeyin varlığını koruyan ve sürdüren Zat.</string>
+    <string name="name_meaning_64">Vâcid — İstediğini Bulan</string>
+    <string name="name_exp_64">Dilediği her şeyi kolaylıkla gerçekleştiren ve sahip olan Zat.</string>
+    <string name="name_meaning_65">Mâcid — Şanlı ve Yüce</string>
+    <string name="name_exp_65">Cömertliği ve ihtişamı sınırsız olan asil ve muhteşem Zat.</string>
+    <string name="name_meaning_66">Vâhid — Bir ve Tek</string>
+    <string name="name_exp_66">Niteliklerinde ortağı, benzeri veya eşi bulunmayan eşsiz Zat.</string>
+    <string name="name_meaning_67">Ahad — Tek ve Benzersiz</string>
+    <string name="name_exp_67">Parçaları, başlangıcı veya sonu olmayan tek ve bölünmez gerçeklik olan Zat.</string>
+    <string name="name_meaning_68">Samed — Hiçbir Şeye Muhtaç Olmayan</string>
+    <string name="name_exp_68">Her yaratılmışın her ihtiyacı için kendisine muhtaç olduğu kendi kendine yeten Zat.</string>
+    <string name="name_meaning_69">Kâdir — Her Şeye Gücü Yeten</string>
+    <string name="name_exp_69">İradesine göre her şeyi yapmaya gücü yeten her şeye muktedir Zat.</string>
+    <string name="name_meaning_70">Muktedir — Kudret Sahibi</string>
+    <string name="name_exp_70">Her hükmü yöneten üstün otoritesi ve gücü olan her şeye muktedir Zat.</string>
+    <string name="name_meaning_71">Mukaddim — Öne Alan</string>
+    <string name="name_exp_71">İlahi hikmet ve zamanlamayla dilediğini öne çıkaran Zat.</string>
+    <string name="name_meaning_72">Muahhir — Erteleyici</string>
+    <string name="name_exp_72">Adalete göre dilediğini erteleyip geciktiren Zat.</string>
+    <string name="name_meaning_73">Evvel — İlk</string>
+    <string name="name_exp_73">Varlığı tüm yaratılmışın önüne geçen ve başlangıcı olmayan ezeli Zat.</string>
+    <string name="name_meaning_74">Âhir — Son</string>
+    <string name="name_exp_74">Tüm yaratılmış sona erdikten sonra varlığı sürekli devam eden ebedi Zat.</string>
+    <string name="name_meaning_75">Zâhir — Açıkça Görünen</string>
+    <string name="name_exp_75">İşaretleri ve gücü evren boyunca açıkça görünen aşikâr Zat.</string>
+    <string name="name_meaning_76">Bâtın — Gizli</string>
+    <string name="name_exp_76">İnsan gözünden gizlenen, ancak en derin sırları bilen Zat.</string>
+    <string name="name_meaning_77">Vâlî — Her Şeyi Yöneten</string>
+    <string name="name_exp_77">Tüm yaratılmışı yöneten ve yönlendiren egemen hükümdar Zat.</string>
+    <string name="name_meaning_78">Müteâlî — Pek Yüce</string>
+    <string name="name_exp_78">İnsan hayal gücünün ve her türlü eksikliğin çok ötesine yükselen yüce Zat.</string>
+    <string name="name_meaning_79">Berr — İyilik Kaynağı</string>
+    <string name="name_exp_79">İyiliği ve bol lütfu her şeyi kuşatan hayır sahibi Zat.</string>
+    <string name="name_meaning_80">Tevvâb — Tövbeleri Kabul Eden</string>
+    <string name="name_exp_80">Dönen kulların samimi tövbelerini sürekli kabul eden Zat.</string>
+    <string name="name_meaning_81">Müntekim — Hakkı Alan</string>
+    <string name="name_exp_81">Pişmanlık duymayan zalimleri ve zorbaları adaletle cezalandıran Zat.</string>
+    <string name="name_meaning_82">Afüvv — Çok Affeden</string>
+    <string name="name_exp_82">Günahları tamamen silen ve suçları affeden Zat.</string>
+    <string name="name_meaning_83">Raûf — Çok Şefkatli</string>
+    <string name="name_exp_83">İnce merhameti ve şefkati mücadele eden kalpleri teselli eden Zat.</string>
+    <string name="name_meaning_84">Mâlikü\'l-Mülk — Mülkün Ebedi Sahibi</string>
+    <string name="name_exp_84">Tüm hükümranlığın, krallıkların ve mülkün ebedi sahibi olan Zat.</string>
+    <string name="name_meaning_85">Zü\'l-Celâl ve\'l-İkrâm — Celal ve İkram Sahibi</string>
+    <string name="name_exp_85">Muhteşem haşmet, üstün saygınlık ve cömert ikram sahibi olan Zat.</string>
+    <string name="name_meaning_86">Muksit — Herkese Hakkını Veren</string>
+    <string name="name_exp_86">Mükemmel hakkaniyet ve denge tesis eden tarafsız hakim Zat.</string>
+    <string name="name_meaning_87">Câmi — Her Şeyi Toplayan</string>
+    <string name="name_exp_87">Kıyamet Günü\'nde tüm insanlığı bir araya toplayacak olan Zat.</string>
+    <string name="name_meaning_88">Ganiyy — Her Şeyden Müstağni</string>
+    <string name="name_exp_88">Hiçbir şeye muhtaç olmayan, göklerde ve yerde bulunan her şeyin ise O\'na muhtaç olduğu Zat.</string>
+    <string name="name_meaning_89">Muğnî — Zenginleştiren</string>
+    <string name="name_exp_89">Dilediğine servet, kanaat ve tatmin bağışlayan Zat.</string>
+    <string name="name_meaning_90">Mâni — Zarar Vermeyi Engelleyen</string>
+    <string name="name_exp_90">İlahi hikmetle zarardan koruyan ve men eden Zat.</string>
+    <string name="name_meaning_91">Dârr — Elem Veren</string>
+    <string name="name_exp_91">Hikmeti, müminleri arındırmak için zorluklara ve sıkıntılara izin veren Zat.</string>
+    <string name="name_meaning_92">Nâfi — Fayda Veren</string>
+    <string name="name_exp_92">Varlıkta tüm iyiliği, faydayı ve nimetleri yaratan Zat.</string>
+    <string name="name_meaning_93">Nûr — Işık</string>
+    <string name="name_exp_93">Kâinatı aydınlatan ve kalplere ışık getiren rehber Zat.</string>
+    <string name="name_meaning_94">Hâdî — Hidayet Eden</string>
+    <string name="name_exp_94">Arayanları hak yoluna yönlendiren hidayet bahşeden Zat.</string>
+    <string name="name_meaning_95">Bedî — Eşsiz Yaratıcı</string>
+    <string name="name_exp_95">Muhteşem, emsalsiz yaratışların ve evrensel uyumun kaynağı olan Zat.</string>
+    <string name="name_meaning_96">Bâkî — Ebedi Olan</string>
+    <string name="name_exp_96">Tüm yaratılmış yok olduktan sonra varlığı sonsuza dek süren ebedi Zat.</string>
+    <string name="name_meaning_97">Vâris — Her Şeyin Varisi</string>
+    <string name="name_exp_97">Hayat sona erdiğinde tüm krallıkların kendisine döndüğü yüce varis Zat.</string>
+    <string name="name_meaning_98">Reşîd — Doğru Yola İleten</string>
+    <string name="name_exp_98">Tüm işleri yanılmaz bir hikmetle yönlendiren yüce rehber Zat.</string>
+    <string name="name_meaning_99">Sabûr — Çok Sabırlı</string>
+    <string name="name_exp_99">Acele etmeyen ve mükemmel ilahi sabırla hareket eden zamansız Zat.</string>
+
+
+    <string name="_100_ads_free_prayer_times_qibla_amp_tasbeeh">%100 Reklamsız Namaz Vakitleri, Kıble ve Tesbih</string>
+    <string name="upgrade">Yükselt</string>
+    <string name="warship">İbadet</string>
+    <string name="without_distractions">Dikkat Dağıtıcı Olmadan</string>
+    <string name="enjoy_a_peaceful_100_ads_free_experience">%100 reklamsız huzurlu bir deneyimin keyfini çıkarın</string>
+    <string name="smoother_amp_faster"><![CDATA[Daha Akıcı ve Hızlı]]></string>
+
 
 </resources>

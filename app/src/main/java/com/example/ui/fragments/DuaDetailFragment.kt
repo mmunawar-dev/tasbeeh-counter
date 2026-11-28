@@ -21,36 +21,40 @@ class DuaDetailFragment : BaseFragment<FragmentDuaDetailBinding>(FragmentDuaDeta
 
         val currentDua = viewModel.uiState.value.selectedDuaItem
         if (currentDua != null) {
-            binding.tvDetailDuaTitle.text = currentDua.title
+            val ctx = requireContext()
+            val localizedTitle = currentDua.getTitle(ctx)
+            val localizedTrans = currentDua.getTranslation(ctx)
+            val localizedBenefit = currentDua.getBenefit(ctx)
+            binding.tvDetailDuaTitle.text = localizedTitle
             binding.tvDetailDuaRef.text = currentDua.reference
             binding.tvDetailDuaArabic.text = currentDua.arabic
             binding.tvDetailDuaTransliteration.text = currentDua.transliteration
-            binding.tvDetailDuaTranslation.text = "“${currentDua.translation}”"
-            binding.tvDetailDuaBenefit.text = currentDua.benefit
+            binding.tvDetailDuaTranslation.text = "“$localizedTrans”"
+            binding.tvDetailDuaBenefit.text = localizedBenefit
 
             binding.btnDuaDetailShare.setOnClickListener {
                 val shareBody = buildString {
-                    append(currentDua.title)
+                    append(localizedTitle)
                     append("\n\n")
                     append(currentDua.arabic)
                     append("\n\n")
                     append(currentDua.transliteration)
                     append("\n\n\"")
-                    append(currentDua.translation)
+                    append(localizedTrans)
                     append("\"\n\n")
-                    append("Reference: ")
+                    append(getString(com.example.R.string.reference_prefix))
                     append(currentDua.reference)
-                    if (currentDua.benefit.isNotBlank()) {
-                        append("\nBenefit: ")
-                        append(currentDua.benefit)
+                    if (localizedBenefit.isNotBlank()) {
+                        append("\n")
+                        append(getString(com.example.R.string.benefit_format, localizedBenefit))
                     }
                 }
                 val intent = Intent(Intent.ACTION_SEND).apply {
                     type = "text/plain"
-                    putExtra(Intent.EXTRA_SUBJECT, currentDua.title)
+                    putExtra(Intent.EXTRA_SUBJECT, localizedTitle)
                     putExtra(Intent.EXTRA_TEXT, shareBody)
                 }
-                startActivity(Intent.createChooser(intent, "Share Supplication"))
+                startActivity(Intent.createChooser(intent, getString(com.example.R.string.share_supplication)))
             }
         } else {
             findNavController().navigateUp()

@@ -13,7 +13,9 @@ import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
+import com.adkit.attach
 import com.example.R
+import com.example.ads.Placements
 import com.example.calculation.QiblaCalculator
 import com.example.databinding.FragmentQiblaBinding
 import com.example.databinding.ItemCompassStyleBinding
@@ -38,15 +40,9 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
     super.onViewCreated(view, savedInstanceState)
 
-    // Equivalent of Compose statusBarsPadding()
-    ViewCompat.setOnApplyWindowInsetsListener(binding.qiblaRoot) { v, insets ->
-      val bars = insets.getInsets(WindowInsetsCompat.Type.statusBars())
-      v.setPadding(v.paddingLeft, bars.top, v.paddingRight, v.paddingBottom)
-      insets
-    }
-    ViewCompat.requestApplyInsets(binding.qiblaRoot)
+    binding.adSlotQibla.attach(viewLifecycleOwner, Placements.qiblaDirectionBanner)
 
-    binding.backBtn.setOnClickListener { findNavController().navigateUp() }
+    binding.btnQiblaBack.setOnClickListener { findNavController().navigateUp() }
 
     val openCitySelect = View.OnClickListener {
       findNavController().navigateWithSlide(R.id.citySelectFragment)
@@ -69,7 +65,7 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
       viewModel.uiState.collectLatest { state ->
         val city = state.selectedCity
         binding.tvQiblaCity.text = city.displayName
-        binding.tvQiblaBearing.text = "Bearing: ${state.qiblaBearingDegrees.toInt()}° from North"
+        binding.tvQiblaBearing.text = getString(R.string.bearing_from_north_format, state.qiblaBearingDegrees.toInt())
         binding.tvQiblaDistance.text = "${QiblaCalculator.calculateDistanceKm(city.latitude, city.longitude)} km"
         renderStyleSelection(state.selectedCompassStyle)
       }
@@ -91,7 +87,7 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
     CompassStyle.values().forEach { style ->
       val item = ItemCompassStyleBinding.inflate(inflater, binding.llCompassStyles, false)
       item.ivCompassPreview.setImageResource(previewDrawableFor(style))
-      item.tvStyleTitle.text = style.title
+      item.tvStyleTitle.text = if (style.titleRes != 0) getString(style.titleRes) else style.title
       item.root.setOnClickListener { viewModel.setCompassStyle(style) }
       styleBindings[style] = item
       binding.llCompassStyles.addView(item.root)
@@ -146,9 +142,9 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
       return
     }
     val turnDifference = (relativeQiblaAngle + 360f) % 360f
-    val turnDirection = if (turnDifference in 1f..180f) "right \u2794" else "left \u2B05"
+    val turnDirection = if (turnDifference in 1f..180f) "${getString(R.string.turn_right)} \u2794" else "${getString(R.string.turn_left)} \u2B05"
     val degreesRemaining = if (turnDifference <= 180f) turnDifference.toInt() else (360 - turnDifference).toInt()
-    val text = "Rotate phone $turnDirection ($degreesRemaining° to align)"
+    val text = getString(R.string.rotate_phone_format, turnDirection, degreesRemaining)
     if (force || lastAligned != false) {
       b.llQiblaAligned.visibility = View.GONE
       b.llQiblaRotate.visibility = View.VISIBLE

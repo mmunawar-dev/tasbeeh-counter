@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">سکینہ</string>
+    <string name="app_name">نماز کے اوقات اور تسبیح</string>
     <string name="sakinah_plus">سکینہ پلس</string>
 
     <!-- General / Navigation -->
@@ -95,9 +95,6 @@
     <string name="tap_to_increment">ذکر شمار کرنے کے لیے دانہ یا اسکرین چھوئیں</string>
 
     <!-- Settings Screen Additional -->
-    <string name="sakinah_plus_vip">سکینہ پلس VIP</string>
-    <string name="sakinah_plus_vip_subtitle">اشتہار سے پاک، اذان آڈیو اور ویجٹس</string>
-    <string name="go_premium_arrow">پریمیم حاصل کریں ←</string>
     <string name="fiqh_val_default">حنفی • کراچی</string>
     <string name="prayer_notif_subtitle">اذان آڈیو، وائبریشن اور وقت کی ترتیب</string>
     <string name="share_subtitle">خاندان اور دوستوں کے ساتھ سکون بانٹیں</string>
@@ -178,9 +175,15 @@
     <string name="official_broadcast">سرکاری 24/7 ایچ ڈی نشریات</string>
     <string name="live_badge_24_7">لائیو 24/7</string>
     <string name="watching_count">48.2K دیکھ رہے ہیں</string>
+    <!-- Live Stream -->
+    <string name="live_makkah_arabic_title">بث مباشر من المسجد الحرام بمكة المكرمة</string>
+    <string name="live_madinah_arabic_title">بث مباشر من المسجد النبوي الشريف</string>
     <string name="masjid_al_haram">مسجد الحرام، مکہ مکرمہ</string>
-    <string name="saudi_quran_tv">سعودی قرآن ٹی وی (القرآن الكريم)</string>
+    <string name="saudi_quran_tv">سعودی قرآن ٹی وی (قناة القرآن الكريم)</string>
     <string name="makkah_stream_desc">خانہ کعبہ سے نمازوں، طواف اور تلاوتِ قرآن کی 24 گھنٹے مسلسل لائیو نشریات۔</string>
+    <string name="masjid_nabawi">مسجد نبوی شریف، مدینہ منورہ</string>
+    <string name="saudi_sunnah_tv">سعودی سنت ٹی وی (قناة السنة النبوية)</string>
+    <string name="madinah_stream_desc">مسجد نبوی سے نمازوں، روضۂ اقدس کی زیارت اور پرسکون تلاوت کی 24 گھنٹے مسلسل لائیو نشریات۔</string>
     <string name="watch_stream_youtube">یوٹیوب پر مکمل ایچ ڈی لائیو دیکھیں ↗</string>
 
     <!-- Premium Screen Extra -->
@@ -213,5 +216,727 @@
     <string name="yearly_billed_desc">$1.66 / ماہ سالانہ بلنگ</string>
     <string name="lifetime_sadaqah">صدقہ جاریہ لائف ٹائم</string>
     <string name="lifetime_perpetual_desc">ہمیشہ کے لیے ایک بار کی رکنیت</string>
+
+    <!-- Premium Screen Localized Strings -->
+    <string name="deen_premium">دین پریمیم</string>
+    <string name="elevate_your">بہتر بنائیں اپنی </string>
+    <string name="daily_worship">روزمرہ عبادات</string>
+    <string name="premium_hero_subtitle">بغیر کسی تعطل کے نماز کے اوقات اور درست قبلہ</string>
+    <string name="feature_ad_free_exp">اشتہارات سے مکمل پاک</string>
+    <string name="feature_ad_free_short">اشتہارات سے پاک</string>
+    <string name="feature_fast_access">نہایت تیز رفتار رسائی</string>
+    <string name="feature_fast_access_short">تیز رسائی</string>
+    <string name="one_month_payment">ایک ماہ کی ادائیگی</string>
+    <string name="one_time_payment_caps">ایک بار ادائیگی</string>
+    <string name="lifetime_plan_title">لائف ٹائم پلان</string>
+    <string name="per_once">/ ایک بار</string>
+    <string name="recommended">تجویز کردہ</string>
+    <string name="premium_disclaimer_monthly">آپ سے ماہانہ ایک بار چارج کیا جائے گا۔ سبسکرپشن تاریخِ خریداری سے خودکار طور پر تجدید ہوگی۔ آپ کسی بھی وقت منسوخ کر سکتے ہیں۔</string>
+    <string name="premium_disclaimer_renew">ایک بار ادائیگی ہوگی۔ خودکار تجدید ہوگی۔ کسی بھی وقت منسوخ کریں۔</string>
+
+    <!-- Allah\'s Names Screen Localized Strings -->
+    <string name="listen_learn_reflect">سنیں • سیکھیں • غور کریں</string>
+    <string name="play_start_listening">سننا شروع کریں</string>
+    <string name="spiritual_significance">روحانی اہمیت</string>
+    <string name="name_number_format">نام #%1$d</string>
+    <string name="search_by_name_or_meaning">نام یا معنی کے ذریعے تلاش کریں...</string>
+
+    <!-- Fiqh &amp; Prayer Settings Localized Strings -->
+    <string name="starts_caps">شروع</string>
+    <string name="ends_caps">اختتام</string>
+    <string name="notification_mode">نوٹیفکیشن موڈ</string>
+    <string name="sunnah_guidance">سنت کی رہنمائی</string>
+    <string name="madhab_method">فقہی مسلک / طریقہ</string>
+    <string name="calculation_source">حساب کا ذریعہ</string>
+    <string name="method_format">طریقہ: %1$s</string>
+    <string name="madhab_format">مسلک: %1$s</string>
+    <string name="used_in_format">مستعمل: %1$s</string>
+    <string name="hanafi_asr_desc">عصر کا وقت تب شروع ہوتا ہے جب سایہ شے کے دو گنا ہو جائے</string>
+    <string name="karachi_method_desc">مستعمل: پاکستان، بنگلہ دیش، بھارت، افغانستان</string>
+
+    <!-- Home Screen Localized Strings -->
+    <string name="masjid_al_haram_24_7">مسجد الحرام • ۲۴/۷</string>
+    <string name="al_masjid_an_nabawi_24_7">مسجد نبوی شریف • ۲۴/۷</string>
+    <string name="ends_time_format">اختتام %1$s</string>
+    <string name="started_time_format">شروع ہوا %1$s</string>
+    <string name="starts_time_format">شروع ہوگا %1$s</string>
+    <string name="aladhan_api_source">%1$s • الاذان اے پی آئی</string>
+    <string name="watch_on_youtube">یوٹیوب پر دیکھیں</string>
+    <string name="full_hd_official_channel">فل ایچ ڈی • آفیشل چینل</string>
+    <string name="streaming_live_from_format">براہِ راست نشریات: %1$s</string>
+
+    <!-- Duas Screen Localized Strings -->
+    <string name="search_duas_hint">دعائیں یا کیٹیگری تلاش کریں...</string>
+    <string name="benefit_format">فضیلت: %1$s</string>
+    <string name="duas_count_format">%1$d دعائیں</string>
+    <string name="category_morning_evening">صبح و شام</string>
+    <string name="category_morning_evening_desc">مومن کے لیے صبح و شام کا حصنِ حصین</string>
+    <string name="dua_count_single">۱ دعا</string>
+    <string name="dua_cat_morning_evening">صبح و شام کے اذکار</string>
+    <string name="dua_cat_desc_morning_evening">صبح و شام کی حفاظت، روحانی نور اور شکر گزاری۔</string>
+    <string name="dua_cat_prayer">نماز اور بعد کے اذکار</string>
+    <string name="dua_cat_desc_prayer">سجدہ، رکوع، تشہد اور فرض نماز کے بعد کے مسنون اذکار۔</string>
+    <string name="dua_cat_protection">حفاظت اور پناہ کی دعائیں</string>
+    <string name="dua_cat_desc_protection">نظر بد، حسد، شیطان اور ہر ناگہانی آفت سے پناہ۔</string>
+    <string name="dua_cat_forgiveness">استغفار اور توبہ</string>
+    <string name="dua_cat_desc_forgiveness">سید الاستغفار، بخشش اور اللہ کی رحمت کی التجائیں۔</string>
+    <string name="dua_cat_anxiety">پریشانی اور غم سے نجات</string>
+    <string name="dua_cat_desc_anxiety">قلبی سکون، دکھ، غم اور قرض سے نجات کی دعائیں۔</string>
+    <string name="dua_cat_sleep">سونے اور جاگنے کے اذکار</string>
+    <string name="dua_cat_desc_sleep">حمد کے ساتھ بیداری، پرسکون نیند اور رات کی حفاظت۔</string>
+    <string name="dua_cat_travel">سفر اور سواری کی دعائیں</string>
+    <string name="dua_cat_desc_travel">سفر میں برکت، سواری اور بخیر و عافیت واپسی کی دعائیں۔</string>
+    <string name="dua_cat_daily_life">روزمرہ زندگی اور کھانا</string>
+    <string name="dua_cat_desc_daily_life">گھر میں داخلہ، کھانے سے پہلے و بعد اور معمولاتِ زندگی۔</string>
+    <string name="dua_cat_quranic">قرآنی دعائیں (ربنا)</string>
+    <string name="dua_cat_desc_quranic">قرآن مجید میں بیان کردہ ابدی اور جامع دعائیں۔</string>
+    <string name="dua_cat_health">صحت اور عیادت کی دعائیں</string>
+    <string name="dua_cat_desc_health">مسنون دم (رقیہ)، جسمانی شفا اور مریض کی عیادت کی دعائیں۔</string>
+    <string name="dua_cat_family">والدین اور اہل خانہ</string>
+    <string name="dua_cat_desc_family">والدین کے لیے رحمت، نیک شریک حیات اور صالح اولاد۔</string>
+    <string name="dua_cat_guidance">استخارہ اور ہدایت</string>
+    <string name="dua_cat_desc_guidance">اہم فیصلوں میں اللہ سے رہنمائی اور دین پر ثابت قدمی۔</string>
+
+    <!-- Qibla Screen Localized Strings -->
+    <string name="bearing_from_north_format">رخ: شمال سے %1$d°</string>
+    <string name="rotate_phone_format">فون کو %1$s گھمائیں (سیدھ کے لیے %2$d°)</string>
+    <string name="choose_compass_style">قطب نما کا انداز منتخب کریں</string>
+    <string name="turn_left">بائیں جانب</string>
+    <string name="turn_right">دائیں جانب</string>
+    <string name="kaaba_caps">خانہ کعبہ</string>
+    <string name="qibla_caps">قبلہ</string>
+    <string name="compass_classic_gold">کلاسک گولڈ</string>
+    <string name="compass_emerald_modern">زمردی جدید</string>
+    <string name="compass_astrolabe">اسلامی اسطرلاب</string>
+    <string name="compass_kaaba_arrow">کعبہ عقاب تیر</string>
+    <string name="compass_night_celestial">آسمانی فلکی</string>
+
+    <!-- Tasbeeh Screen Localized Strings -->
+    <string name="tasbeeh_mode_plus">+ تسبیح موڈ</string>
+    <string name="quick_dhikr_switcher_plus">+ فوری ذکر سوئچر</string>
+    <string name="quick_dhikr_caps">فوری ذکر</string>
+    <string name="tasbeeh_lap_target_format">چکر %1$d • ہدف %2$d</string>
+    <string name="tasbeeh_target_completed_format">ماشاءاللہ! ہدف %1$d مکمل! چکر %2$d شروع</string>
+    <string name="presets_count_format">%1$d اذکار</string>
+    <string name="counts_format">%1$d بار</string>
+    <string name="tap_bead_caps">دانہ دبائیں</string>
+    <string name="zikr_list">اذکار کی فہرست</string>
+    <string name="select_dhikr_to_count">شمار کرنے کے لیے ذکر منتخب کریں</string>
+    <string name="tap_center_balloon">مرکزی غبارہ دبائیں</string>
+    <string name="total_sessions_done_format">کل مکمل سیشن: %1$d</string>
+    <string name="tap_center_to_pop_next">اگلے دانے کے لیے مرکز میں دبائیں</string>
+    <string name="floating_balloons">تیرتے غبارے</string>
+    <string name="count_target_completed_format">%1$d / %2$d مکمل</string>
+    <string name="count_caps">شمار</string>
+    <string name="of_target_format">از %1$d</string>
+    <string name="style_seeds_title">زیتون کے دانوں کی تسبیح</string>
+    <string name="style_hand_title">ہینڈ کاؤنٹر</string>
+    <string name="style_balloons_title">اڑتے غبارے</string>
+    <string name="style_minimal_title">سادہ کاؤنٹر</string>
+    <string name="style_circular_title">دائروی تسبیح</string>
+    <string name="style_premium_title">پریمیم ڈارک</string>
+
+    <!-- Dhikr Translations Localized Strings -->
+    <string name="dhikr_trans_subhanallah">اللہ پاک ہے</string>
+    <string name="dhikr_trans_alhamdulillah">تمام تعریفیں اللہ ہی کے لیے ہیں</string>
+    <string name="dhikr_trans_allahuakbar">اللہ سب سے بڑا ہے</string>
+    <string name="dhikr_trans_lailahaillallah">اللہ کے سوا کوئی معبود نہیں</string>
+    <string name="dhikr_trans_astaghfirullah">میں اللہ سے بخشش مانگتا ہوں</string>
+
+    <string name="dhikr_trans_hawqala">برائی سے بچنے اور نیکی کرنے کی طاقت صرف اللہ ہی کی طرف سے ہے</string>
+    <string name="dhikr_trans_salawat">اے اللہ، حضرت محمد ﷺ پر رحمتیں نازل فرما</string>
+    <string name="dhikr_trans_subhanallahiladheem">اللہ عظمت والا پاک ہے</string>
+    <string name="dhikr_trans_hasbunallah">ہمیں اللہ کافی ہے اور وہ بہترین کارساز ہے</string>
+
+    <!-- Location &amp; App Settings Localized Strings -->
+    <string name="search_results_format">تلاش کے نتائج (%1$d)</string>
+    <string name="selected">منتخب شدہ</string>
+    <string name="city_country_gmt_format">%1$s • GMT %2$s</string>
+    <string name="error_no_browser">ڈیوائس میں براؤزر موجود نہیں ہے</string>
+
+    <!-- Rate App Dialog Strings -->
+    <string name="rate_dialog_title">ہماری ایپ کو ریٹ کریں</string>
+    <string name="rate_dialog_subtitle">براہ کرم گوگل پلے پر ہمیں ریٹ کرنے کے لیے ستاروں کو منتخب کریں۔ آپ کی رائے ہمارے لیے اہم ہے!</string>
+    <string name="rate_dialog_btn_rate">ریٹ کریں</string>
+
+    <!-- Onboarding Screen Localized Strings -->
+    <string name="onboarding_title_1_tag">درست اور مقامی</string>
+    <string name="onboarding_title_1">نماز کے اوقات جانیں</string>
+    <string name="onboarding_desc_1">آپ کے مقام، سورج کی پوزیشن اور فقہی ترجیحات کے عین مطابق روزانہ کا حسابی شیڈول۔</string>
+
+    <string name="feature_no_ads_forever">ہمیشہ کے لیے اشتہارات سے پاک</string>
+    <string name="feature_instant_load_times">فوری لوڈنگ کا وقت</string>
+    <string name="feature_faster_load_times">تیز رفتار لوڈنگ</string>
+    <string name="feature_early_access">نئی خصوصیات تک قبل از وقت رسائی</string>
+    <string name="feature_multi_device_sync">متعدد آلات پر ہم آہنگی</string>
+    <string name="btn_select_yearly">سالانہ پلان منتخب کریں</string>
+    <string name="btn_go_lifetime">لائف ٹائم حاصل کریں</string>
+    <string name="style_active">فعال</string>
+    <string name="tap_style_to_preview">پیش منظر دیکھنے کے لیے اوپر کسی بھی انداز پر ٹیپ کریں، پھر لاگو کریں</string>
+    <string name="dhikr_trans_subhanallah_bihamdihi">اللہ پاک ہے اور اسی کے لیے حمد ہے</string>
+    <string name="splash_disclaimer">اس ایپ میں اشتہارات ہو سکتے ہیں۔</string>
+
+    <string name="fajr">فجر</string>
+    <string name="dhuhr">ظہر</string>
+    <string name="asr">عصر</string>
+    <string name="maghrib">مغرب</string>
+    <string name="isha">عشاء</string>
+    <string name="hanafi">حنفی</string>
+    <string name="shafi_i_maliki_hanbali">شافعی، مالکی، حنبلی</string>    <string name="notif_mode_sound">الارم / آواز</string>
+    <string name="notif_mode_vibrate">وائبریٹ</string>
+    <string name="notif_mode_silent">خاموش</string>
+    <string name="notif_mode_off">بند</string>
+    <string name="tasbeeh_click_ring">گھنٹی</string>
+    <string name="madhab_hanafi_sub">سایہ چیز کی لمبائی سے دوگنا ہو جائے</string>
+    <string name="madhab_hanafi_desc">عصر کا وقت اس وقت شروع ہوتا ہے جب کسی چیز کا سایہ دوپہر کے سائے سمیت اس کی لمبائی سے دوگنا ہو جائے۔</string>
+    <string name="madhab_shafi_sub">معیاری سایہ چیز کی لمبائی کے برابر ہو جائے</string>
+    <string name="madhab_shafi_desc">عصر کا وقت اس وقت شروع ہوتا ہے جب کسی چیز کا سایہ دوپہر کے سائے سمیت اس کی لمبائی کے برابر ہو جائے۔</string>
+    <string name="calc_karachi_name">جامعہ علوم اسلامیہ، کراچی</string>
+    <string name="calc_karachi_short">کراچی</string>
+    <string name="calc_karachi_region">پاکستان، بھارت، بنگلہ دیش، افغانستان</string>
+    <string name="calc_umm_al_qura_name">ام القریٰ یونیورسٹی، مکہ مکرمہ</string>
+    <string name="calc_umm_al_qura_short">ام القریٰ</string>
+    <string name="calc_umm_al_qura_region">سعودی عرب، جزیرہ نما عرب</string>
+    <string name="calc_mwl_name">رابطہ عالم اسلامی</string>
+    <string name="calc_mwl_short">MWL</string>
+    <string name="calc_mwl_region">یورپ، مشرق بعید، امریکہ کے حصے</string>
+    <string name="calc_egypt_name">مصری جنرل اتھارٹی آف سروے</string>
+    <string name="calc_egypt_short">مصری سروے</string>
+    <string name="calc_egypt_region">مصر، افریقہ، شام، لبنان</string>
+    <string name="calc_isna_name">اسلامک سوسائٹی آف نارتھ امریکہ</string>
+    <string name="calc_isna_short">ISNA</string>
+    <string name="calc_isna_region">شمالی امریکہ (امریکہ اور کینیڈا)</string>
+    <string name="calc_dubai_name">خلیج / دبئی اوقاف</string>
+    <string name="calc_dubai_short">دبئی اوقاف</string>
+    <string name="calc_dubai_region">متحدہ عرب امارات، خلیجی ممالک</string>
+    <string name="notif_prayer_time_title">%1$s کی نماز کا وقت (%2$s)</string>
+    <string name="notif_prayer_time_body">%2$s میں اب %1$s کی نماز کا وقت ہو گیا ہے۔</string>
+    <string name="onboarding_title_2">اللہ کا ذکر / تسبیح</string>
+    <string name="onboarding_desc_2">اصلی اذکار، تسبیح کے دانوں اور ہدف کے ساتھ ڈیجیٹل تسبیح کاؤنٹر پر روزانہ ذکر کریں۔</string>
+    <string name="onboarding_title_2_tag">ڈیجیٹل تسبیح اور ذکر</string>
+    <string name="onboarding_title_3">قبلہ اور رہنمائی</string>
+    <string name="onboarding_desc_3">درست کمپاس سے خانہ کعبہ کی سمت معلوم کریں، ساتھ ہی مسنون دعائیں اور اسلامی کیلنڈر۔</string>
+    <string name="onboarding_title_3_tag">قبلہ کمپاس اور دعائیں</string>
+    <string name="continuing_with_plan_format">%1$s کے ساتھ جاری ہے...</string>
+    <string name="terms_toast_message">شرائط و ضوابط: اشتہارات سے پاک خالص اسلامی ساتھی۔</string>
+    <string name="privacy_toast_message">رازداری کی پالیسی: ہم آپ کی رازداری کا احترام کرتے ہیں۔ کوئی ذاتی ڈیٹا فروخت نہیں کیا جاتا۔</string>
+    <string name="added_to_favorites">پسندیدہ میں شامل کر دیا گیا</string>
+    <string name="removed_from_favorites">پسندیدہ سے ہٹا دیا گیا</string>
+    <string name="reference_prefix">حوالہ: </string>
+    <string name="share_supplication">دعا شیئر کریں</string>
+
+    <!-- Dua Items Localized Strings -->
+    <!-- Morning Duas -->
+    <string name="dua_morning_praise_title">صبح کی حمد و ثنا اور اللہ کی بادشاہت</string>
+    <string name="dua_morning_praise_trans">ہم نے صبح کی اور اللہ کی بادشاہت کے ساتھ صبح کی، تمام تعریفیں اللہ ہی کے لیے ہیں۔ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے اس کا کوئی شریک نہیں، اسی کے لیے بادشاہت ہے اور اسی کے لیے حمد ہے اور وہ ہر چیز پر قادر ہے۔ اے میرے رب! میں آج کے دن اور اس کے بعد کی بھلائی مانگتا ہوں، اور آج کے دن اور اس کے بعد کی برائی سے تیری پناہ مانگتا ہوں۔ اے میرے رب! سستی اور بڑھاپے کی تکلیف سے تیری پناہ مانگتا ہوں۔ اے میرے رب! آگ کے عذاب اور قبر کے عذاب سے تیری پناہ مانگتا ہوں۔</string>
+    <string name="dua_morning_praise_benefit">فجر کے وقت دل کو شکر گزاری، اللہ کی حاکمیت کے اقرار، اور ہمہ جہت روحانی پناہ میں جمائے رکھتا ہے۔</string>
+
+    <string name="dua_morning_bika_asbahna_title">حیات و بعث کا اقرار</string>
+    <string name="dua_morning_bika_asbahna_trans">اے اللہ! تیری ہی وجہ سے ہم نے صبح کی اور تیری ہی وجہ سے ہم شام کرتے ہیں، تیری ہی وجہ سے ہم جیتے ہیں اور تیری ہی وجہ سے ہم مرتے ہیں، اور تیری ہی طرف لوٹنا ہے۔</string>
+    <string name="dua_morning_bika_asbahna_benefit">ہر صبح اس شعور کو تازہ کرنے کے لیے پڑھا جاتا ہے کہ وجود، رزق اور بعث سب اللہ ہی کے ہاتھ میں ہیں۔</string>
+
+    <string name="dua_morning_afiyah_protection_title">عافیت اور چھ جہات سے حفاظت کی دعا</string>
+    <string name="dua_morning_afiyah_protection_trans">اے اللہ! میں تجھ سے دنیا اور آخرت میں معافی اور عافیت مانگتا ہوں۔ اے اللہ! میں تجھ سے اپنے دین، دنیا، گھر والوں اور مال میں معافی اور عافیت مانگتا ہوں۔ اے اللہ! میرے عیبوں کو چھپا اور میرے خوف کو دور کر۔ اے اللہ! میری حفاظت فرما میرے آگے سے، میرے پیچھے سے، میرے دائیں سے، میرے بائیں سے اور اوپر سے؛ اور میں تیری عظمت کی پناہ لیتا ہوں کہ نیچے سے ہلاک کیا جاؤں۔</string>
+    <string name="dua_morning_afiyah_protection_benefit">رسول اللہ ﷺ اسے کبھی بھی صبح و شام نہیں چھوڑتے تھے؛ یہ ایک جامع ڈھال ہے جو مؤمن کو چھ سمتوں سے گھیر لیتی ہے۔</string>
+
+    <string name="dua_morning_contentment_title">اللہ کے رب، اسلام کے دین اور محمد ﷺ کے نبی ہونے پر رضا</string>
+    <string name="dua_morning_contentment_trans">میں اللہ کے رب ہونے پر راضی ہوں، اسلام کے دین ہونے پر راضی ہوں اور حضرت محمد ﷺ کے نبی ہونے پر راضی ہوں۔</string>
+    <string name="dua_morning_contentment_benefit">جو شخص اسے صبح و شام تین بار پڑھے، اللہ نے اپنے اوپر لازم کر لیا ہے کہ قیامت کے دن اسے راضی کرے گا۔</string>
+
+    <string name="dua_morning_ya_hayyu_title">حی و قیوم سے مکمل رہنمائی کی فریاد</string>
+    <string name="dua_morning_ya_hayyu_trans">اے زندہ! اے قائم رکھنے والے! تیری رحمت کے واسطے سے فریاد کرتا ہوں، میرے تمام معاملات درست فرما اور مجھے ایک پل کے لیے بھی میرے نفس کے حوالے نہ چھوڑ۔</string>
+    <string name="dua_morning_ya_hayyu_benefit">بے بسی کو دور کرتا ہے اور بندے کو نفسیاتی و روحانی طور پر مکمل الٰہی نگرانی میں دے دیتا ہے۔</string>
+
+    <string name="dua_morning_hasbiyallah_title">اللہ کا کافی ہونا (حسبی اللہ)</string>
+    <string name="dua_morning_hasbiyallah_trans">اللہ مجھے کافی ہے، اس کے سوا کوئی معبود نہیں، اسی پر میں نے بھروسہ کیا اور وہ عرشِ عظیم کا رب ہے۔</string>
+    <string name="dua_morning_hasbiyallah_benefit">جو شخص صبح و شام سات بار پڑھے، اللہ اس کے تمام ضروری معاملات میں اسے کافی ہو جاتا ہے۔</string>
+
+    <string name="dua_morning_bismillahil_ladhi_title">مصیبتوں سے مکمل ڈھال (بسم اللہ)</string>
+    <string name="dua_morning_bismillahil_ladhi_trans">بسم اللہ جس کے نام کے ساتھ زمین میں اور نہ آسمان میں کوئی چیز نقصان نہیں پہنچا سکتی، اور وہ سننے والا، جاننے والا ہے۔</string>
+    <string name="dua_morning_bismillahil_ladhi_benefit">جو صبح تین بار اور شام تین بار پڑھے، اسے کوئی اچانک آفت یا زہریلی تکلیف نہیں پہنچے گی۔</string>
+
+    <string name="dua_morning_sayyid_istighfar_entry_title">صبح کے وقت سید الاستغفار</string>
+    <string name="dua_morning_sayyid_istighfar_entry_trans">اے اللہ! تو میرا رب ہے، تیرے سوا کوئی معبود نہیں۔ تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں، میں اپنی استطاعت کے مطابق تیرے عہد و پیمان پر قائم ہوں۔ جو کچھ میں نے کیا اس کی برائی سے تیری پناہ مانگتا ہوں۔ تیری نعمت کا اقرار کرتا ہوں جو تو نے مجھ پر کی، اور اپنے گناہ کا بھی اقرار کرتا ہوں، پس مجھے بخش دے کیونکہ تیرے سوا کوئی گناہ نہیں بخش سکتا۔</string>
+    <string name="dua_morning_sayyid_istighfar_entry_benefit">جو شخص یقین کے ساتھ صبح کو پڑھے اور اسی دن انتقال کر جائے تو جنت میں داخل ہوگا۔</string>
+
+    <!-- Prayer Duas -->
+    <string name="dua_prayer_istiftah_title">نماز میں دعاءِ استفتاح</string>
+    <string name="dua_prayer_istiftah_trans">اے اللہ! تو پاک ہے اور تیری حمد ہے، تیرا نام بابرکت ہے، تیری شان بلند ہے اور تیرے سوا کوئی معبود نہیں۔</string>
+    <string name="dua_prayer_istiftah_benefit">تکبیرِ تحریمہ کے بعد اور سورۂ فاتحہ سے پہلے فرض و نفل نمازوں میں پڑھی جاتی ہے۔</string>
+
+    <string name="dua_prayer_ruku_title">رکوع کا ذکر</string>
+    <string name="dua_prayer_ruku_trans">میرا عظیم رب پاک ہے۔</string>
+    <string name="dua_prayer_ruku_benefit">اللہ کی عظمت کے سامنے گہرے خضوع کے ساتھ رکوع میں تین یا اس سے زیادہ بار پڑھا جاتا ہے۔</string>
+
+    <string name="dua_prayer_rising_ruku_title">رکوع سے اٹھتے وقت تحمید</string>
+    <string name="dua_prayer_rising_ruku_trans">اے ہمارے رب! تیری ہی حمد ہے، بہت زیادہ، پاکیزہ اور بابرکت حمد۔</string>
+    <string name="dua_prayer_rising_ruku_benefit">نبی ﷺ نے دیکھا کہ تیس سے زائد فرشتے اس عظیم حمد کو سب سے پہلے لکھنے کے لیے آپس میں دوڑے۔</string>
+
+    <string name="dua_prayer_sujood_title">سجدے کا ذکر</string>
+    <string name="dua_prayer_sujood_trans">میرا بلند و برتر رب پاک ہے۔</string>
+    <string name="dua_prayer_sujood_benefit">سجدے میں تین یا اس سے زیادہ بار پڑھا جاتا ہے، اور سجدہ وہ حالت ہے جس میں بندہ اپنے رب کے سب سے قریب ہوتا ہے۔</string>
+
+    <string name="dua_prayer_sujood_forgiveness_title">سجدے میں مکمل بخشش کی دعا</string>
+    <string name="dua_prayer_sujood_forgiveness_trans">اے اللہ! میرے تمام گناہ بخش دے، چھوٹے اور بڑے، پہلے اور بعد کے، ظاہر اور پوشیدہ۔</string>
+    <string name="dua_prayer_sujood_forgiveness_benefit">سجدے میں ایک جامع نبوی دعا جو ہر قسم کے گناہوں سے پاک کر دیتی ہے۔</string>
+
+    <string name="dua_prayer_between_sujood_title">دو سجدوں کے درمیان دعا (جلسہ)</string>
+    <string name="dua_prayer_between_sujood_trans">اے میرے رب! مجھے بخش دے، اے میرے رب! مجھے بخش دے۔ اے اللہ! مجھے بخش دے، مجھ پر رحم فرما، مجھے عافیت دے، مجھے ہدایت دے اور مجھے رزق عطا فرما۔</string>
+    <string name="dua_prayer_between_sujood_benefit">روحانی مغفرت، جسمانی عافیت، الٰہی ہدایت اور حلال رزق سب کو اپنے اندر سموئے ہوئے ہے۔</string>
+
+    <string name="dua_prayer_before_tasleem_title">سلام سے پہلے چار چیزوں سے پناہ</string>
+    <string name="dua_prayer_before_tasleem_trans">اے اللہ! میں جہنم کے عذاب سے، قبر کے عذاب سے، زندگی اور موت کی آزمائشوں سے، اور مسیح دجال کی بری آزمائش سے تیری پناہ مانگتا ہوں۔</string>
+    <string name="dua_prayer_before_tasleem_benefit">نبی ﷺ نے آخری تشہد کے بعد سلام سے پہلے اسے پڑھنے کی سختی سے تاکید فرمائی۔</string>
+
+    <string name="dua_prayer_after_tasleem_title">سلام کے فوراً بعد کی دعا</string>
+    <string name="dua_prayer_after_tasleem_trans">میں اللہ سے بخشش مانگتا ہوں (تین بار)۔ اے اللہ! تو سلامتی ہے اور تجھ ہی سے سلامتی آتی ہے، تو بابرکت ہے اے جلال اور اکرام والے۔</string>
+    <string name="dua_prayer_after_tasleem_benefit">ہر فرض نماز مکمل کرنے کے بعد سب سے پہلا سنت ذکر۔</string>
+
+    <string name="dua_prayer_muadh_dhikr_title">عبادت میں مدد کی دعا (حضرت معاذ رضی اللہ عنہ)</string>
+    <string name="dua_prayer_muadh_dhikr_trans">اے اللہ! میری مدد فرما اپنا ذکر کرنے میں، اپنا شکر ادا کرنے میں اور اچھے طریقے سے تیری عبادت کرنے میں۔</string>
+    <string name="dua_prayer_muadh_dhikr_benefit">نبی ﷺ نے محبت سے حضرت معاذ بن جبل رضی اللہ عنہ کا ہاتھ تھاما اور انہیں ہدایت فرمائی کہ ہر نماز کے بعد اسے کبھی نہ چھوڑیں۔</string>
+
+    <!-- Protection Duas -->
+    <string name="dua_protection_ayat_kursi_title">آیت الکرسی</string>
+    <string name="dua_protection_ayat_kursi_trans">اللہ، اس کے سوا کوئی معبود نہیں، ہمیشہ زندہ رہنے والا، سب کو تھامے رکھنے والا۔ نہ اسے اونگھ آتی ہے نہ نیند۔ جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے سب اسی کا ہے۔ کون ہے جو اس کی اجازت کے بغیر اس کے پاس شفاعت کر سکے؟ وہ جانتا ہے جو ان کے سامنے ہے اور جو ان کے پیچھے ہے، اور وہ اس کے علم میں سے کسی چیز کا احاطہ نہیں کر سکتے مگر جتنا وہ چاہے۔ اس کی کرسی آسمانوں اور زمین کو گھیرے ہوئے ہے اور ان دونوں کی حفاظت اسے تھکاتی نہیں۔ اور وہی بلند و برتر، عظیم ہے۔</string>
+    <string name="dua_protection_ayat_kursi_benefit">قرآن مجید کی سب سے عظیم آیت۔ جو ہر نماز کے بعد پڑھے اسے جنت میں داخلے سے موت کے سوا کچھ نہیں روکتا۔</string>
+
+    <string name="dua_protection_evil_eye_children_title">نظرِ بد اور شیطانوں سے پناہ</string>
+    <string name="dua_protection_evil_eye_children_trans">میں تمہیں اللہ کے کامل کلمات کی پناہ میں دیتا ہوں، ہر شیطان اور زہریلے جانور سے، اور ہر نقصان پہنچانے والی نظر سے۔</string>
+    <string name="dua_protection_evil_eye_children_benefit">حضرت ابراہیم علیہ السلام اس سے حضرت اسحاق اور حضرت اسماعیل علیہما السلام کو پناہ دیتے، اور نبی ﷺ حضرت حسن اور حضرت حسین رضی اللہ عنہما کو۔</string>
+
+    <string name="dua_protection_three_times_title">اللہ کے نام سے حفاظت (تین بار)</string>
+    <string name="dua_protection_three_times_trans">بسم اللہ جس کے نام کے ساتھ زمین میں اور نہ آسمان میں کوئی چیز نقصان نہیں پہنچا سکتی، اور وہ سننے والا، جاننے والا ہے۔</string>
+    <string name="dua_protection_three_times_benefit">تین بار پڑھنے سے مؤمن کو نقصان، زہر اور اچانک آنے والی آفت سے مکمل حفاظت ملتی ہے۔</string>
+
+    <string name="dua_protection_words_of_allah_title">اللہ کے کامل کلمات کی پناہ</string>
+    <string name="dua_protection_words_of_allah_trans">میں اللہ کے کامل کلمات کی پناہ لیتا ہوں، اس کی مخلوق کی برائی سے۔</string>
+    <string name="dua_protection_words_of_allah_benefit">جو شخص کسی جگہ ٹھہرے اور یہ پڑھے تو جب تک وہاں سے نہ چلا جائے کوئی چیز اسے نقصان نہ پہنچائے گی۔</string>
+
+    <string name="dua_protection_leaving_home_title">گھر سے نکلتے وقت کی دعا</string>
+    <string name="dua_protection_leaving_home_trans">اللہ کے نام سے، میں نے اللہ پر بھروسہ کیا، اللہ کی مدد کے بغیر کوئی طاقت اور قوت نہیں۔</string>
+    <string name="dua_protection_leaving_home_benefit">فرشتے مؤمن سے کہتے ہیں: تجھے ہدایت، کفایت اور حفاظت مل گئی، اور شیطان اس کے راستے سے ہٹ جاتا ہے۔</string>
+
+    <string name="dua_protection_evil_companions_title">برے پڑوسیوں اور دھوکے باز دوستوں سے پناہ</string>
+    <string name="dua_protection_evil_companions_trans">اے اللہ! میں تیری پناہ مانگتا ہوں برے پڑوسی سے، ایسے ساتھی سے جو بڑھاپے سے پہلے میرے بال سفید کر دے، ایسی اولاد سے جو مجھ پر حاکم بن جائے، ایسے مال سے جو میرے لیے عذاب بن جائے، اور ایسے مکار دوست سے جس کی آنکھیں مجھے دیکھتی ہیں اور دل مجھے تاڑتا ہے، اگر کوئی بھلائی دیکھے تو چھپا لے اور برائی دیکھے تو پھیلا دے۔</string>
+    <string name="dua_protection_evil_companions_benefit">زہریلے سماجی تعلقات، غیبت، گھریلو اذیت اور دھوکے باز جاننے والوں سے حفاظت کرتا ہے۔</string>
+
+    <!-- Forgiveness Duas -->
+    <string name="dua_sayyid_istighfar_title">سید الاستغفار (بخشش کی سب سے اعلیٰ دعا)</string>
+    <string name="dua_sayyid_istighfar_trans">اے اللہ! تو میرا رب ہے، تیرے سوا کوئی معبود نہیں۔ تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں، میں اپنی استطاعت کے مطابق تیرے عہد و پیمان پر قائم ہوں۔ جو کچھ میں نے کیا اس کی برائی سے تیری پناہ مانگتا ہوں۔ تیری نعمت کا اقرار کرتا ہوں جو تو نے مجھ پر کی، اور اپنے گناہ کا بھی اقرار کرتا ہوں، پس مجھے بخش دے کیونکہ تیرے سوا کوئی گناہ نہیں بخش سکتا۔</string>
+    <string name="dua_sayyid_istighfar_benefit">استغفار کا سب سے اعلیٰ کلمہ۔ جو شخص یقین کے ساتھ پڑھے اس کے لیے جنت کی ضمانت ہے۔</string>
+
+    <string name="dua_forgiveness_yunus_title">مچھلی کے پیٹ میں حضرت یونس علیہ السلام کی دعا</string>
+    <string name="dua_forgiveness_yunus_trans">تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ظالموں میں سے تھا۔</string>
+    <string name="dua_forgiveness_yunus_benefit">جب کوئی مؤمن کسی بھی مشکل میں یہ دعا مانگے تو اللہ ضرور قبول فرماتا ہے۔</string>
+
+    <string name="dua_forgiveness_adam_hawwa_title">حضرت آدم اور حوا علیہما السلام کی توبہ کی دعا</string>
+    <string name="dua_forgiveness_adam_hawwa_trans">اے ہمارے رب! ہم نے اپنے نفسوں پر ظلم کیا، اگر تو نے ہمیں معاف نہ فرمایا اور ہم پر رحم نہ کیا تو ہم ضرور نقصان اٹھانے والوں میں سے ہو جائیں گے۔</string>
+    <string name="dua_forgiveness_adam_hawwa_benefit">وہ کلمات جو اللہ نے حضرت آدم اور حوا علیہما السلام کو سکھائے جب انہوں نے اس کی مغفرت مانگی۔</string>
+
+    <string name="dua_forgiveness_abu_bakr_title">حضرت ابوبکر صدیق رضی اللہ عنہ کو سکھائی گئی دعا</string>
+    <string name="dua_forgiveness_abu_bakr_trans">اے اللہ! میں نے اپنے نفس پر بہت ظلم کیا ہے اور تیرے سوا گناہوں کو کوئی نہیں بخشتا، پس اپنی طرف سے مجھے بخشش عطا فرما اور مجھ پر رحم کر، بے شک تو بہت بخشنے والا مہربان ہے۔</string>
+    <string name="dua_forgiveness_abu_bakr_benefit">رسول اللہ ﷺ نے براہِ راست حضرت ابوبکر صدیق رضی اللہ عنہ کو سکھایا کہ اسے اپنی نماز میں پڑھیں۔</string>
+
+    <string name="dua_forgiveness_general_cleansing_title">گناہوں کے مکمل صفائے کے لیے استغفار</string>
+    <string name="dua_forgiveness_general_cleansing_trans">میں اللہ عظیم سے بخشش مانگتا ہوں جس کے سوا کوئی معبود نہیں، جو ہمیشہ زندہ ہے، قائم رکھنے والا ہے، اور میں اس کی طرف رجوع کرتا ہوں۔</string>
+    <string name="dua_forgiveness_general_cleansing_benefit">جو شخص یہ پڑھے اس کے گناہ بخش دیے جاتے ہیں چاہے وہ میدانِ جنگ سے بھاگ ہی کیوں نہ گیا ہو۔</string>
+
+    <string name="dua_forgiveness_kaffaratul_majlis_title">مجلس کا کفارہ (کفارۃ المجلس)</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_trans">اے اللہ! تو پاک ہے اور تیری حمد ہے، میں گواہی دیتا ہوں کہ تیرے سوا کوئی معبود نہیں، میں تجھ سے بخشش مانگتا ہوں اور تیری طرف رجوع کرتا ہوں۔</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_benefit">کسی بھی نشست یا مجلس میں ہونے والی فضول باتوں، غلطیوں اور لغو گفتگو کا کفارہ ادا کرتا ہے۔</string>
+
+    <!-- Anxiety Relief Duas -->
+    <string name="dua_anxiety_relief_title">پریشانی، سستی اور قرض سے نجات کی دعا</string>
+    <string name="dua_anxiety_relief_trans">اے اللہ! میں تیری پناہ مانگتا ہوں فکر اور غم سے، عاجزی اور سستی سے، بزدلی اور بخل سے، قرض کے بوجھ سے اور لوگوں کے غلبے سے۔</string>
+    <string name="dua_anxiety_relief_benefit">جذباتی سکون، پیداواری صلاحیت، مالی آزادی اور عزتِ نفس کے لیے جامع دعا۔</string>
+
+    <string name="dua_anxiety_karb_title">شدید مصیبت کی دعا (دعائے کرب)</string>
+    <string name="dua_anxiety_karb_trans">اللہ کے سوا کوئی معبود نہیں جو عظیم اور بردبار ہے۔ اللہ کے سوا کوئی معبود نہیں جو عرشِ عظیم کا رب ہے۔ اللہ کے سوا کوئی معبود نہیں جو آسمانوں کا رب، زمین کا رب اور عرشِ کریم کا رب ہے۔</string>
+    <string name="dua_anxiety_karb_benefit">نبی ﷺ جب بھی شدید نفسیاتی تکلیف یا بحران میں مبتلا ہوتے تو یہ دعا پڑھتے۔</string>
+
+    <string name="dua_anxiety_making_hard_easy_title">مشکل کام آسان ہونے کی دعا</string>
+    <string name="dua_anxiety_making_hard_easy_trans">اے اللہ! کوئی چیز آسان نہیں مگر جسے تو آسان کر دے، اور جب تو چاہے تو مشکل کو بھی آسان بنا دیتا ہے۔</string>
+    <string name="dua_anxiety_making_hard_easy_benefit">مشکل امتحانات، پیچیدہ کاموں، سخت انٹرویوز اور بڑی رکاوٹوں سے پہلے پڑھی جاتی ہے۔</string>
+
+    <string name="dua_anxiety_debt_settlement_title">قرض سے آزادی کی دعا</string>
+    <string name="dua_anxiety_debt_settlement_trans">اے اللہ! حلال سے حرام کے مقابلے میں مجھے کفایت عطا فرما اور اپنے فضل سے مجھے اپنے سوا ہر کسی سے بے نیاز کر دے۔</string>
+    <string name="dua_anxiety_debt_settlement_benefit">حضرت علی رضی اللہ عنہ نے فرمایا: چاہے تم پر صیر پہاڑ کے برابر قرض ہو، اللہ تمہاری طرف سے ادا فرما دے گا۔</string>
+
+    <string name="dua_anxiety_rahmataka_arju_title">تمام معاملات میں رحمتِ الٰہی کی فریاد</string>
+    <string name="dua_anxiety_rahmataka_arju_trans">اے اللہ! میں تیری رحمت کی امید رکھتا ہوں، پس مجھے ایک پل کے لیے بھی میرے نفس کے حوالے نہ چھوڑ۔ میرے تمام معاملات درست فرما، تیرے سوا کوئی معبود نہیں۔</string>
+    <string name="dua_anxiety_rahmataka_arju_benefit">مصیبت زدہ کی دعا؛ دل کو بے بسی، مایوسی اور افسردگی سے بچاتی ہے۔</string>
+
+    <string name="dua_anxiety_in_affliction_title">غمناک خبر یا مصیبت کے وقت کی دعا</string>
+    <string name="dua_anxiety_in_affliction_trans">بے شک ہم اللہ ہی کے ہیں اور بے شک ہم اسی کی طرف لوٹنے والے ہیں۔ اے اللہ! مجھے میری مصیبت میں اجر دے اور اس سے بہتر بدل عطا فرما۔</string>
+    <string name="dua_anxiety_in_affliction_benefit">حضرت اُم سلمہ رضی اللہ عنہا نے حضرت ابو سلمہ رضی اللہ عنہ کی وفات پر یہ پڑھا تو اللہ نے انہیں نبی ﷺ جیسا شوہر عطا فرمایا۔</string>
+
+    <!-- Sleep Duas -->
+    <string name="dua_sleep_dua_title">سونے کے وقت کی دعا</string>
+    <string name="dua_sleep_dua_trans">اے اللہ! تیرے ہی نام پر مرتا ہوں اور جیتا ہوں۔</string>
+    <string name="dua_sleep_dua_benefit">نیند سے پہلے روح کو اللہ کے سپرد کرنا، اور نیند موتِ صغریٰ ہے۔</string>
+
+    <string name="dua_sleep_side_dusting_title">دائیں کروٹ لیٹنے کی دعا</string>
+    <string name="dua_sleep_side_dusting_trans">اے میرے رب! تیرے نام پر میں نے اپنا پہلو رکھا اور تیرے ہی نام پر اٹھاؤں گا۔ اگر تو نے میری روح قبض کر لی تو اس پر رحم فرما، اور اگر واپس بھیجے تو اسے ایسے محفوظ رکھ جیسے تو اپنے نیک بندوں کو رکھتا ہے۔</string>
+    <string name="dua_sleep_side_dusting_benefit">دائیں کروٹ لیٹنے سے پہلے بستر کو تین بار جھاڑنے کی سنت کے ساتھ پڑھی جانے والی دعا۔</string>
+
+    <string name="dua_sleep_fitrah_surrender_title">روح کی مکمل تسلیم (فطرت کی دعا)</string>
+    <string name="dua_sleep_fitrah_surrender_trans">اے اللہ! میں نے اپنی روح تیرے سپرد کر دی، اپنا معاملہ تجھے سونپ دیا، اپنی پیٹھ تیری طرف کر لی تیری رغبت اور خوف کے ساتھ۔ تجھ سے کوئی پناہ نہیں اور نہ ہی بچاؤ مگر تیری طرف رجوع سے۔ میں تیری اس کتاب پر ایمان لایا جو تو نے اتاری اور تیرے اس نبی پر جو تو نے بھیجا۔</string>
+    <string name="dua_sleep_fitrah_surrender_benefit">نبی ﷺ نے حکم فرمایا کہ یہ سونے سے پہلے آخری کلمات ہوں؛ جو اس رات وفات پائے وہ فطرت پر مرے گا۔</string>
+
+    <string name="dua_sleep_waking_up_title">نیند سے بیدار ہونے کی دعا</string>
+    <string name="dua_sleep_waking_up_trans">تمام تعریفیں اللہ کے لیے ہیں جس نے ہمیں موت دینے کے بعد زندہ کیا اور اسی کی طرف اٹھنا ہے۔</string>
+    <string name="dua_sleep_waking_up_benefit">نئی زندگی کے پہلے سانس کے ساتھ شکر کا اظہار، نیک اعمال کے موقع کا خیر مقدم۔</string>
+
+    <string name="dua_sleep_turning_restless_title">رات کو کروٹ بدلنے یا بے چینی سے اٹھنے کی دعا</string>
+    <string name="dua_sleep_turning_restless_trans">اللہ کے سوا کوئی معبود نہیں، اکیلا، سب پر غالب، آسمانوں اور زمین کا اور جو کچھ ان کے درمیان ہے اس کا رب، غالب، بخشنے والا۔</string>
+    <string name="dua_sleep_turning_restless_benefit">نبی ﷺ جب رات کو بیدار ہو کر کروٹ بدلتے تو یہ پڑھتے۔</string>
+
+    <!-- Travel Duas -->
+    <string name="dua_travel_dua_title">سفر پر جاتے وقت سواری پر سوار ہونے کی دعا</string>
+    <string name="dua_travel_dua_trans">پاک ہے وہ ذات جس نے اسے ہمارے تابع کر دیا حالانکہ ہم اسے قابو میں نہیں کر سکتے تھے، اور بے شک ہم اپنے رب کی طرف لوٹنے والے ہیں۔</string>
+    <string name="dua_travel_dua_benefit">کسی بھی گاڑی، کار، ہوائی جہاز، ٹرین یا بحری جہاز پر سوار ہوتے وقت پڑھی جاتی ہے۔</string>
+
+    <string name="dua_travel_complete_journey_title">حفاظت کے لیے مکمل سفری دعا</string>
+    <string name="dua_travel_complete_journey_trans">اے اللہ! ہم تجھ سے اس سفر میں نیکی، تقویٰ اور تیری رضا کے اعمال مانگتے ہیں۔ اے اللہ! یہ سفر ہمارے لیے آسان کر دے اور اس کی دوری لپیٹ دے۔ اے اللہ! تو سفر کا ساتھی ہے اور گھر والوں کا نگہبان ہے۔ اے اللہ! سفر کی تھکاوٹ، دل کو گھٹانے والے مناظر اور مال و اہل میں بری واپسی سے تیری پناہ مانگتے ہیں۔</string>
+    <string name="dua_travel_complete_journey_benefit">مسافر، گاڑی، سامان اور پیچھے چھوڑے جانے والوں کو الٰہی حفاظت میں لپیٹ دیتی ہے۔</string>
+
+    <string name="dua_travel_entrusting_resident_title">مسافر کی طرف سے رکنے والوں کو سونپنے کی دعا</string>
+    <string name="dua_travel_entrusting_resident_trans">میں تمہیں اللہ کے سپرد کرتا ہوں جس کی امانتیں کبھی ضائع نہیں ہوتیں۔</string>
+    <string name="dua_travel_entrusting_resident_benefit">جو چیز قادرِ مطلق کی امانت میں دے دی جائے وہ تباہی اور نقصان سے محفوظ ہو جاتی ہے۔</string>
+
+    <string name="dua_travel_return_home_title">سفر سے سلامت واپسی پر دعا</string>
+    <string name="dua_travel_return_home_trans">لوٹنے والے، توبہ کرنے والے، عبادت کرنے والے، اپنے رب کی حمد کرنے والے ہیں۔</string>
+    <string name="dua_travel_return_home_benefit">سفر کے بعد اپنے شہر یا گھر سلامت پہنچنے پر پڑھی جاتی ہے۔</string>
+
+    <string name="dua_travel_entering_town_title">کسی نئے شہر یا منزل میں داخل ہونے کی دعا</string>
+    <string name="dua_travel_entering_town_trans">اے اللہ! ساتوں آسمانوں کے رب اور جو کچھ ان کے سائے میں ہے، ساتوں زمینوں کے رب اور جو کچھ ان پر ہے، شیاطین کے رب اور جن کو وہ گمراہ کرتے ہیں، ہواؤں کے رب اور جو کچھ وہ اڑاتی ہیں؛ میں اس شہر کی بھلائی، اس کے باشندوں کی بھلائی اور اس میں جو کچھ ہے اس کی بھلائی مانگتا ہوں؛ اور اس کی برائی، اس کے باشندوں کی برائی اور اس میں جو کچھ ہے اس کی برائی سے تیری پناہ مانگتا ہوں۔</string>
+    <string name="dua_travel_entering_town_benefit">مسافر کو نئی جگہ کی بیماریوں، بے ایمان باشندوں اور انجانی مصیبتوں سے محفوظ رکھتی ہے۔</string>
+
+    <!-- Food Duas -->
+    <string name="dua_food_before_eating_title">کھانے پینے سے پہلے کی دعا</string>
+    <string name="dua_food_before_eating_trans">بسم اللہ۔ اے اللہ! جو تو نے ہمیں عطا فرمایا ہے اس میں برکت دے اور ہمیں آگ کے عذاب سے بچا۔</string>
+    <string name="dua_food_before_eating_benefit">کھانے میں برکت نازل کرتا ہے، جسم کو تقویت دیتا ہے اور شیطان کو کھانے میں شرکت سے روکتا ہے۔</string>
+
+    <string name="dua_food_forgot_bismillah_title">اگر کھانے کے شروع میں بسم اللہ بھول جائے</string>
+    <string name="dua_food_forgot_bismillah_trans">بسم اللہ اس کے شروع میں اور اس کے آخر میں۔</string>
+    <string name="dua_food_forgot_bismillah_benefit">کھانے کے درمیان یاد آنے پر بھی کھانے کی الٰہی برکت بحال ہو جاتی ہے۔</string>
+
+    <string name="dua_food_after_eating_title">کھانے کے بعد کی دعا (پچھلے گناہ معاف)</string>
+    <string name="dua_food_after_eating_trans">تمام تعریفیں اللہ کے لیے ہیں جس نے مجھے یہ کھلایا اور یہ رزق دیا بغیر میری طاقت اور قوت کے۔</string>
+    <string name="dua_food_after_eating_benefit">نبی ﷺ نے فرمایا: جو یہ پڑھے اس کے پچھلے گناہ معاف کر دیے جاتے ہیں۔</string>
+
+    <!-- Daily Life Duas -->
+    <string name="dua_daily_washroom_enter_title">بیت الخلاء میں داخل ہونے کی دعا</string>
+    <string name="dua_daily_washroom_enter_trans">بسم اللہ۔ اے اللہ! میں ناپاک جنوں اور جنیوں سے تیری پناہ مانگتا ہوں۔</string>
+    <string name="dua_daily_washroom_enter_benefit">انسانی شرم و حیا اور پوشیدہ جنوں کی نظروں کے درمیان روحانی پردہ قائم کرتا ہے۔</string>
+
+    <string name="dua_daily_washroom_exit_title">بیت الخلاء سے نکلنے کی دعا</string>
+    <string name="dua_daily_washroom_exit_trans">تیری مغفرت چاہتا ہوں۔ تمام تعریفیں اللہ کے لیے جس نے مجھ سے تکلیف دہ چیز دور کی اور مجھے عافیت دی۔</string>
+    <string name="dua_daily_washroom_exit_benefit">ہضم کے معجزے اور جسمانی صحت کے لیے گہری شکر گزاری کا اظہار کرتا ہے۔</string>
+
+    <string name="dua_daily_enter_home_title">گھر میں داخل ہونے کی دعا</string>
+    <string name="dua_daily_enter_home_trans">اللہ کے نام سے داخل ہوئے اور اللہ کے نام سے نکلتے ہیں اور اپنے رب پر توکل کرتے ہیں۔</string>
+    <string name="dua_daily_enter_home_benefit">شیطان کو گھر میں داخل ہونے یا رات بھر اہلِ خانہ کے ساتھ رہنے سے روکتا ہے۔</string>
+
+    <string name="dua_daily_wearing_clothes_title">نئے کپڑے پہننے کی دعا</string>
+    <string name="dua_daily_wearing_clothes_trans">تمام تعریفیں اللہ کے لیے ہیں جس نے مجھے یہ لباس پہنایا اور بغیر میری طاقت اور قوت کے یہ رزق دیا۔</string>
+    <string name="dua_daily_wearing_clothes_benefit">عاجزی، پردے کی نعمت پر شکر اور پچھلی کوتاہیوں کا کفارہ ادا کرتا ہے۔</string>
+
+    <!-- Quranic Duas -->
+    <string name="dua_quranic_rabbana_atina_title">دونوں جہانوں کی بھلائی (ربنا آتنا)</string>
+    <string name="dua_quranic_rabbana_atina_trans">اے ہمارے رب! ہمیں دنیا میں بھی بھلائی دے اور آخرت میں بھی بھلائی دے اور ہمیں آگ کے عذاب سے بچا۔</string>
+    <string name="dua_quranic_rabbana_atina_benefit">نبی ﷺ کی سب سے زیادہ مانگی جانے والی دعا جو دنیا اور آخرت دونوں کی تمام بھلائیاں اپنے اندر سموئے ہوئے ہے۔</string>
+
+    <string name="dua_quranic_la_tuzigh_title">دل کو گمراہی سے بچانے کی دعا</string>
+    <string name="dua_quranic_la_tuzigh_trans">اے ہمارے رب! جب تو نے ہمیں ہدایت دے دی تو اس کے بعد ہمارے دلوں کو ٹیڑھا نہ کر، اور ہمیں اپنی طرف سے رحمت عطا فرما، بے شک تو بہت عطا دینے والا ہے۔</string>
+    <string name="dua_quranic_la_tuzigh_benefit">دل کو شبہات، نفاق، الجھن اور روحانی زوال سے محفوظ رکھتا ہے۔</string>
+
+    <string name="dua_quranic_zidni_ilma_title">علم میں اضافے کی دعا</string>
+    <string name="dua_quranic_zidni_ilma_trans">اے میرے رب! مجھے نفع بخش علم میں اضافہ عطا فرما۔</string>
+    <string name="dua_quranic_zidni_ilma_benefit">دنیاوی معاملات میں واحد چیز جس میں اللہ نے اپنے نبی ﷺ کو براہِ راست زیادتی مانگنے کا حکم فرمایا۔</string>
+
+    <string name="dua_quranic_patience_firmness_title">مصائب پر صبر اور فتح کی دعا</string>
+    <string name="dua_quranic_patience_firmness_trans">اے ہمارے رب! ہم پر صبر کا دریا بہا دے، ہمارے قدم جمائے رکھ اور ہمیں کافروں پر فتح عطا فرما۔</string>
+    <string name="dua_quranic_patience_firmness_benefit">حضرت طالوت علیہ السلام کے نیک لشکر نے جالوت کے مقابلے میں یہ مانگی؛ ہمت اور پختہ ایمان کی تحریک دیتی ہے۔</string>
+
+    <string name="dua_quranic_perfect_light_title">قیامت کے دن نور کی تکمیل کی دعا</string>
+    <string name="dua_quranic_perfect_light_trans">اے ہمارے رب! ہمارا نور پورا کر دے اور ہمیں بخش دے، بے شک تو ہر چیز پر قادر ہے۔</string>
+    <string name="dua_quranic_perfect_light_benefit">پلِ صراط پر چلتے ہوئے مؤمنوں کی دعا جب منافقین کا نور بجھ جائے گا۔</string>
+
+    <string name="dua_quranic_musa_speech_title">سینے کی کشادگی اور زبان کی فصاحت (حضرت موسیٰ علیہ السلام)</string>
+    <string name="dua_quranic_musa_speech_trans">اے میرے رب! میرا سینہ کھول دے، میرا کام آسان کر دے، اور میری زبان کی گرہ کھول دے تاکہ لوگ میری بات سمجھ سکیں۔</string>
+    <string name="dua_quranic_musa_speech_benefit">تقریروں، امتحانات، سخت انٹرویوز اور بڑی ذمہ داریوں سے پہلے کی پریشانی دور کرتی ہے۔</string>
+
+    <!-- Health Duas -->
+    <string name="dua_health_ayyoob_healing_title">حضرت ایوب علیہ السلام کی شفا کی دعا</string>
+    <string name="dua_health_ayyoob_healing_trans">بے شک مجھے تکلیف نے چھو لیا ہے اور تو سب سے زیادہ رحم کرنے والا ہے۔</string>
+    <string name="dua_health_ayyoob_healing_benefit">وہ عاجزانہ دعا جس کے ذریعے اللہ نے حضرت ایوب علیہ السلام کو برسوں کی شدید دائمی بیماری سے شفا عطا فرمائی۔</string>
+
+    <string name="dua_health_prophetic_ruqyah_title">مریض کے لیے نبوی رقیہ (اذھب الباس)</string>
+    <string name="dua_health_prophetic_ruqyah_trans">اے اللہ! انسانوں کے رب! تکلیف دور فرما اور اسے شفا دے؛ تو ہی شفا دینے والا ہے، تیری شفا کے سوا کوئی شفا نہیں، ایسی شفا جو کوئی بیماری نہ چھوڑے۔</string>
+    <string name="dua_health_prophetic_ruqyah_benefit">رسول اللہ ﷺ مریض پر نرمی سے اپنا دایاں ہاتھ پھیرتے ہوئے یہ پڑھتے۔</string>
+
+    <string name="dua_health_hand_on_pain_title">جسمانی درد والی جگہ ہاتھ رکھنے کی دعا</string>
+    <string name="dua_health_hand_on_pain_trans">بسم اللہ (تین بار)۔ جو میں محسوس کرتا ہوں اور جس سے ڈرتا ہوں اس کی برائی سے اللہ اور اس کی قدرت کی پناہ مانگتا ہوں (سات بار)۔</string>
+    <string name="dua_health_hand_on_pain_benefit">نبی ﷺ نے حضرت عثمان بن ابی العاص رضی اللہ عنہ کو شدید جسمانی درد کے لیے سکھایا؛ وہ فوراً شفایاب ہو گئے۔</string>
+
+    <string name="dua_health_visiting_sick_title">مریض کی عیادت کی دعا</string>
+    <string name="dua_health_visiting_sick_trans">کوئی حرج نہیں، اِن شاء اللہ یہ پاکیزگی ہے۔ میں اللہ عظیم سے، عرشِ عظیم کے رب سے تیری شفا مانگتا ہوں۔</string>
+    <string name="dua_health_visiting_sick_benefit">جو مریض کی عیادت کرے اور سات بار یہ پڑھے، اللہ اسے شفا عطا فرمائے گا بشرطیکہ اس کا مقررہ وقت نہ آیا ہو۔</string>
+
+    <string name="dua_health_seeing_afflicted_title">کسی آزمائش زدہ کو دیکھنے پر دعا</string>
+    <string name="dua_health_seeing_afflicted_trans">تمام تعریفیں اللہ کے لیے جس نے مجھے اس سے بچایا جس میں اس نے تجھے مبتلا کیا، اور اپنی بہت سی مخلوق پر مجھے فضیلت دی۔</string>
+    <string name="dua_health_seeing_afflicted_benefit">جو شخص کسی مبتلا کو دیکھ کر یہ چپکے سے پڑھے وہ اس آزمائش سے تاعمر محفوظ رہے گا۔</string>
+
+    <!-- Family Duas -->
+    <string name="dua_family_parents_mercy_title">والدین پر رحمت کی دعا</string>
+    <string name="dua_family_parents_mercy_trans">اے میرے رب! ان دونوں پر رحم فرما جیسا کہ انہوں نے بچپن میں مجھے پالا اور پروان چڑھایا۔</string>
+    <string name="dua_family_parents_mercy_benefit">زندہ اور فوت شدہ والدین کے لیے مستقل صدقہ جاریہ اور قرآنی حکمِ ربانی۔</string>
+
+    <string name="dua_family_parents_forgiveness_title">والدین اور تمام مؤمنوں کے لیے بخشش کی دعا</string>
+    <string name="dua_family_parents_forgiveness_trans">اے ہمارے رب! مجھے اور میرے والدین کو اور تمام مؤمنوں کو اس دن بخش دے جب حساب قائم ہو گا۔</string>
+    <string name="dua_family_parents_forgiveness_benefit">حضرت ابراہیم خلیل اللہ علیہ السلام کی وہ دعا جس میں انہوں نے پوری اہل خانہ کو ابدی بخشش میں یکجا کر دیا۔</string>
+
+    <string name="dua_family_righteous_offspring_title">نیک اولاد کی دعا (حضرت زکریا علیہ السلام)</string>
+    <string name="dua_family_righteous_offspring_trans">اے میرے رب! مجھے اپنی طرف سے پاکیزہ اولاد عطا فرما، بے شک تو دعا سننے والا ہے۔</string>
+    <string name="dua_family_righteous_offspring_benefit">حضرت یحییٰ علیہ السلام کی معجزانہ ولادت سے قبول ہوئی؛ نیک اور معزز نسل لاتی ہے۔</string>
+
+    <string name="dua_family_comfort_of_eyes_title">ازواج اور اولاد میں آنکھوں کی ٹھنڈک</string>
+    <string name="dua_family_comfort_of_eyes_trans">اے ہمارے رب! ہمیں ہماری ازواج اور اولاد سے آنکھوں کی ٹھنڈک عطا فرما اور ہمیں متقیوں کا امام بنا دے۔</string>
+    <string name="dua_family_comfort_of_eyes_benefit">رحمٰن کے سچے بندوں (عبادالرحمٰن) کی نمایاں پہچان۔</string>
+
+    <string name="dua_family_gratitude_parents_title">والدین پر شکر اور نیک نسل کی دعا</string>
+    <string name="dua_family_gratitude_parents_trans">اے میرے رب! مجھے توفیق دے کہ میں تیری اس نعمت کا شکر ادا کروں جو تو نے مجھ پر اور میرے والدین پر کی، اور ایسے نیک عمل کروں جن سے تو راضی ہو، اور میری اولاد کو میرے لیے نیک بنا دے۔ بے شک میں نے تیری طرف توبہ کی اور میں مسلمانوں میں سے ہوں۔</string>
+    <string name="dua_family_gratitude_parents_benefit">گہرا قلبی سکون، نسلوں میں برکت اور ساری عمر کے اعمال کی قبولیت لاتا ہے۔</string>
+
+    <!-- Guidance Duas -->
+    <string name="dua_guidance_istikharah_complete_title">مکمل دعائے استخارہ (فیصلوں میں رہنمائی کی دعا)</string>
+    <string name="dua_guidance_istikharah_complete_trans">اے اللہ! میں تیرے علم کے واسطے سے تجھ سے خیر مانگتا ہوں اور تیری قدرت کے واسطے سے تجھ سے قوت مانگتا ہوں اور تیرے بڑے فضل سے سوال کرتا ہوں، کیونکہ تو قادر ہے اور میں عاجز ہوں، تو جانتا ہے اور میں نہیں جانتا، اور تو غیبوں کو جاننے والا ہے۔ اے اللہ! اگر تو جانتا ہے کہ یہ معاملہ میرے دین، میری دنیا اور میرے انجامِ کار میں بہتر ہے تو اسے میرے لیے مقدر کر دے، میرے لیے آسان کر دے، پھر اس میں میرے لیے برکت دے۔ اور اگر تو جانتا ہے کہ یہ معاملہ میرے دین، میری دنیا اور میرے انجامِ کار میں برا ہے تو اسے مجھ سے پھیر دے اور مجھے اس سے پھیر دے، اور جہاں بھی بھلائی ہو مجھے وہاں پہنچا دے، اور مجھے اس پر راضی کر دے۔</string>
+    <string name="dua_guidance_istikharah_complete_benefit">نبی ﷺ صحابہ کرام رضی اللہ عنہم کو یہ دعا ایسے سکھاتے جیسے قرآن کی کوئی سورت سکھاتے، ہر فیصلے کے لیے۔</string>
+
+    <string name="dua_guidance_piety_chastity_title">ہدایت، تقویٰ، پاکدامنی اور بے نیازی کی دعا</string>
+    <string name="dua_guidance_piety_chastity_trans">اے اللہ! میں تجھ سے ہدایت، تقویٰ، پاکدامنی اور بے نیازی مانگتا ہوں۔</string>
+    <string name="dua_guidance_piety_chastity_benefit">روحانی ترقی، اعلیٰ کردار اور لوگوں سے بے نیازی کے تمام بنیادی ستونوں کو یکجا کرتی ہے۔</string>
+
+    <string name="dua_guidance_turner_of_hearts_title">دل کو ثابت رکھنا (یا مقلِّب القلوب)</string>
+    <string name="dua_guidance_turner_of_hearts_trans">اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت رکھ۔</string>
+    <string name="dua_guidance_turner_of_hearts_benefit">نبی ﷺ کی پوری زندگی میں سب سے زیادہ پڑھی جانے والی دعا۔</string>
+
+    <string name="dua_guidance_director_of_hearts_title">دلوں کو اطاعتِ الٰہی کی طرف موڑنا</string>
+    <string name="dua_guidance_director_of_hearts_trans">اے اللہ! دلوں کے موڑنے والے! ہمارے دلوں کو اپنی اطاعت کی طرف موڑ دے۔</string>
+    <string name="dua_guidance_director_of_hearts_benefit">نبی ﷺ نے بیان فرمایا کہ تمام دل رحمٰن کی دو انگلیوں کے درمیان ہیں، وہ جیسے چاہتا ہے پھیرتا ہے۔</string>
+
+    <string name="dua_guidance_straight_path_title">استقامت اور سیدھے رہنے کی دعا</string>
+    <string name="dua_guidance_straight_path_trans">اے اللہ! مجھے ہدایت دے اور مجھے سیدھا رکھ۔</string>
+    <string name="dua_guidance_straight_path_benefit">نبی ﷺ نے حضرت علی بن ابی طالب رضی اللہ عنہ کو سکھایا اور فرمایا: ہدایت میں سیدھے راستے پر چلنے کا خیال رکھنا اور سیدھے رہنے میں تیر کی سیدھائی کا خیال رکھنا۔</string>
+
+    <!-- Allah's 99 Names - Meanings and Explanations -->
+    <string name="name_meaning_1">الرحمٰن — بے حد رحم کرنے والا</string>
+    <string name="name_exp_1">وہ ذات جس کی رحمت اس دنیا میں تمام مخلوقات کو شامل ہے، مؤمن و کافر، نیک و بد سب کو۔</string>
+    <string name="name_meaning_2">الرحیم — خاص طور پر مہربان</string>
+    <string name="name_exp_2">وہ ذات جو ایمان والوں پر دنیا و آخرت میں خصوصی اور دائمی رحمت فرماتی ہے۔</string>
+    <string name="name_meaning_3">الملک — بادشاہِ حقیقی</string>
+    <string name="name_exp_3">وہ ذات جو تمام کائنات کی حقیقی مالک اور مطلق حاکم ہے، اس کی بادشاہت میں کوئی شریک نہیں۔</string>
+    <string name="name_meaning_4">القدوس — پاک و منزّہ</string>
+    <string name="name_exp_4">وہ ذات جو ہر نقص، عیب اور کمی سے بالکل پاک اور منزّہ ہے۔</string>
+    <string name="name_meaning_5">السلام — سلامتی کا سرچشمہ</string>
+    <string name="name_exp_5">وہ ذات جو ہر آفت اور فنا سے سالم ہے اور اپنے بندوں کو امن و سلامتی عطا فرماتی ہے۔</string>
+    <string name="name_meaning_6">المؤمن — ایمان دلانے والا، امان دینے والا</string>
+    <string name="name_exp_6">وہ ذات جو اپنے بندوں کو امن عطا فرماتی ہے اور اپنے وعدوں کو پورا کرتی ہے۔</string>
+    <string name="name_meaning_7">المہیمن — نگہبان اور محافظ</string>
+    <string name="name_exp_7">وہ ذات جو تمام مخلوقات کی نگران اور حافظ ہے اور کوئی چیز اس سے پوشیدہ نہیں۔</string>
+    <string name="name_meaning_8">العزیز — غالب و بے نیاز</string>
+    <string name="name_exp_8">وہ ذات جسے کوئی مغلوب نہیں کر سکتا، اس کی عزت اور قدرت ناقابلِ تسخیر ہے۔</string>
+    <string name="name_meaning_9">الجبار — اصلاح کرنے والا، قہر والا</string>
+    <string name="name_exp_9">وہ ذات جو ٹوٹی چیزوں کو جوڑتی اور اپنی مطلق مشیت کو نافذ فرماتی ہے، اس کے حکم کو کوئی رد نہیں کر سکتا۔</string>
+    <string name="name_meaning_10">المتکبر — سب سے بڑا، کبریاء والا</string>
+    <string name="name_exp_10">وہ ذات جو اپنے جلال و جمال میں متعظّم ہے، کبریاء صرف اسی کے لیے زیبا ہے۔</string>
+    <string name="name_meaning_11">الخالق — پیدا کرنے والا</string>
+    <string name="name_exp_11">وہ ذات جس نے ہر شے کو عدم سے وجود میں لایا، بغیر کسی مثال اور نمونے کے۔</string>
+    <string name="name_meaning_12">البارئ — بناوٹ کرنے والا</string>
+    <string name="name_exp_12">وہ ذات جس نے مخلوق کو کامل تناسب اور انفرادی خصائص کے ساتھ بنایا، بغیر کسی پہلے کے نمونے کے۔</string>
+    <string name="name_meaning_13">المصوّر — صورت گر</string>
+    <string name="name_exp_13">وہ ذات جو ہر مخلوق کو اس کی مخصوص اور منفرد شکل عطا فرماتی ہے، تخلیق میں کمال حاصل ہے۔</string>
+    <string name="name_meaning_14">الغفار — بہت زیادہ بخشنے والا</string>
+    <string name="name_exp_14">وہ ذات جو گناہوں کو بار بار معاف فرماتی اور انہیں چھپاتی ہے، توبہ قبول کرنے سے کبھی نہیں اکتاتی۔</string>
+    <string name="name_meaning_15">القہار — سب پر غالب</string>
+    <string name="name_exp_15">وہ ذات جس نے ہر شے کو مغلوب کر رکھا ہے اور پوری مخلوق اس کی مشیت کے تابع ہے۔</string>
+    <string name="name_meaning_16">الوہاب — بے حساب عطا کرنے والا</string>
+    <string name="name_exp_16">وہ ذات جو اپنے بندوں کو بغیر کسی عوض اور بدلے کے مسلسل بخششیں عطا فرماتی ہے۔</string>
+    <string name="name_meaning_17">الرزاق — رزق دینے والا</string>
+    <string name="name_exp_17">وہ ذات جو جسم، روح اور عقل سب کے لیے رزق کا انتظام فرماتی ہے، کوئی محتاج اس کے در سے خالی نہیں جاتا۔</string>
+    <string name="name_meaning_18">الفتاح — کھولنے والا</string>
+    <string name="name_exp_18">وہ ذات جو رحمت، فتح اور علم کے دروازے کھولتی ہے اور کوئی دروازہ بند نہیں جو وہ نہ کھول سکے۔</string>
+    <string name="name_meaning_19">العلیم — سب کچھ جاننے والا</string>
+    <string name="name_exp_19">وہ ذات جس کا علم ظاہر و پوشیدہ ہر شے کو محیط ہے، ذرّہ برابر کوئی چیز اس سے مخفی نہیں۔</string>
+    <string name="name_meaning_20">القابض — روکنے والا</string>
+    <string name="name_exp_20">وہ ذات جو اپنی حکمتِ بالغہ کے مطابق رزق کو تنگ فرماتی ہے، اس کے ہر فیصلے میں بندوں کی بھلائی ہے۔</string>
+    <string name="name_meaning_21">الباسط — کشادگی دینے والا</string>
+    <string name="name_exp_21">وہ ذات جو اپنے فضل سے رزق وسیع فرماتی اور سینوں کو کشادہ کرتی ہے۔</string>
+    <string name="name_meaning_22">الخافض — پست کرنے والا</string>
+    <string name="name_exp_22">وہ ذات جو سرکشوں اور ظالموں کو پست اور ذلیل کرتی ہے، کلمہ حق کو بلند رکھتی ہے۔</string>
+    <string name="name_meaning_23">الرافع — بلند کرنے والا</string>
+    <string name="name_exp_23">وہ ذات جو مؤمنوں کو ایمان اور عمل صالح کے ذریعے بلند درجات عطا فرماتی ہے۔</string>
+    <string name="name_meaning_24">المعزّ — عزت دینے والا</string>
+    <string name="name_exp_24">وہ ذات جو اپنی اطاعت کرنے والوں کو عزت و وقار عطا فرماتی اور انہیں دلوں میں محبوب بناتی ہے۔</string>
+    <string name="name_meaning_25">المذلّ — ذلیل کرنے والا</string>
+    <string name="name_exp_25">وہ ذات جو مغروروں اور سرکشوں سے عزت چھین لیتی اور انہیں ذلیل فرماتی ہے۔</string>
+    <string name="name_meaning_26">السمیع — سب کچھ سننے والا</string>
+    <string name="name_exp_26">وہ ذات جو ہر آواز، ہر دعا اور ہر سرگوشی کو سنتی ہے، کوئی آواز اس سے اوجھل نہیں۔</string>
+    <string name="name_meaning_27">البصیر — سب کچھ دیکھنے والا</string>
+    <string name="name_exp_27">وہ ذات جو ہر ظاہر و پنہاں حرکت اور سکون کو دیکھتی ہے، سینوں کے بھید بھی اس پر عیاں ہیں۔</string>
+    <string name="name_meaning_28">الحکم — فیصلہ کرنے والا</string>
+    <string name="name_exp_28">وہ ذات جو حق کے ساتھ فیصلہ فرماتی ہے، اس کے حکم کو کوئی رد نہیں کر سکتا۔</string>
+    <string name="name_meaning_29">العدل — کامل انصاف والا</string>
+    <string name="name_exp_29">وہ ذات جو اپنی ذات، افعال اور احکام میں مکمل عادل ہے، کسی پر ذرّہ برابر ظلم نہیں فرماتی۔</string>
+    <string name="name_meaning_30">اللطیف — باریک بین، مہربان</string>
+    <string name="name_exp_30">وہ ذات جو باریک سے باریک امور سے واقف ہے اور بندوں پر ایسی راہوں سے لطف فرماتی ہے جن کا انہیں گمان بھی نہیں ہوتا۔</string>
+    <string name="name_meaning_31">الخبیر — باخبر، اندرونی حقیقت جاننے والا</string>
+    <string name="name_exp_31">وہ ذات جو ہر شے کی حقیقت، ظاہر و باطن سے واقف ہے، کوئی راز اس سے پوشیدہ نہیں۔</string>
+    <string name="name_meaning_32">الحلیم — بردبار، تحمل والا</string>
+    <string name="name_exp_32">وہ ذات جو گناہگاروں کو فوری سزا دینے میں جلدی نہیں فرماتی، بلکہ توبہ کا موقع دیتی ہے۔</string>
+    <string name="name_meaning_33">العظیم — بہت بڑا، عظیم</string>
+    <string name="name_exp_33">وہ ذات جس کی عظمت تمام وصفوں اور انسانی ادراک سے بالاتر ہے۔</string>
+    <string name="name_meaning_34">الغفور — بہت بخشنے والا</string>
+    <string name="name_exp_34">وہ ذات جو بڑے سے بڑے گناہ معاف فرماتی ہے اور اپنی وسیع مغفرت سے بندوں کی توبہ قبول فرماتی ہے۔</string>
+    <string name="name_meaning_35">الشکور — قدردان، پر بدلہ دینے والا</string>
+    <string name="name_exp_35">وہ ذات جو معمولی سے معمولی نیکی پر بھی بے شمار اجر عطا فرماتی اور نیکو کاروں کو سراہتی ہے۔</string>
+    <string name="name_meaning_36">العلیّ — بلند و بالا</string>
+    <string name="name_exp_36">وہ ذات جو اپنی ذات، قدر اور قہر میں تمام مخلوقات سے بلند ہے، عقلیں اس کی بلندی کی انتہا کو نہیں پا سکتیں۔</string>
+    <string name="name_meaning_37">الکبیر — سب سے بڑا</string>
+    <string name="name_exp_37">وہ ذات جو اپنی ذات اور صفات میں کبیر ہے، اس کی عظمت کسی وصف اور تصور میں نہیں سماتی۔</string>
+    <string name="name_meaning_38">الحفیظ — محافظ، نگہبان</string>
+    <string name="name_exp_38">وہ ذات جو کائنات کی حفاظت فرماتی اور ہر عمل کو محفوظ رکھتی ہے، اس کے ہاں کوئی چیز ضائع نہیں ہوتی۔</string>
+    <string name="name_meaning_39">المقیت — رزق و طاقت دینے والا</string>
+    <string name="name_exp_39">وہ ذات جو ہر جاندار کو اس کی ضروری غذا اور قوت عطا فرماتی ہے، کوئی مخلوق اس کی قدرت سے باہر نہیں۔</string>
+    <string name="name_meaning_40">الحسیب — کافی، حساب لینے والا</string>
+    <string name="name_exp_40">وہ ذات جو توکل کرنے والوں کے لیے کافی ہے اور قیامت کے دن ہر عمل کا پورا حساب لے گی۔</string>
+    <string name="name_meaning_41">الجلیل — جلال والا، باوقار</string>
+    <string name="name_exp_41">وہ ذات جو جلال، کبریاء اور عظمت کی صفات سے متصف ہے، تمام چیزیں اس کے جلال کے سامنے حقیر ہیں۔</string>
+    <string name="name_meaning_42">الکریم — سخی، کریم</string>
+    <string name="name_exp_42">وہ ذات جو مانگے بغیر عطا فرماتی اور گناہوں سے درگزر کرتی ہے، اس کی سخاوت کا کوئی حساب نہیں۔</string>
+    <string name="name_meaning_43">الرقیب — ہر چیز پر نظر رکھنے والا</string>
+    <string name="name_exp_43">وہ ذات جو آسمانوں اور زمین میں ہر شے کو دیکھتی اور نگرانی کرتی ہے، کچھ بھی اس سے پوشیدہ نہیں۔</string>
+    <string name="name_meaning_44">المجیب — دعا قبول کرنے والا</string>
+    <string name="name_exp_44">وہ ذات جو ضرورت مندوں کی پکار سنتی اور دعائیں قبول فرماتی ہے۔</string>
+    <string name="name_meaning_45">الواسع — وسعت والا، لامحدود</string>
+    <string name="name_exp_45">وہ ذات جس کی رحمت، علم اور سلطنت کی کوئی حد نہیں، لامتناہی ہے۔</string>
+    <string name="name_meaning_46">الحکیم — حکمت والا</string>
+    <string name="name_exp_46">وہ ذات جو اپنے ہر فیصلے اور تخلیق میں کامل حکمت رکھتی ہے۔</string>
+    <string name="name_meaning_47">الودود — محبت کرنے والا</string>
+    <string name="name_exp_47">وہ ذات جو نیکو کاروں سے محبت فرماتی ہے اور تمام عبادات کی اصل مستحق ہے۔</string>
+    <string name="name_meaning_48">المجید — بزرگی والا، پر شکوہ</string>
+    <string name="name_exp_48">وہ ذات جس کی ذات اور افعال وقار و شان سے پر ہیں، ہر لحاظ سے عظمت اسی کو زیبا ہے۔</string>
+    <string name="name_meaning_49">الباعث — مردوں کو اٹھانے والا</string>
+    <string name="name_exp_49">وہ ذات جو قیامت کے دن مردوں کو دوبارہ زندہ کرے گی۔</string>
+    <string name="name_meaning_50">الشہید — گواہ</string>
+    <string name="name_exp_50">وہ ذات جو تمام واقعات اور انسانی اعمال پر حتمی گواہ ہے۔</string>
+    <string name="name_meaning_51">الحق — سچا، حقیقی</string>
+    <string name="name_exp_51">وہ ذات جس کا وجود ناقابلِ انکار، ازلی اور ابدی حقیقت ہے۔</string>
+    <string name="name_meaning_52">الوکیل — کارساز، بھروسے کے قابل</string>
+    <string name="name_exp_52">وہ ذات جس پر تمام مخلوق مکمل اعتماد کر سکتی ہے، وہ سب کا کفیل اور ذمہ دار ہے۔</string>
+    <string name="name_meaning_53">القوی — بہت قوت والا</string>
+    <string name="name_exp_53">وہ ذات جس کی قوت ناختم اور لازوال ہے، کبھی کمزور نہیں ہوتی۔</string>
+    <string name="name_meaning_54">المتین — مضبوط، پختہ قدرت والا</string>
+    <string name="name_exp_54">وہ ذات جس کی قدرت ناقابلِ تسخیر اور بالکل ناقابلِ تزلزل ہے۔</string>
+    <string name="name_meaning_55">الولی — دوست، مددگار</string>
+    <string name="name_exp_55">وہ ذات جو مؤمنوں کی حفاظت، مدد اور رہنمائی فرماتی ہے۔</string>
+    <string name="name_meaning_56">الحمید — قابلِ تعریف</string>
+    <string name="name_exp_56">وہ ذات جو ہر جاندار کی تعریف، شکرگزاری اور حمد کی مستحق ہے۔</string>
+    <string name="name_meaning_57">المحصی — گننے اور محفوظ رکھنے والا</string>
+    <string name="name_exp_57">وہ ذات جو کائنات کی ہر چیز اور ہر عمل کو شمار اور محفوظ رکھتی ہے۔</string>
+    <string name="name_meaning_58">المبدئ — ابتدا کرنے والا</string>
+    <string name="name_exp_58">وہ ذات جس نے کائنات کو بغیر کسی مثال کے عدم سے وجود میں لایا۔</string>
+    <string name="name_meaning_59">المعید — لوٹانے والا</string>
+    <string name="name_exp_59">وہ ذات جو فنا کے بعد تمام مخلوقات کو دوبارہ زندہ فرمائے گی۔</string>
+    <string name="name_meaning_60">المحیی — زندگی دینے والا</string>
+    <string name="name_exp_60">وہ ذات جو مخلوقات کو زندگی، شعور اور روح عطا فرماتی ہے۔</string>
+    <string name="name_meaning_61">الممیت — موت دینے والا</string>
+    <string name="name_exp_61">وہ ذات جو ہر جاندار کی موت مقرر فرماتی اور اجل آنے پر روح قبض فرماتی ہے۔</string>
+    <string name="name_meaning_62">الحی — ہمیشہ زندہ</string>
+    <string name="name_exp_62">وہ ذات جو ازل سے ابد تک زندہ ہے، اسے نہ نیند آتی ہے نہ موت۔</string>
+    <string name="name_meaning_63">القیوم — قائم بالذات، سب کو قائم رکھنے والا</string>
+    <string name="name_exp_63">وہ ذات جو اپنی ذات سے قائم ہے اور تمام کائنات کو قائم رکھتی ہے۔</string>
+    <string name="name_meaning_64">الواجد — پانے والا، بے نیاز</string>
+    <string name="name_exp_64">وہ ذات جو اپنی مشیت کے مطابق جو چاہے حاصل کر لیتی ہے، کوئی چیز اس سے باہر نہیں۔</string>
+    <string name="name_meaning_65">الماجد — بزرگ و بلند، عظمت والا</string>
+    <string name="name_exp_65">وہ ذات جو شرافت، عظمت اور لامحدود سخاوت کی حامل ہے۔</string>
+    <string name="name_meaning_66">الواحد — یکتا، تنہا</string>
+    <string name="name_exp_66">وہ ذات جو اپنی صفات میں بے شریک، بے نظیر اور بے مثل ہے۔</string>
+    <string name="name_meaning_67">الاحد — یگانہ، ناقابلِ تقسیم</string>
+    <string name="name_exp_67">وہ ذات جو اجزاء، ابتدا اور انتہا سے بالکل پاک ہے، واحد و یگانہ حقیقت ہے۔</string>
+    <string name="name_meaning_68">الصمد — بے نیاز، سب کا محتاج</string>
+    <string name="name_exp_68">وہ ذات جو کسی کی محتاج نہیں اور تمام مخلوقات اپنی ہر ضرورت میں اسی کی محتاج ہیں۔</string>
+    <string name="name_meaning_69">القادر — قادر، ہر کام پر قدرت والا</string>
+    <string name="name_exp_69">وہ ذات جو اپنی مشیت کے مطابق ہر کام کرنے پر قادر ہے۔</string>
+    <string name="name_meaning_70">المقتدر — کامل اقتدار والا</string>
+    <string name="name_exp_70">وہ ذات جس کی مطلق حاکمیت اور اقتدار ہر فیصلے پر محیط ہے۔</string>
+    <string name="name_meaning_71">المقدّم — آگے کرنے والا</string>
+    <string name="name_exp_71">وہ ذات جو اپنی حکمت اور تقدیر کے مطابق جسے چاہے آگے کرتی ہے۔</string>
+    <string name="name_meaning_72">المؤخّر — پیچھے کرنے والا</string>
+    <string name="name_exp_72">وہ ذات جو اپنے عدل اور حکمت کے مطابق جسے چاہے پیچھے کرتی یا مؤخر فرماتی ہے۔</string>
+    <string name="name_meaning_73">الاوّل — سب سے پہلے</string>
+    <string name="name_exp_73">وہ ذات جس کا وجود تمام مخلوقات سے پہلے ہے اور جس کی ابتدا نہیں۔</string>
+    <string name="name_meaning_74">الآخر — سب کے بعد</string>
+    <string name="name_exp_74">وہ ذات جس کا وجود ہمیشہ باقی رہے گا جب تمام مخلوقات فنا ہو جائیں گی۔</string>
+    <string name="name_meaning_75">الظاہر — ظاہر، نمایاں</string>
+    <string name="name_exp_75">وہ ذات جس کی نشانیاں اور قدرت پوری کائنات میں عیاں ہیں۔</string>
+    <string name="name_meaning_76">الباطن — پوشیدہ، چھپا ہوا</string>
+    <string name="name_exp_76">وہ ذات جو انسانی آنکھوں سے اوجھل ہے مگر گہری سے گہری پوشیدہ باتوں سے واقف ہے۔</string>
+    <string name="name_meaning_77">الوالی — کائنات کا حاکم</string>
+    <string name="name_exp_77">وہ ذات جو پوری کائنات کے امور کی تدبیر اور انتظام فرماتی ہے۔</string>
+    <string name="name_meaning_78">المتعالی — بالاتر، کامل بلندی والا</string>
+    <string name="name_exp_78">وہ ذات جو ہر انسانی تصور اور نقص سے بہت بلند و بالا ہے۔</string>
+    <string name="name_meaning_79">البرّ — نیکی کا سرچشمہ</string>
+    <string name="name_exp_79">وہ ذات جس کی نیکی اور مہربانی تمام مخلوقات کو محیط ہے۔</string>
+    <string name="name_meaning_80">التواب — توبہ قبول کرنے والا</string>
+    <string name="name_exp_80">وہ ذات جو اپنی طرف پلٹنے والے بندوں کی سچی توبہ کو مسلسل قبول فرماتی ہے۔</string>
+    <string name="name_meaning_81">المنتقم — بدلہ لینے والا</string>
+    <string name="name_exp_81">وہ ذات جو توبہ نہ کرنے والے ظالموں اور سرکشوں سے عدل کے ساتھ بدلہ لیتی ہے۔</string>
+    <string name="name_meaning_82">العفو — معاف کرنے والا</string>
+    <string name="name_exp_82">وہ ذات جو گناہوں کو مٹا دیتی اور خطاؤں کو بالکل معاف فرمادیتی ہے۔</string>
+    <string name="name_meaning_83">الرؤف — بہت شفقت والا</string>
+    <string name="name_exp_83">وہ ذات جس کی نرم رحمت اور شفقت مشکل میں پڑے دلوں کو سکون دیتی ہے۔</string>
+    <string name="name_meaning_84">مالک الملک — ہمیشہ کے بادشاہ</string>
+    <string name="name_exp_84">وہ ذات جو تمام بادشاہتوں، سلطنتوں اور ملک کی ابدی مالک ہے۔</string>
+    <string name="name_meaning_85">ذو الجلال والاکرام — جلال و اکرام والا</string>
+    <string name="name_exp_85">وہ ذات جو ہیبت، جلال اور سخاوت بھرے اکرام کی مالک ہے۔</string>
+    <string name="name_meaning_86">المقسط — انصاف کرنے والا</string>
+    <string name="name_exp_86">وہ ذات جو کامل توازن اور انصاف قائم فرماتی ہے۔</string>
+    <string name="name_meaning_87">الجامع — جمع کرنے والا</string>
+    <string name="name_exp_87">وہ ذات جو قیامت کے دن تمام انسانوں کو جمع فرمائے گی۔</string>
+    <string name="name_meaning_88">الغنی — بے نیاز، دولتمند</string>
+    <string name="name_exp_88">وہ ذات جو کسی کی محتاج نہیں جبکہ آسمانوں اور زمین کی ہر چیز اسی کی محتاج ہے۔</string>
+    <string name="name_meaning_89">المغنی — غنی کرنے والا</string>
+    <string name="name_exp_89">وہ ذات جو جسے چاہے مال، قناعت اور سکون سے مالا مال فرماتی ہے۔</string>
+    <string name="name_meaning_90">المانع — روکنے والا، محافظ</string>
+    <string name="name_exp_90">وہ ذات جو اپنی حکمت سے نقصان کو دور کرتی اور اپنی مشیت کے مطابق روکتی ہے۔</string>
+    <string name="name_meaning_91">الضار — مشکل پہنچانے والا</string>
+    <string name="name_exp_91">وہ ذات جس کی حکمت مؤمنوں کو پاک کرنے کے لیے مصائب و آزمائشوں کی اجازت دیتی ہے۔</string>
+    <string name="name_meaning_92">النافع — فائدہ دینے والا</string>
+    <string name="name_exp_92">وہ ذات جو کائنات میں تمام بھلائی، نفع اور برکتوں کی خالق ہے۔</string>
+    <string name="name_meaning_93">النور — نور، روشنی</string>
+    <string name="name_exp_93">وہ ذات جو کائنات کو روشن کرتی اور دلوں کو ہدایت کا نور عطا فرماتی ہے۔</string>
+    <string name="name_meaning_94">الہادی — ہدایت دینے والا</string>
+    <string name="name_exp_94">وہ ذات جو حق کے متلاشیوں کو سیدھے راستے کی طرف رہنمائی فرماتی ہے۔</string>
+    <string name="name_meaning_95">البدیع — بے مثل پیدا کرنے والا</string>
+    <string name="name_exp_95">وہ ذات جو حیرت انگیز اور بے نظیر مخلوقات کو اور کائنات کی ہم آہنگی کو وجود میں لاتی ہے۔</string>
+    <string name="name_meaning_96">الباقی — ہمیشہ قائم رہنے والا</string>
+    <string name="name_exp_96">وہ ذات جس کا وجود ابدی ہے، تمام مخلوقات فنا ہو جائیں گی مگر وہ باقی رہے گا۔</string>
+    <string name="name_meaning_97">الوارث — سب کا وارث</string>
+    <string name="name_exp_97">وہ ذات جس کی طرف تمام بادشاہتیں اور ملکیتیں پلٹیں گی جب سب زندگی ختم ہو جائے گی۔</string>
+    <string name="name_meaning_98">الرشید — سیدھی راہ دکھانے والا</string>
+    <string name="name_exp_98">وہ ذات جو اپنی بے خطا حکمت سے تمام امور کی تدبیر فرماتی ہے۔</string>
+    <string name="name_meaning_99">الصبور — بہت صبر والا</string>
+    <string name="name_exp_99">وہ ذات جو کبھی جلدی نہیں کرتی اور کامل الٰہی صبر کے ساتھ کام فرماتی ہے۔</string>
+
+    <string name="_100_ads_free_prayer_times_qibla_amp_tasbeeh">100% اشتہار سے پاک نماز کے اوقات، قبلہ اور تسبیح</string>
+    <string name="upgrade">اپ گریڈ</string>
+    <string name="warship">عبادت</string>
+    <string name="without_distractions">بغیر کسی خلل کے</string>
+    <string name="enjoy_a_peaceful_100_ads_free_experience">100% اشتہار سے پاک پرسکون تجربہ لطف اندوز ہوں</string>
+    <string name="smoother_amp_faster"><![CDATA[ہموار اور تیز]]></string>
+
 
 </resources>

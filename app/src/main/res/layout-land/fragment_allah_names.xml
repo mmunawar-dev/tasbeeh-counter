@@ -81,7 +81,7 @@
 
                 <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
+                    android:layout_height="@dimen/_170sdp"
                     android:background="@drawable/new_card"
                     android:paddingHorizontal="18dp"
                     android:paddingVertical="18dp">
@@ -91,23 +91,22 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:fontFamily="@font/montserrat_family"
-                        android:text="Listen - Learn - Reflect"
+                        android:text="@string/listen_learn_reflect"
                         android:textColor="#FFEFA8"
                         android:textSize="17sp"
                         android:textStyle="bold"
+                        android:layout_marginBottom="@dimen/_10sdp"
+                        app:layout_constraintBottom_toTopOf="@+id/frameLayout"
                         app:layout_constraintEnd_toEndOf="parent"
-                        app:layout_constraintStart_toStartOf="parent"
-                        app:layout_constraintTop_toTopOf="parent" />
+                        app:layout_constraintStart_toStartOf="parent" />
 
                     <FrameLayout
                         android:id="@+id/frameLayout"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="16dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintEnd_toEndOf="parent"
-                        app:layout_constraintStart_toStartOf="parent"
-                        app:layout_constraintTop_toBottomOf="@+id/btnLearn">
+                        app:layout_constraintStart_toStartOf="parent">
 
                         <LinearLayout
                             android:id="@+id/btn_hero_start"
@@ -119,7 +118,7 @@
                             android:gravity="center_vertical"
                             android:orientation="horizontal"
                             android:paddingHorizontal="14dp"
-                            android:visibility="gone">
+                            android:visibility="visible">
 
                             <ImageView
                                 android:layout_width="24dp"
@@ -134,7 +133,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginStart="10dp"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="Play &amp; Start Listening"
+                                android:text="@string/play_start_listening"
                                 android:textColor="@color/white"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />

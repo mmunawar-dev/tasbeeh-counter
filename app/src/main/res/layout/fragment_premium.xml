@@ -73,7 +73,7 @@
                 android:letterSpacing="0.12"
                 android:paddingHorizontal="@dimen/_12sdp"
                 android:paddingVertical="@dimen/_6sdp"
-                android:text="DEEN PREMIUM"
+                android:text="@string/deen_premium"
                 android:textColor="@color/gold_accent"
                 android:textSize="11sp"
                 android:textStyle="bold"
@@ -97,7 +97,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/montserrat_family"
-                    android:text="Elevate Your "
+                    android:text="@string/elevate_your"
                     android:textColor="@color/premium_text_hero"
                     android:textSize="@dimen/_18sdp"
                     android:textStyle="bold" />
@@ -106,7 +106,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/montserrat_family"
-                    android:text="Daily Worship"
+                    android:text="@string/daily_worship"
                     android:textColor="@color/gold_accent"
                     android:textSize="@dimen/_18sdp"
                     android:textStyle="bold" />
@@ -121,7 +121,7 @@
                 android:fontFamily="@font/montserrat_family"
                 android:gravity="center"
                 android:lineSpacingExtra="2dp"
-                android:text="Uninterrupted prayer times and accurate qibla"
+                android:text="@string/premium_hero_subtitle"
                 android:textColor="@color/premium_text_subtitle"
                 android:textSize="12.5sp"
                 android:textStyle="bold"
@@ -173,7 +173,7 @@
                         android:layout_marginTop="8dp"
                         android:fontFamily="@font/montserrat_family"
                         android:gravity="center"
-                        android:text="Ad-Free Experience"
+                        android:text="@string/feature_ad_free_exp"
                         android:textColor="@color/premium_text_feature"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -214,7 +214,7 @@
                         android:layout_marginTop="8dp"
                         android:fontFamily="@font/montserrat_family"
                         android:gravity="center"
-                        android:text="Lightning-Fast Access"
+                        android:text="@string/feature_fast_access"
                         android:textColor="@color/premium_text_feature"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -261,7 +261,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:fontFamily="@font/montserrat_family"
-                        android:text="Monthly Plan"
+                        android:text="@string/monthly_plan"
                         android:textColor="@color/premium_text_card_title"
                         android:textSize="15sp"
                         android:textStyle="bold" />
@@ -271,7 +271,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="3dp"
                         android:fontFamily="@font/montserrat_family"
-                        android:text="One month payment"
+                        android:text="@string/one_month_payment"
                         android:textColor="@color/premium_text_card_subtitle"
                         android:textSize="12sp" />
                 </LinearLayout>
@@ -298,7 +298,7 @@
                         android:layout_gravity="end"
                         android:layout_marginTop="2dp"
                         android:fontFamily="@font/montserrat_family"
-                        android:text="/ month"
+                        android:text="@string/per_month"
                         android:textColor="@color/premium_text_card_subtitle"
                         android:textSize="11sp" />
                 </LinearLayout>
@@ -349,7 +349,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="Lifetime Plan"
+                            android:text="@string/lifetime_plan_title"
                             android:textColor="@color/premium_text_card_title"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -359,7 +359,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="3dp"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="One time payment"
+                            android:text="@string/one_time_payment_caps"
                             android:textColor="@color/premium_text_card_subtitle"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -385,7 +385,7 @@
                             android:layout_gravity="end"
                             android:layout_marginTop="2dp"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="/ once"
+                            android:text="@string/per_once"
                             android:textColor="@color/gold_accent"
                             android:textSize="11sp" />
                     </LinearLayout>
@@ -402,7 +402,7 @@
                     android:letterSpacing="0.1"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="3.5dp"
-                    android:text="RECOMMENDED"
+                    android:text="@string/recommended"
                     android:textColor="@color/premium_recommended_badge_text"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -414,7 +414,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:paddingHorizontal="@dimen/_5sdp"
-                android:text="you will be charged once per month. subscription will be auto renue from the date of purchas. you can cancel at any time."
+                android:text="@string/premium_disclaimer_monthly"
                 android:textAlignment="textStart"
                 android:textColor="@color/premium_text_feature"
                 android:textSize="@dimen/_11sdp"
@@ -473,7 +473,7 @@
                 android:layout_weight="1"
                 android:fontFamily="@font/montserrat_family"
                 android:gravity="center"
-                android:text="Continue"
+                android:text="@string/btn_continue"
                 android:textColor="#FFFFFF"
                 android:textSize="@dimen/_16sdp"
                 android:textStyle="bold" />
@@ -503,7 +503,7 @@
                 android:focusable="true"
                 android:fontFamily="@font/montserrat_family"
                 android:padding="4dp"
-                android:text="Terms &amp; Conditions"
+                android:text="@string/terms_and_conditions"
                 android:textColor="@color/premium_footer_link"
                 android:textSize="12sp" />
 
@@ -524,7 +524,7 @@
                 android:focusable="true"
                 android:fontFamily="@font/montserrat_family"
                 android:padding="4dp"
-                android:text="Privacy Policy"
+                android:text="@string/privacy_policy"
                 android:textColor="@color/premium_footer_link"
                 android:textSize="12sp" />
 

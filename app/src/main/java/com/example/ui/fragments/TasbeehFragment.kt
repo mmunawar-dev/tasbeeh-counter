@@ -52,13 +52,13 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
     super.onViewCreated(view, savedInstanceState)
 
-    // Equivalent of the status-bar inset handling of the Compose TopAppBar
-    ViewCompat.setOnApplyWindowInsetsListener(binding.tasbeehTopBar) { v, insets ->
-      val bars = insets.getInsets(WindowInsetsCompat.Type.statusBars())
-      v.setPadding(v.paddingLeft, bars.top, v.paddingRight, v.paddingBottom)
-      insets
-    }
-    ViewCompat.requestApplyInsets(binding.tasbeehTopBar)
+//    // Equivalent of the status-bar inset handling of the Compose TopAppBar
+//    ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+//      val bars = insets.getInsets(WindowInsetsCompat.Type.statusBars())
+//      v.setPadding(v.paddingLeft, bars.top, v.paddingRight, v.paddingBottom)
+//      insets
+//    }
+//    ViewCompat.requestApplyInsets(binding.root)
 
     binding.btnTasbeehBack.setOnClickListener { findNavController().navigateUp() }
     binding.btnTasbeehSound.setOnClickListener { viewModel.cycleTasbeehClickMode(requireContext()) }
@@ -83,7 +83,7 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
     val target = state.tasbeehTotalTarget
     val laps = state.tasbeehLaps
 
-    binding.tvTasbeehSubtitle.text = "Lap $laps • Target $target"
+    binding.tvTasbeehSubtitle.text = getString(R.string.tasbeeh_lap_target_format, laps, target)
 
     // Toolbar toggle for Ring / Vibrate / Silent
     val emerald = Color.parseColor("#10B981")
@@ -112,7 +112,7 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
     binding.btnDhikrTarget.text = "/$target"
     binding.tvDhikrArabic.text = dhikr.arabicText
     binding.tvDhikrTranslit.text = dhikr.transliteration
-    binding.tvDhikrTranslation.text = "\u201C${dhikr.translation}\u201D"
+    binding.tvDhikrTranslation.text = "\u201C${dhikr.getTranslation(requireContext())}\u201D"
     val progress = (count.toFloat() / target.coerceAtLeast(1).toFloat()).coerceIn(0f, 1f)
     binding.pbDhikrProgress.progress = (progress * binding.pbDhikrProgress.max).toInt()
 
@@ -131,7 +131,7 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
     lastCountLaps = key
     celebrationJob?.cancel()
     if (count == 0 && laps > 0) {
-      binding.tvTasbeehCelebration.text = "Masha'Allah! Target $target completed! Starting Lap ${laps + 1}"
+      binding.tvTasbeehCelebration.text = getString(R.string.tasbeeh_target_completed_format, target, laps + 1)
       showCelebration(true)
       celebrationJob = viewLifecycleOwner.lifecycleScope.launch {
         delay(2200)
@@ -154,19 +154,13 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
     }
   }
 
-  private fun subtitleFor(style: TasbeehStyle): String = when (style) {
-    TasbeehStyle.SEEDS -> "Olive wood beads"
-    TasbeehStyle.HAND_TASBEEH -> "Physical hand clicker"
-    TasbeehStyle.BALLOONS_LINE -> "Floating balloons line"
-    else -> style.subtitle
-  }
 
   private fun buildStyleChips() {
     val inflater = LayoutInflater.from(requireContext())
     listOf(TasbeehStyle.SEEDS, TasbeehStyle.HAND_TASBEEH, TasbeehStyle.BALLOONS_LINE).forEach { style ->
       val item = ItemTasbeehStyleBinding.inflate(inflater, binding.llTasbeehStyles, false)
-      item.tvStyleTitle.text = style.title
-      item.tvStyleSubtitle.text = subtitleFor(style)
+      item.tvStyleTitle.text = getString(style.titleRes)
+      item.tvStyleSubtitle.visibility = View.GONE
       item.root.setOnClickListener { viewModel.setTasbeehStyle(style) }
       styleBindings[style] = item
       binding.llTasbeehStyles.addView(item.root)
@@ -183,14 +177,12 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
         if (isSelected) R.drawable.bg_sk_chip_tasbeeh_selected else R.drawable.bg_sk_chip_tasbeeh_unselected
       )
       item.ivStyleCheck.visibility = if (isSelected) View.VISIBLE else View.GONE
+      item.tvStyleSubtitle.visibility = View.GONE
       item.tvStyleTitle.setTextColor(
         ContextCompat.getColor(ctx, if (isSelected) R.color.sk_on_primary_container else R.color.sk_on_surface)
       )
       item.tvStyleTitle.typeface = Typeface.create(
         "sans-serif-medium", if (isSelected) Typeface.BOLD else Typeface.NORMAL
-      )
-      item.tvStyleSubtitle.setTextColor(
-        ContextCompat.getColor(ctx, if (isSelected) R.color.sk_primary else R.color.sk_on_surface_variant)
       )
     }
   }
@@ -246,7 +238,7 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
     activeSheet?.dismiss()
     val selected = viewModel.uiState.value.currentDhikr
     val sheetBinding = SheetZikrPickerBinding.inflate(layoutInflater)
-    sheetBinding.tvZikrCountBadge.text = "${DhikrPreset.PRESETS.size} Presets"
+    sheetBinding.tvZikrCountBadge.text = getString(R.string.presets_count_format, DhikrPreset.PRESETS.size)
 
     // Build 2-column grid rows
     val presets = DhikrPreset.PRESETS
@@ -324,7 +316,7 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
 
   private fun bindZikrCard(card: ItemZikrGridBinding, preset: DhikrPreset, isSelected: Boolean) {
     card.tvZikrArabic.text = preset.arabicText
-    card.tvZikrTranslit.text = preset.transliteration
+    card.tvZikrTranslit.text = preset.getTranslation(requireContext())
     if (isSelected) {
       card.zikrCardRoot.setBackgroundResource(R.drawable.bg_zikr_grid_selected)
       card.ivZikrCheck.visibility = View.VISIBLE
@@ -349,7 +341,7 @@ class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBind
       listOf(33, 99, 100, 500, 1000).forEach { targetVal ->
         val item = ItemTasbeehTargetBinding.inflate(layoutInflater, sheet.llSheetItems, false)
         val isSelected = targetVal == current
-        item.tvTargetLabel.text = "$targetVal Counts"
+        item.tvTargetLabel.text = getString(R.string.counts_format, targetVal)
         item.tvTargetLabel.typeface = if (isSelected) Typeface.DEFAULT_BOLD else Typeface.DEFAULT
         item.ivTargetCheck.visibility = if (isSelected) View.VISIBLE else View.GONE
         if (isSelected) item.root.setBackgroundResource(R.drawable.bg_sk_sheet_item_selected)

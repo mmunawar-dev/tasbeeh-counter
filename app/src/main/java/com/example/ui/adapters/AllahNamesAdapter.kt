@@ -1,9 +1,10 @@
-package com.example.ui.adapters
+﻿package com.example.ui.adapters
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
+import com.example.R
 import com.example.databinding.ItemAllahNameBinding
 import com.example.model.AllahName
 
@@ -42,11 +43,11 @@ class AllahNamesAdapter : RecyclerView.Adapter<AllahNamesAdapter.NameViewHolder>
       // Expanded content
       if (isExpanded) {
         binding.layoutExpandedContent.visibility = View.VISIBLE
-        binding.tvExpandedNumberPill.text = "NAME #${name.number}"
+        binding.tvExpandedNumberPill.text = itemView.context.getString(R.string.name_number_format, name.number)
         binding.tvExpandedArabic.text = name.arabic
-        binding.tvExpandedTransliteration.text = name.transliteration
-        binding.tvExpandedMeaning.text = "“${name.englishMeaning}”"
-        binding.tvExpandedExplanation.text = name.explanation
+        binding.tvExpandedTransliteration.text = name.getTransliteration(itemView.context)
+        binding.tvExpandedMeaning.text = "“${name.getMeaning(itemView.context)}”"
+        binding.tvExpandedExplanation.text = name.getExplanation(itemView.context)
       } else {
         binding.layoutExpandedContent.visibility = View.GONE
       }

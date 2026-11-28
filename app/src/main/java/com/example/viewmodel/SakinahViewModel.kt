@@ -79,6 +79,7 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
 
     val isDark = SakinahPreferences.isDarkTheme(appContext)
     val savedTheme = if (isDark) ThemeMode.DARK else ThemeMode.LIGHT
+    val savedLanguage = SakinahPreferences.getSavedLanguage(appContext)
 
     _uiState.update {
       it.copy(
@@ -94,7 +95,8 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
         isClickSoundEnabled = (savedTasbeehMode == TasbeehClickMode.RING),
         isHapticEnabled = (savedTasbeehMode == TasbeehClickMode.VIBRATE),
         qiblaBearingDegrees = initialBearing,
-        themeMode = savedTheme
+        themeMode = savedTheme,
+        selectedLanguage = savedLanguage
       )
     }
 
@@ -441,7 +443,7 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
     AudioPlayerService.startPlaying(
       context = context,
       title = "${name.number}. ${name.transliteration} (${name.arabic})",
-      subtitle = name.englishMeaning
+      subtitle = name.meaning
     )
   }
 
@@ -450,7 +452,7 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
       id = "allah_name_${name.number}",
       title = "${name.number}. ${name.transliteration}",
       arabicTitle = name.arabic,
-      subtitle = name.englishMeaning,
+      subtitle = name.meaning,
       audioSource = "allah_names.mp3",
       isPlaying = true,
       durationSeconds = 12

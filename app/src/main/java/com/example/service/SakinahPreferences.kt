@@ -8,6 +8,7 @@ import com.example.model.Madhab
 import com.example.model.PrayerNotificationMode
 import com.example.model.PrayerType
 import com.example.model.TasbeehClickMode
+import androidx.core.content.edit
 
 object SakinahPreferences {
 
@@ -201,7 +202,7 @@ object SakinahPreferences {
   }
 
   fun saveLanguage(context: Context, language: com.example.model.AppLanguage) {
-    getPrefs(context).edit().putString(KEY_LANGUAGE_CODE, language.code).apply()
+    getPrefs(context).edit { putString(KEY_LANGUAGE_CODE, language.code) }
   }
 
   // --- Favorite Duas ---

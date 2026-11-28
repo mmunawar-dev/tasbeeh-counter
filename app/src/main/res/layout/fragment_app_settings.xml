@@ -66,7 +66,7 @@
                     android:layout_height="wrap_content"
                     android:background="@drawable/bg_premium_card_gradient"
                     android:paddingHorizontal="14dp"
-                    android:paddingVertical="16dp">
+                    android:paddingVertical="@dimen/_13sdp">
 
                     <!-- (premium image icon) top/bottom/start constraint to parent -->
                     <com.google.android.material.imageview.ShapeableImageView
@@ -99,7 +99,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="@string/sakinah_plus_vip"
+                            android:text="@string/deen_premium"
                             android:textColor="@color/white"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -110,7 +110,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="@string/sakinah_plus_vip_subtitle"
+                            android:text="@string/_100_ads_free_prayer_times_qibla_amp_tasbeeh"
                             android:textColor="#FFF7ED"
                             android:textSize="11.5sp" />
                     </LinearLayout>
@@ -126,7 +126,7 @@
                         android:fontFamily="@font/montserrat_family"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="7dp"
-                        android:text="@string/go_premium_arrow"
+                        android:text="@string/upgrade"
                         android:textColor="#C2410C"
                         android:textSize="11.5sp"
                         android:textStyle="bold"
@@ -217,7 +217,7 @@
                                     android:layout_height="wrap_content"
                                     android:layout_marginTop="2dp"
                                     android:fontFamily="@font/montserrat_family"
-                                    android:text="English"
+                                    android:text=""
                                     android:textColor="@color/text_secondary"
                                     android:textSize="12sp" />
                             </LinearLayout>

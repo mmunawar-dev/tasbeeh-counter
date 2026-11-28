@@ -226,7 +226,7 @@ class CalendarFragment : BaseFragment<FragmentCalendarBinding>(FragmentCalendarB
       }
 
       val tvName = TextView(requireContext()).apply {
-        text = item.type.englishName
+        text = item.type.getName(requireContext())
         textSize = 15f
         setTypeface(typeface, Typeface.BOLD)
         setTextColor(ContextCompat.getColor(requireContext(), R.color.text_primary))

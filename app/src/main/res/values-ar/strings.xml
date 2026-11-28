@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">سكينة</string>
+    <string name="app_name">أوقات الصلاة والتسبيح</string>
     <string name="sakinah_plus">سكينة بلس</string>
 
     <!-- General / Navigation -->
@@ -95,9 +95,6 @@
     <string name="tap_to_increment">المس الخرزة أو الشاشة لزيادة التسبيح</string>
 
     <!-- Settings Screen Additional -->
-    <string name="sakinah_plus_vip">سكينة بلس VIP</string>
-    <string name="sakinah_plus_vip_subtitle">بدون إعلانات، صوت الأذان والأدوات</string>
-    <string name="go_premium_arrow">الترقية للمميز ←</string>
     <string name="fiqh_val_default">حنفي • كراتشي</string>
     <string name="prayer_notif_subtitle">صوت الأذان، الاهتزاز وتعديل الأوقات</string>
     <string name="share_subtitle">انشر السكينة والراحة مع العائلة والأصدقاء</string>
@@ -180,9 +177,15 @@
     <string name="official_broadcast">بث رسمي 24/7 بجودة عالية</string>
     <string name="live_badge_24_7">مباشر 24/7</string>
     <string name="watching_count">48.2 ألف يشاهدون</string>
+    <!-- Live Stream -->
+    <string name="live_makkah_arabic_title">بث مباشر من المسجد الحرام بمكة المكرمة</string>
+    <string name="live_madinah_arabic_title">بث مباشر من المسجد النبوي الشريف</string>
     <string name="masjid_al_haram">المسجد الحرام، مكة المكرمة</string>
-    <string name="saudi_quran_tv">قناة القرآن الكريم السعودية</string>
+    <string name="saudi_quran_tv">قناة القرآن الكريم السعودية (قناة القرآن الكريم)</string>
     <string name="makkah_stream_desc">بث حي ومتواصل على مدار 24 ساعة للصلوات والطواف وتلاوات القرآن من الكعبة المشرفة.</string>
+    <string name="masjid_nabawi">المسجد النبوي الشريف، المدينة المنورة</string>
+    <string name="saudi_sunnah_tv">قناة السنة النبوية السعودية (قناة السنة النبوية)</string>
+    <string name="madinah_stream_desc">بث حي ومتواصل على مدار 24 ساعة للصلوات وزيارة الروضة الشريفة وتلاوات هادئة من المسجد النبوي.</string>
     <string name="watch_stream_youtube">مشاهدة البث عالي الدقة على يوتيوب ↗</string>
 
     <!-- Premium Screen Extra -->
@@ -215,5 +218,715 @@
     <string name="yearly_billed_desc">$1.66 / شهرياً تدفع سنوياً</string>
     <string name="lifetime_sadaqah">صدقة جارية مدى الحياة</string>
     <string name="lifetime_perpetual_desc">عضوية دائمة لمرة واحدة</string>
+
+    <string name="splash_disclaimer">قد يحتوي هذا التطبيق على إعلانات.</string>
+    <!-- Prayer Names -->
+    <string name="fajr">الفجر</string>
+    <string name="dhuhr">الظهر</string>
+    <string name="asr">العصر</string>
+    <string name="maghrib">المغرب</string>
+    <string name="isha">العشاء</string>
+    <!-- Madhab / Fiqh -->
+    <string name="hanafi">حنفي</string>
+    <string name="shafi_i_maliki_hanbali">شافعي، مالكي، حنبلي</string>
+    <string name="notification_mode">وضع الإشعار</string>
+    <string name="madhab_method">المذهب / الطريقة</string>
+    <string name="calculation_source">مصدر الحساب</string>
+    <string name="method_format">الطريقة: %1$s</string>
+    <string name="madhab_format">المذهب: %1$s</string>
+    <string name="hanafi_asr_desc">يبدأ العصر عندما يكون الظل ضعف طول الجسم</string>
+    <string name="karachi_method_desc">يُستخدم في: باكستان، بنغلاديش، الهند، أفغانستان</string>
+    <string name="used_in_format">يُستخدم في: %1$s</string>
+    <!-- Home Screen -->
+    <string name="masjid_al_haram_24_7">المسجد الحرام • 24/7</string>
+    <string name="al_masjid_an_nabawi_24_7">المسجد النبوي • 24/7</string>
+    <string name="ends_time_format">ينتهي %1$s</string>
+    <string name="started_time_format">بدأ %1$s</string>
+    <string name="starts_time_format">يبدأ %1$s</string>
+    <string name="aladhan_api_source">%1$s • واجهة برمجة الأذان</string>
+    <string name="watch_on_youtube">شاهد على يوتيوب</string>
+    <string name="full_hd_official_channel">عالي الدقة • القناة الرسمية</string>
+    <string name="streaming_live_from_format">بث مباشر من %1$s</string>
+    <!-- Prayer Settings -->
+    <string name="starts_caps">يبدأ</string>
+    <string name="ends_caps">ينتهي</string>
+    <string name="sunnah_guidance">إرشادات السنة</string>
+    <!-- Qibla -->
+    <string name="bearing_from_north_format">الاتجاه: %1$d° من الشمال</string>
+    <string name="rotate_phone_format">أدر الهاتف %1$s (%2$d° للمحاذاة)</string>
+    <string name="choose_compass_style">اختر نمط البوصلة</string>
+    <string name="turn_left">يسار</string>
+    <string name="turn_right">يمين</string>
+    <string name="kaaba_caps">الكعبة</string>
+    <string name="qibla_caps">القبلة</string>
+    <!-- Compass Styles -->
+    <string name="compass_classic_gold">الذهبي الكلاسيكي</string>
+    <string name="compass_emerald_modern">الزمردي العصري</string>
+    <string name="compass_astrolabe">الإسطرلاب الإسلامي</string>
+    <string name="compass_kaaba_arrow">سهم فالكون الكعبة</string>
+    <string name="compass_night_celestial">سماوي منتصف الليل</string>
+    <!-- Tasbeeh -->
+    <string name="tasbeeh_mode_plus">+ وضع التسبيح</string>
+    <string name="quick_dhikr_switcher_plus">+ مبدل الذكر السريع</string>
+    <string name="quick_dhikr_caps">ذكر سريع</string>
+    <string name="tasbeeh_lap_target_format">الجولة %1$d • الهدف %2$d</string>
+    <string name="tasbeeh_target_completed_format">ماشاءالله! اكتمل الهدف %1$d! تبدأ الجولة %2$d</string>
+    <string name="presets_count_format">%1$d إعدادات مسبقة</string>
+    <string name="counts_format">%1$d عدد</string>
+    <string name="tap_bead_caps">اضغط الخرزة</string>
+    <string name="zikr_list">قائمة الذكر</string>
+    <string name="select_dhikr_to_count">اختر الذكر للعد</string>
+    <string name="tap_center_balloon">اضغط البالون المركزي</string>
+    <string name="total_sessions_done_format">إجمالي الجلسات: %1$d</string>
+    <string name="tap_center_to_pop_next">اضغط المركز للانتقال</string>
+    <string name="floating_balloons">بالونات طائرة</string>
+    <string name="count_target_completed_format">%1$d / %2$d مكتمل</string>
+    <string name="count_caps">عدد</string>
+    <string name="of_target_format">من %1$d</string>
+    <!-- Tasbeeh Styles -->
+    <string name="style_seeds_title">حلقة خرز الزيتون</string>
+    <string name="style_hand_title">عداد اليد</string>
+    <string name="style_balloons_title">بالونات طائرة</string>
+    <string name="style_minimal_title">عداد بسيط</string>
+    <string name="style_circular_title">حلقة دائرية</string>
+    <string name="style_premium_title">نمط مميز داكن</string>
+    <!-- Dhikr Translations -->
+    <string name="dhikr_trans_subhanallah">سبحان الله</string>
+    <string name="dhikr_trans_alhamdulillah">الحمد لله</string>
+    <string name="dhikr_trans_allahuakbar">الله أكبر</string>
+    <string name="dhikr_trans_lailahaillallah">لا إله إلا الله</string>
+    <string name="dhikr_trans_astaghfirullah">أستغفر الله</string>
+    <string name="dhikr_trans_subhanallah_bihamdihi">سبحان الله وبحمده</string>
+    <string name="dhikr_trans_hawqala">لا حول ولا قوة إلا بالله</string>
+    <string name="dhikr_trans_salawat">اللهم صلِّ على محمد</string>
+    <string name="dhikr_trans_subhanallahiladheem">سبحان الله العظيم</string>
+    <string name="dhikr_trans_hasbunallah">حسبنا الله ونعم الوكيل</string>
+    <!-- Dua Categories -->
+    <string name="dua_count_single">١ دعاء</string>
+    <string name="duas_count_format">%1$d أدعية</string>
+    <string name="dua_cat_morning_evening">الصباح والمساء</string>
+    <string name="dua_cat_desc_morning_evening">الحصن الإلهي والنور الروحي وشكر الفجر والغسق.</string>
+    <string name="dua_cat_prayer">الصلاة وما بعدها</string>
+    <string name="dua_cat_desc_prayer">الأدعية في السجود والركوع والتشهد وذكر السنة بعد الفروض.</string>
+    <string name="dua_cat_protection">الحفظ والاستعاذة</string>
+    <string name="dua_cat_desc_protection">الاستعاذة من العين والحسد والشيطان والمصائب.</string>
+    <string name="dua_cat_forgiveness">الاستغفار والتوبة</string>
+    <string name="dua_cat_desc_forgiveness">سيد الاستغفار وطلب الرحمة الإلهية والمغفرة.</string>
+    <string name="dua_cat_anxiety">تفريج الهم والكرب</string>
+    <string name="dua_cat_desc_anxiety">راحة البال والصمود أمام الغم والضيق والديون.</string>
+    <string name="dua_cat_sleep">النوم والليل</string>
+    <string name="dua_cat_desc_sleep">الاستيقاظ بالحمد والنوم بالسلام وحماية الليل.</string>
+    <string name="dua_cat_travel">السفر والرحلة</string>
+    <string name="dua_cat_desc_travel">البركة في الطريق والركوب والعودة سالماً.</string>
+    <string name="dua_cat_daily_life">الحياة اليومية والطعام</string>
+    <string name="dua_cat_desc_daily_life">دخول المنزل والأكل والعادات اليومية.</string>
+    <string name="dua_cat_quranic">أدعية القرآن الكريم</string>
+    <string name="dua_cat_desc_quranic">أدعية خالدة أوحى بها الله في القرآن الكريم.</string>
+    <string name="dua_cat_health">الصحة والمرض</string>
+    <string name="dua_cat_desc_health">الرقية النبوية الشرعية والشفاء وزيارة المريض.</string>
+    <string name="dua_cat_family">الوالدان والأسرة</string>
+    <string name="dua_cat_desc_family">الرحمة بالوالدين والزوج الصالح والذرية الطيبة.</string>
+    <string name="dua_cat_guidance">الاستخارة والهداية</string>
+    <string name="dua_cat_desc_guidance">الاستشارة الإلهية في القرارات المصيرية وثبات الإيمان.</string>
+    <!-- Allah Names Screen -->
+    <string name="listen_learn_reflect">استمع • تعلّم • تأمّل</string>
+    <string name="play_start_listening">تشغيل والاستماع</string>
+    <string name="spiritual_significance">الأهمية الروحية</string>
+    <string name="name_number_format">الاسم #%1$d</string>
+    <string name="search_by_name_or_meaning">ابحث بالاسم أو المعنى...</string>
+    <!-- Location -->
+    <string name="search_results_format">نتائج البحث (%1$d)</string>
+    <string name="selected">محدد</string>
+    <string name="city_country_gmt_format">%1$s • توقيت GMT %2$s</string>
+    <string name="search_duas_hint">ابحث في الأدعية أو التصنيفات...</string>
+    <string name="benefit_format">الفائدة: %1$s</string>
+    <string name="category_morning_evening">الصباح والمساء</string>
+    <string name="category_morning_evening_desc">حصن المؤمن اليومي في الصباح والمساء</string>
+    <!-- Premium Screen -->
+    <string name="deen_premium">الدين المميز</string>
+    <string name="elevate_your">ارتقِ بـ</string>
+    <string name="daily_worship">عبادتك اليومية</string>
+    <string name="premium_hero_subtitle">أوقات صلاة بلا انقطاع واتجاه دقيق للقبلة</string>
+    <string name="feature_ad_free_exp">تجربة خالية من الإعلانات</string>
+    <string name="feature_ad_free_short">بلا إعلانات</string>
+    <string name="feature_fast_access">وصول فائق السرعة</string>
+    <string name="feature_fast_access_short">وصول سريع</string>
+    <string name="feature_no_ads_forever">لا إعلانات إلى الأبد 💎</string>
+    <string name="feature_instant_load_times">تحميل فوري\n(دائماً)</string>
+    <string name="feature_faster_load_times">تحميل أسرع</string>
+    <string name="feature_early_access">وصول مبكر\nللميزات</string>
+    <string name="feature_multi_device_sync">مزامنة متعددة الأجهزة</string>
+    <string name="one_month_payment">دفع شهري</string>
+    <string name="one_time_payment_caps">دفع مرة واحدة</string>
+    <string name="lifetime_plan_title">خطة مدى الحياة</string>
+    <string name="per_once">/ مرة واحدة</string>
+    <string name="recommended">موصى به</string>
+    <string name="premium_disclaimer_monthly">سيتم تحصيل الرسوم مرة شهرياً. يتجدد الاشتراك تلقائياً. يمكنك الإلغاء في أي وقت.</string>
+    <string name="premium_disclaimer_renew">سيتم تحصيل الرسوم مرة واحدة. يتجدد الاشتراك تلقائياً. يمكنك الإلغاء في أي وقت.</string>
+    <string name="btn_select_yearly">اختر الخطة السنوية</string>
+    <string name="btn_go_lifetime">اختر مدى الحياة</string>
+    <!-- Onboarding -->
+    <string name="onboarding_title_1_tag">دقيق ومحلي</string>
+    <string name="onboarding_title_1">اعرف مواقيت الصلاة</string>
+    <string name="onboarding_desc_1">جدول صلاة يومي دقيق محسوب بدقة لموقعك وموضع الشمس وتفضيلاتك الفقهية.</string>
+    <!-- Misc -->
+    <string name="error_no_browser">الجهاز لا يحتوي على متصفح</string>
+    <string name="rate_dialog_title">قيّم تطبيقنا</string>
+    <string name="rate_dialog_subtitle">انقر على النجوم لتقييمنا على Google Play. ملاحظاتك تساعدنا على التحسين!</string>
+    <string name="rate_dialog_btn_rate">تقييم</string>
+    <string name="notif_mode_vibrate">اهتزاز</string>
+    <string name="notif_mode_silent">صامت</string>
+    <string name="notif_mode_off">إيقاف</string>
+    <string name="tasbeeh_click_ring">رنين</string>
+    <string name="madhab_hanafi_sub">يبلغ الظل مثلي طول الشيء</string>
+    <string name="madhab_hanafi_desc">يبدأ وقت العصر لاحقاً عندما يصبح ظل الشيء مثلي طوله مضافاً إليه ظل الزوال.</string>
+    <string name="madhab_shafi_sub">يبلغ الظل مثل طول الشيء</string>
+    <string name="madhab_shafi_desc">يبدأ وقت العصر أبكر عندما يساوي ظل الشيء طوله مضافاً إليه ظل الزوال.</string>
+    <string name="calc_karachi_name">جامعة العلوم الإسلامية، كراتشي</string>
+    <string name="calc_karachi_short">كراتشي</string>
+    <string name="calc_karachi_region">باكستان، الهند، بنغلاديش، أفغانستان</string>
+    <string name="calc_umm_al_qura_name">جامعة أم القرى، مكة المكرمة</string>
+    <string name="calc_umm_al_qura_short">أم القرى</string>
+    <string name="calc_umm_al_qura_region">المملكة العربية السعودية، شبه الجزيرة العربية</string>
+    <string name="calc_mwl_name">رابطة العالم الإسلامي</string>
+    <string name="calc_mwl_short">رابطة العالم</string>
+    <string name="calc_mwl_region">أوروبا، الشرق الأقصى، أجزاء من أمريكا</string>
+    <string name="calc_egypt_name">الهيئة المصرية العامة للمساحة</string>
+    <string name="calc_egypt_short">المساحة المصرية</string>
+    <string name="calc_egypt_region">مصر، أفريقيا، سوريا، لبنان</string>
+    <string name="calc_isna_name">الجمعية الإسلامية لأمريكا الشمالية</string>
+    <string name="calc_isna_short">ISNA</string>
+    <string name="calc_isna_region">أمريكا الشمالية (الولايات المتحدة وكندا)</string>
+    <string name="calc_dubai_name">أوقاف دبي / الخليج</string>
+    <string name="calc_dubai_short">أوقاف دبي</string>
+    <string name="calc_dubai_region">الإمارات، دول الخليج</string>
+    <string name="notif_prayer_time_title">وقت صلاة %1$s (%2$s)</string>
+    <string name="notif_prayer_time_body">حان الآن موعد صلاة %1$s في %2$s.</string>
+    <string name="onboarding_title_2">اذكر الله / التسبيح</string>
+    <string name="onboarding_desc_2">أدِّ أذكارك اليومية بمسبحة رقمية تضم أذكاراً مأثورة وأنماطاً تفاعلية وتتبعاً للأهداف.</string>
+    <string name="onboarding_title_2_tag">المسبحة الرقمية والذكر</string>
+    <string name="onboarding_title_3">القبلة والهداية</string>
+    <string name="onboarding_desc_3">اعرف الاتجاه الدقيق للكعبة المشرفة ببوصلة دقيقة، مع الأدعية اليومية والتقويم الهجري.</string>
+    <string name="onboarding_title_3_tag">بوصلة القبلة والأدعية</string>
+    <string name="continuing_with_plan_format">المتابعة مع %1$s...</string>
+    <string name="terms_toast_message">الشروط والأحكام: رفيق إسلامي نقي خالٍ من الإعلانات.</string>
+    <string name="privacy_toast_message">سياسة الخصوصية: نحترم خصوصيتك ولا نبيع أي بيانات شخصية.</string>
+    <string name="added_to_favorites">تمت الإضافة إلى المفضلة</string>
+    <string name="removed_from_favorites">تمت الإزالة من المفضلة</string>
+    <string name="reference_prefix">المرجع: </string>
+    <string name="share_supplication">مشاركة الدعاء</string>    <string name="notif_mode_sound">منبه / صوت</string>
+
+    <!-- Dua Items Localized Strings -->
+    <!-- Morning Duas -->
+    <string name="dua_morning_praise_title">الحمد والملك في الصباح</string>
+    <string name="dua_morning_praise_trans">أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير. اللهم إني أسألك خير هذا اليوم وما بعده، وأعوذ بك من شر هذا اليوم وما بعده. اللهم إني أعوذ بك من الكسل وسوء الكِبَر. اللهم إني أعوذ بك من عذاب في النار وعذاب في القبر.</string>
+    <string name="dua_morning_praise_benefit">يُرسِّخ القلبَ في الشكر والتوحيد والاستعاذة الشاملة عند بزوغ الفجر.</string>
+
+    <string name="dua_morning_bika_asbahna_title">إقرار بالحياة والبعث</string>
+    <string name="dua_morning_bika_asbahna_trans">اللهم بك أصبحنا وبك أمسينا وبك نحيا وبك نموت وإليك النشور. أي: نعترف أن الوجود والإمساء والحياة والموت والبعث كلها بيد الله وحده.</string>
+    <string name="dua_morning_bika_asbahna_benefit">يُقرأ كل صباح لتجديد الوعي الكامل بأن الوجود والرزق والبعث كلها بيد الله وحده.</string>
+
+    <string name="dua_morning_afiyah_protection_title">دعاء العافية والحصن من الجهات الست</string>
+    <string name="dua_morning_afiyah_protection_trans">اللهم إني أسألك العفو والعافية في الدنيا والآخرة. اللهم إني أسألك العفو والعافية في ديني ودنياي وأهلي ومالي. اللهم استر عوراتي وآمن روعاتي. اللهم احفظني من بين يدي ومن خلفي وعن يميني وعن شمالي ومن فوقي، وأعوذ بعظمتك أن أُغتال من تحتي.</string>
+    <string name="dua_morning_afiyah_protection_benefit">لم يكن رسول الله ﷺ يتركه صباحاً ولا مساءً؛ فهو درع حصين يحيط بالمؤمن من جميع الجهات الست.</string>
+
+    <string name="dua_morning_contentment_title">الرضا بالله رباً وبالإسلام ديناً وبمحمد نبياً</string>
+    <string name="dua_morning_contentment_trans">رضيتُ بالله رباً وبالإسلام ديناً وبمحمد ﷺ نبياً. أي: أعلن المؤمن انقياده التام لله رباً وللإسلام ديناً وللنبي ﷺ قدوةً.</string>
+    <string name="dua_morning_contentment_benefit">من قالها ثلاثاً صباحاً ومساءً كان حقاً على الله أن يُرضيه يوم القيامة.</string>
+
+    <string name="dua_morning_ya_hayyu_title">التوسل بالحي القيوم لإصلاح كل الشأن</string>
+    <string name="dua_morning_ya_hayyu_trans">يا حيُّ يا قيُّوم برحمتك أستغيث، أصلح لي شأني كله ولا تكِلْني إلى نفسي طرفة عين. أي: أطلب الإغاثة بصفتي الحياة الذاتية والقيومية لإصلاح كل الأحوال.</string>
+    <string name="dua_morning_ya_hayyu_benefit">يُزيل العجز ويضمن للعبد رعاية إلهية شاملة على نفسه وروحه.</string>
+
+    <string name="dua_morning_hasbiyallah_title">حسبي الله (التوكل الكامل)</string>
+    <string name="dua_morning_hasbiyallah_trans">حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم. أي: يكفيني الله وأتوكل عليه وحده، فهو رب العرش العظيم الذي يملك كل شيء.</string>
+    <string name="dua_morning_hasbiyallah_benefit">من قالها سبع مرات صباحاً ومساءً كفاه الله ما أهمه.</string>
+
+    <string name="dua_morning_bismillahil_ladhi_title">الدرع الكامل من المصائب باسم الله</string>
+    <string name="dua_morning_bismillahil_ladhi_trans">بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم. أي: أستعيذ باسم الله الذي من ذُكر معه لم يضر شيء في الأرض ولا في السماء.</string>
+    <string name="dua_morning_bismillahil_ladhi_benefit">من قالها ثلاثاً صباحاً وثلاثاً مساءً لم تُصبه فجأة بلاء ولم يضره سُمٌّ ولا غيره.</string>
+
+    <string name="dua_morning_sayyid_istighfar_entry_title">سيد الاستغفار في الصباح</string>
+    <string name="dua_morning_sayyid_istighfar_entry_trans">اللهم أنت ربي لا إله إلا أنت خلقتني وأنا عبدك وأنا على عهدك ووعدك ما استطعت أعوذ بك من شر ما صنعت أبوء لك بنعمتك علي وأبوء بذنبي فاغفر لي فإنه لا يغفر الذنوب إلا أنت.</string>
+    <string name="dua_morning_sayyid_istighfar_entry_benefit">من قالها موقناً في الصباح ثم توفي من يومه دخل الجنة.</string>
+
+    <!-- Prayer Duas -->
+    <string name="dua_prayer_istiftah_title">دعاء الاستفتاح في الصلاة</string>
+    <string name="dua_prayer_istiftah_trans">سبحانك اللهم وبحمدك وتبارك اسمك وتعالى جدك ولا إله غيرك. أي: تنزيه الله وتعظيمه والإقرار بأنه لا معبود سواه قبل الشروع في تلاوة الفاتحة.</string>
+    <string name="dua_prayer_istiftah_benefit">يُقرأ بعد تكبيرة الإحرام وقبل تلاوة سورة الفاتحة في الفرض والنفل.</string>
+
+    <string name="dua_prayer_ruku_title">ذكر الركوع</string>
+    <string name="dua_prayer_ruku_trans">سبحان ربي العظيم. أي: تنزيه الرب العظيم وتقديسه في حال الخضوع والانحناء له.</string>
+    <string name="dua_prayer_ruku_benefit">يُقال ثلاث مرات فأكثر في الركوع تعظيماً لجلال الله.</string>
+
+    <string name="dua_prayer_rising_ruku_title">التحميد عند الرفع من الركوع</string>
+    <string name="dua_prayer_rising_ruku_trans">ربنا ولك الحمد حمداً كثيراً طيباً مباركاً فيه. أي: نُثني على الله بكمال الحمد الوفير الطيب المبارك عند الاعتدال من الركوع.</string>
+    <string name="dua_prayer_rising_ruku_benefit">رأى النبي ﷺ أكثر من ثلاثين ملكاً يتبادرون إلى تدوين هذا الحمد العظيم أولاً.</string>
+
+    <string name="dua_prayer_sujood_title">ذكر السجود</string>
+    <string name="dua_prayer_sujood_trans">سبحان ربي الأعلى. أي: تنزيه الرب الأعلى وتقديسه في أقرب حالات العبد من ربه.</string>
+    <string name="dua_prayer_sujood_benefit">يُقال ثلاث مرات فأكثر في السجود، وهو أقرب ما يكون العبد من ربه.</string>
+
+    <string name="dua_prayer_sujood_forgiveness_title">دعاء الاستغفار الشامل في السجود</string>
+    <string name="dua_prayer_sujood_forgiveness_trans">اللهم اغفر لي ذنبي كله دقه وجله وأوله وآخره وعلانيته وسره. أي: طلب المغفرة الكاملة الشاملة لجميع أصناف الذنوب صغيرها وكبيرها.</string>
+    <string name="dua_prayer_sujood_forgiveness_benefit">دعاء نبوي جامع في السجود يطهر صاحبه من كل فئة من الذنوب والتقصير.</string>
+
+    <string name="dua_prayer_between_sujood_title">دعاء الجلسة بين السجدتين</string>
+    <string name="dua_prayer_between_sujood_trans">رب اغفر لي رب اغفر لي. اللهم اغفر لي وارحمني وعافني واهدني وارزقني. أي: سؤال الله المغفرة والرحمة والعافية والهداية والرزق بين السجدتين.</string>
+    <string name="dua_prayer_between_sujood_benefit">يجمع المغفرة الروحية والعافية البدنية والهداية الإلهية والرزق الحلال.</string>
+
+    <string name="dua_prayer_before_tasleem_title">الاستعاذة من الأربع قبل التسليم</string>
+    <string name="dua_prayer_before_tasleem_trans">اللهم إني أعوذ بك من عذاب جهنم ومن عذاب القبر ومن فتنة المحيا والممات ومن شر فتنة المسيح الدجال. أي: الاستعاذة من أربع فتن كبرى قبل إنهاء الصلاة.</string>
+    <string name="dua_prayer_before_tasleem_benefit">أكَّد النبي ﷺ قراءة هذا الدعاء بعد التشهد الأخير قبل التسليم.</string>
+
+    <string name="dua_prayer_after_tasleem_title">الذكر فور التسليم من الصلاة</string>
+    <string name="dua_prayer_after_tasleem_trans">أستغفر الله (ثلاثاً). اللهم أنت السلام ومنك السلام تباركت يا ذا الجلال والإكرام. أي: طلب المغفرة ثلاثاً ثم الثناء على الله بالسلام والجلال والإكرام.</string>
+    <string name="dua_prayer_after_tasleem_benefit">أول ذكر سنِّي يُقال عقب إتمام كل صلاة مفروضة.</string>
+
+    <string name="dua_prayer_muadh_dhikr_title">دعاء معاذ لمعونة العبادة</string>
+    <string name="dua_prayer_muadh_dhikr_trans">اللهم أعني على ذكرك وشكرك وحسن عبادتك. أي: سؤال الله العون على دوام ذكره وشكره وإتقان عبادته.</string>
+    <string name="dua_prayer_muadh_dhikr_benefit">أمسك النبي ﷺ بيد معاذ بن جبل محبةً وأوصاه ألا يتركه دبر كل صلاة.</string>
+
+    <!-- Protection Duas -->
+    <string name="dua_protection_ayat_kursi_title">آية الكرسي</string>
+    <string name="dua_protection_ayat_kursi_trans">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ.</string>
+    <string name="dua_protection_ayat_kursi_benefit">أعظم آية في القرآن الكريم. من قرأها دبر كل صلاة لم يمنعه من دخول الجنة إلا الموت.</string>
+
+    <string name="dua_protection_evil_eye_children_title">الاستعاذة من العين والشياطين</string>
+    <string name="dua_protection_evil_eye_children_trans">أعيذكم بكلمات الله التامة من كل شيطان وهامة ومن كل عين لامة. أي: الاستعاذة بالكلمات التامات من شر الشياطين والهوام وكل عين حاسدة.</string>
+    <string name="dua_protection_evil_eye_children_benefit">كان إبراهيم عليه السلام يُعوِّذ به إسحاق وإسماعيل، والنبي ﷺ كان يُعوِّذ به الحسن والحسين.</string>
+
+    <string name="dua_protection_three_times_title">الحماية باسم الله (ثلاث مرات)</string>
+    <string name="dua_protection_three_times_trans">بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم. أي: أستعيذ باسم الله العظيم الذي لا يضر معه شيء في الأرض ولا في السماء.</string>
+    <string name="dua_protection_three_times_benefit">يحمي المؤمن من الضرر والسموم والمصائب المفاجئة عند قراءته ثلاث مرات.</string>
+
+    <string name="dua_protection_words_of_allah_title">الاستعاذة بكلمات الله التامات</string>
+    <string name="dua_protection_words_of_allah_trans">أعوذ بكلمات الله التامات من شر ما خلق. أي: الالتجاء إلى كلمات الله الكاملة من شر جميع مخلوقاته.</string>
+    <string name="dua_protection_words_of_allah_benefit">من نزل منزلاً فقال ذلك لم يضره شيء حتى يرتحل من منزله ذلك.</string>
+
+    <string name="dua_protection_leaving_home_title">دعاء الخروج من البيت</string>
+    <string name="dua_protection_leaving_home_trans">بسم الله توكلت على الله لا حول ولا قوة إلا بالله. أي: أخرج مستعيناً باسم الله متوكلاً عليه، وأُقر بأن لا حول ولا قوة إلا بالله.</string>
+    <string name="dua_protection_leaving_home_benefit">تقول له الملائكة: هُدِيتَ وكُفِيتَ ووُقِيتَ، ويتنحى عنه الشيطان.</string>
+
+    <string name="dua_protection_evil_companions_title">الاستعاذة من الجيران السيئين والأصحاب الخونة</string>
+    <string name="dua_protection_evil_companions_trans">اللهم إني أعوذ بك من جار السوء ومن زوج تُشيِّبني قبل المشيب ومن ولد يكون علي رباً ومن مال يكون عليَّ عذاباً ومن خليل ماكر عينه تراني وقلبه يرعاني إن رأى حسنة دفنها وإن رأى سيئة أذاعها. أي: الاستعاذة من أذى القريب والصاحب الخائن.</string>
+    <string name="dua_protection_evil_companions_benefit">يحمي من السُّمِّ الاجتماعي والغيبة والأذى المنزلي وخيانة الأصحاب.</string>
+
+    <!-- Forgiveness Duas -->
+    <string name="dua_sayyid_istighfar_title">سيد الاستغفار</string>
+    <string name="dua_sayyid_istighfar_trans">اللهم أنت ربي لا إله إلا أنت خلقتني وأنا عبدك وأنا على عهدك ووعدك ما استطعت أعوذ بك من شر ما صنعت أبوء لك بنعمتك علي وأبوء بذنبي فاغفر لي فإنه لا يغفر الذنوب إلا أنت.</string>
+    <string name="dua_sayyid_istighfar_benefit">أفضل صيغ الاستغفار وأسماها. من قالها موقناً في الصباح أو المساء وتوفي في يومه أو ليلته دخل الجنة.</string>
+
+    <string name="dua_forgiveness_yunus_title">دعاء النبي يونس عليه السلام في بطن الحوت</string>
+    <string name="dua_forgiveness_yunus_trans">لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ. أي: إقرار بالتوحيد والتنزيه والاعتراف بالظلم سؤالاً للنجاة.</string>
+    <string name="dua_forgiveness_yunus_benefit">ما دعا بها مؤمن في شدة قط إلا استجاب الله له.</string>
+
+    <string name="dua_forgiveness_adam_hawwa_title">دعاء آدم وحواء للتوبة الصادقة</string>
+    <string name="dua_forgiveness_adam_hawwa_trans">رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ. أي: الاعتراف بالظلم والافتقار إلى مغفرة الله ورحمته.</string>
+    <string name="dua_forgiveness_adam_hawwa_benefit">الكلمات التي لقَّنها الله لآدم وحواء عليهما السلام حين طلبا مغفرته.</string>
+
+    <string name="dua_forgiveness_abu_bakr_title">الدعاء الذي علَّمه النبي لأبي بكر الصديق</string>
+    <string name="dua_forgiveness_abu_bakr_trans">اللهم إني ظلمت نفسي ظلماً كثيراً ولا يغفر الذنوب إلا أنت فاغفر لي مغفرةً من عندك وارحمني إنك أنت الغفور الرحيم. أي: الاعتراف بكثرة الظلم والتضرع لله بطلب المغفرة والرحمة.</string>
+    <string name="dua_forgiveness_abu_bakr_benefit">علَّمه رسول الله ﷺ لأبي بكر الصديق رضي الله عنه ليقوله في صلاته.</string>
+
+    <string name="dua_forgiveness_general_cleansing_title">الاستغفار الشامل لمحو الذنوب</string>
+    <string name="dua_forgiveness_general_cleansing_trans">أستغفر الله العظيم الذي لا إله إلا هو الحي القيوم وأتوب إليه. أي: طلب المغفرة من الله العظيم الحي القيوم والإنابة إليه.</string>
+    <string name="dua_forgiveness_general_cleansing_benefit">من قالها غُفرت ذنوبه وإن كان فرَّ من الزحف.</string>
+
+    <string name="dua_forgiveness_kaffaratul_majlis_title">كفارة المجلس</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_trans">سبحانك اللهم وبحمدك أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك. أي: تنزيه الله وتحميده والشهادة بالتوحيد والاستغفار والتوبة عند نهاية كل مجلس.</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_benefit">يُكفِّر ما وقع في المجلس من لغو وخطأ وحديث فارغ.</string>
+
+    <!-- Anxiety Relief Duas -->
+    <string name="dua_anxiety_relief_title">دعاء كشف الهم والقلق والدَّين</string>
+    <string name="dua_anxiety_relief_trans">اللهم إني أعوذ بك من الهم والحزن والعجز والكسل والجبن والبخل وضلع الدَّين وغلبة الرجال. أي: الاستعاذة من ثمانية آفات تُضعف النفس وتُثقل الحياة.</string>
+    <string name="dua_anxiety_relief_benefit">دعاء جامع للصحة النفسية والإنتاجية والحرية المالية والكرامة.</string>
+
+    <string name="dua_anxiety_karb_title">دعاء الكرب الشديد</string>
+    <string name="dua_anxiety_karb_trans">لا إله إلا الله العظيم الحليم لا إله إلا الله رب العرش العظيم لا إله إلا الله رب السماوات ورب الأرض ورب العرش الكريم. أي: التوحيد الخالص في مواجهة الكرب الشديد بذكر صفات الله العليا.</string>
+    <string name="dua_anxiety_karb_benefit">كان النبي ﷺ يقوله عند الكرب الشديد والضيق النفسي.</string>
+
+    <string name="dua_anxiety_making_hard_easy_title">دعاء تيسير الأمر الصعب</string>
+    <string name="dua_anxiety_making_hard_easy_trans">اللهم لا سهل إلا ما جعلته سهلاً وأنت تجعل الحزن إذا شئت سهلاً. أي: الإقرار بأن التيسير كله من الله، وسؤاله جعل الصعب يسيراً.</string>
+    <string name="dua_anxiety_making_hard_easy_benefit">يُقرأ قبل الامتحانات الصعبة والمهام المعقدة والمقابلات والعقبات الكبرى.</string>
+
+    <string name="dua_anxiety_debt_settlement_title">دعاء التخلص من الديون</string>
+    <string name="dua_anxiety_debt_settlement_trans">اللهم اكفني بحلالك عن حرامك وأغنني بفضلك عمن سواك. أي: سؤال الله الاستغناء بالحلال عن الحرام وبفضله عن الحاجة لغيره.</string>
+    <string name="dua_anxiety_debt_settlement_benefit">قال علي رضي الله عنه: لو كان عليك دَيْنٌ مثل جبل صيِّر قضاه الله عنك.</string>
+
+    <string name="dua_anxiety_rahmataka_arju_title">التضرع برحمة الله في جميع الأمور</string>
+    <string name="dua_anxiety_rahmataka_arju_trans">اللهم رحمتك أرجو فلا تكِلْني إلى نفسي طرفة عين وأصلح لي شأني كله لا إله إلا أنت. أي: التوسل برحمة الله وسؤاله إصلاح الشأن كله دون الاتكاء على النفس.</string>
+    <string name="dua_anxiety_rahmataka_arju_benefit">دعاء المكروب؛ يحمي القلب من العجز والقنوط والاكتئاب.</string>
+
+    <string name="dua_anxiety_in_affliction_title">دعاء عند سماع الخبر المُحزن أو المصيبة</string>
+    <string name="dua_anxiety_in_affliction_trans">إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ. اللهم أجرني في مصيبتي واخلف لي خيراً منها. أي: الإقرار بالرجوع إلى الله وسؤاله الأجر على المصيبة والعوض الأفضل.</string>
+    <string name="dua_anxiety_in_affliction_benefit">قالتها أم سلمة رضي الله عنها حين وفاة أبي سلمة فعوَّضها الله النبي ﷺ زوجاً.</string>
+
+    <!-- Sleep Duas -->
+    <string name="dua_sleep_dua_title">دعاء الخلود إلى النوم</string>
+    <string name="dua_sleep_dua_trans">باسمك اللهم أموت وأحيا. أي: أسلِّم روحي إلى الله قبل النوم الذي هو الموت الأصغر.</string>
+    <string name="dua_sleep_dua_benefit">تسليم الروح إلى الله قبل الاستسلام للنوم الذي هو الموت الأصغر.</string>
+
+    <string name="dua_sleep_side_dusting_title">دعاء الاضطجاع على الجانب الأيمن</string>
+    <string name="dua_sleep_side_dusting_trans">باسمك ربي وضعت جنبي وبك أرفعه فإن أمسكت نفسي فارحمها وإن أرسلتها فاحفظها بما تحفظ به عبادك الصالحين. أي: تفويض النفس إلى الله نوماً واستيقاظاً.</string>
+    <string name="dua_sleep_side_dusting_benefit">السنة المأثورة عند نفض الفراش ثلاثاً والاضطجاع على الجانب الأيمن.</string>
+
+    <string name="dua_sleep_fitrah_surrender_title">التسليم الكامل للروح عند النوم (دعاء الفطرة)</string>
+    <string name="dua_sleep_fitrah_surrender_trans">اللهم أسلمت نفسي إليك وفوضت أمري إليك وألجأت ظهري إليك رهبةً ورغبةً إليك لا ملجأ ولا منجى منك إلا إليك آمنت بكتابك الذي أنزلت وبنبيك الذي أرسلت. أي: الاستسلام الكامل لله في النوم إيماناً بكتابه ونبيه.</string>
+    <string name="dua_sleep_fitrah_surrender_benefit">أمر النبي ﷺ أن تكون هذه آخر كلام الإنسان قبل النوم؛ فمن مات تلك الليلة مات على الفطرة.</string>
+
+    <string name="dua_sleep_waking_up_title">دعاء الاستيقاظ من النوم</string>
+    <string name="dua_sleep_waking_up_trans">الحمد لله الذي أحيانا بعد ما أماتنا وإليه النشور. أي: شكر الله على نعمة الاستيقاظ واليقين بالبعث.</string>
+    <string name="dua_sleep_waking_up_benefit">أول نَفَس من الشكر يستقبل به المؤمن يوماً جديداً من الحياة وفرص العمل الصالح.</string>
+
+    <string name="dua_sleep_turning_restless_title">دعاء الانقلاب والاستيقاظ أثناء الليل</string>
+    <string name="dua_sleep_turning_restless_trans">لا إله إلا الله الواحد القهار رب السماوات والأرض وما بينهما العزيز الغفار. أي: التوحيد الخالص عند الاستيقاظ ليلاً، واصفاً الله بالوحدانية والقهر والعزة والمغفرة.</string>
+    <string name="dua_sleep_turning_restless_benefit">كان النبي ﷺ يقوله إذا استيقظ وتقلَّب في الليل.</string>
+
+    <!-- Travel Duas -->
+    <string name="dua_travel_dua_title">دعاء ركوب المركبة والسفر</string>
+    <string name="dua_travel_dua_trans">سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ. أي: تسبيح الله الذي سخَّر المركبة وإقرار بالرجوع إليه.</string>
+    <string name="dua_travel_dua_benefit">يُقرأ عند ركوب أي مركبة سيارةً أو طائرةً أو قطاراً أو سفينةً.</string>
+
+    <string name="dua_travel_complete_journey_title">دعاء السفر الكامل للحماية</string>
+    <string name="dua_travel_complete_journey_trans">اللهم إنا نسألك في سفرنا هذا البر والتقوى ومن العمل ما ترضى. اللهم هوِّن علينا سفرنا هذا واطوِ عنا بُعده. اللهم أنت الصاحب في السفر والخليفة في الأهل. اللهم إني أعوذ بك من وعثاء السفر وكآبة المنظر وسوء المنقلب في المال والأهل. أي: سؤال البر والتقوى وتيسير السفر وحفظ الأهل والاستعاذة من مشاقه.</string>
+    <string name="dua_travel_complete_journey_benefit">يُغلِّف المسافر ومركبته وأمتعته ومن خلَّفهم وراءه بالحماية الإلهية الشاملة.</string>
+
+    <string name="dua_travel_entrusting_resident_title">دعاء المسافر لمن يُودِّعه</string>
+    <string name="dua_travel_entrusting_resident_trans">أستودعك الله الذي لا تضيع ودائعه. أي: تفويض من يُودَّع إلى حفظ الله الذي لا تضيع ودائعه.</string>
+    <string name="dua_travel_entrusting_resident_benefit">ما استُودع عند الله القدير فهو محفوظ من الهلاك والأذى.</string>
+
+    <string name="dua_travel_return_home_title">دعاء العودة من السفر</string>
+    <string name="dua_travel_return_home_trans">آيبون تائبون عابدون لربنا حامدون. أي: العودة إلى الوطن بالتوبة والعبادة وحمد الرب.</string>
+    <string name="dua_travel_return_home_benefit">يُقرأ عند الوصول إلى الوطن أو المسكن سالماً بعد السفر.</string>
+
+    <string name="dua_travel_entering_town_title">دعاء دخول البلد أو الوجهة الجديدة</string>
+    <string name="dua_travel_entering_town_trans">اللهم رب السماوات السبع وما أظللن ورب الأرضين السبع وما أقللن ورب الشياطين وما أضللن ورب الرياح وما ذرين أسألك خير هذه القرية وخير أهلها وخير ما فيها وأعوذ بك من شرها وشر أهلها وشر ما فيها. أي: سؤال خير البلد الجديد والاستعاذة من شره وشر أهله.</string>
+    <string name="dua_travel_entering_town_benefit">يحمي المسافر من الأمراض الغريبة وأهل الغش والمصائب في الوجهة الجديدة.</string>
+
+    <!-- Food Duas -->
+    <string name="dua_food_before_eating_title">دعاء قبل الطعام والشراب</string>
+    <string name="dua_food_before_eating_trans">بسم الله. اللهم بارك لنا فيما رزقتنا وقنا عذاب النار. أي: استفتاح الطعام باسم الله وسؤاله البركة فيه والوقاية من النار.</string>
+    <string name="dua_food_before_eating_benefit">يُنزِل البركة في الطعام ويُغذِّي البدن ويطرد الشيطان عن المشاركة في الأكل.</string>
+
+    <string name="dua_food_forgot_bismillah_title">إذا نسي البسملة في أول الطعام</string>
+    <string name="dua_food_forgot_bismillah_trans">بسم الله في أوله وآخره. أي: تدارك البسملة بذكر الله في أول الطعام وآخره إذا نُسيت.</string>
+    <string name="dua_food_forgot_bismillah_benefit">يُعيد بركة الطعام حتى ولو تُذُكِّر في منتصف الأكل.</string>
+
+    <string name="dua_food_after_eating_title">دعاء بعد الفراغ من الطعام (تكفير الذنوب)</string>
+    <string name="dua_food_after_eating_trans">الحمد لله الذي أطعمني هذا ورزقنيه من غير حول مني ولا قوة. أي: شكر الله على نعمة الطعام والإقرار بأنه من فضله لا بحول الإنسان ولا قوته.</string>
+    <string name="dua_food_after_eating_benefit">قال النبي ﷺ: من قالها غُفر له ما تقدَّم من ذنبه.</string>
+
+    <!-- Daily Life Duas -->
+    <string name="dua_daily_washroom_enter_title">دعاء دخول الخلاء</string>
+    <string name="dua_daily_washroom_enter_trans">بسم الله. اللهم إني أعوذ بك من الخُبُث والخبائث. أي: الاستعاذة بالله من ذكور الشياطين وإناثهم عند دخول الخلاء.</string>
+    <string name="dua_daily_washroom_enter_benefit">يُرسي حاجزاً روحياً بين حشمة الإنسان وأبصار الجن الخفية.</string>
+
+    <string name="dua_daily_washroom_exit_title">دعاء الخروج من الخلاء</string>
+    <string name="dua_daily_washroom_exit_trans">غُفرانك. الحمد لله الذي أذهب عني الأذى وعافاني. أي: طلب المغفرة وشكر الله على إزالة الأذى والعافية.</string>
+    <string name="dua_daily_washroom_exit_benefit">يُعبِّر عن شكر عميق على معجزة الهضم وإزالة الأذى وصحة البدن.</string>
+
+    <string name="dua_daily_enter_home_title">دعاء دخول المنزل</string>
+    <string name="dua_daily_enter_home_trans">بسم الله ولجنا وبسم الله خرجنا وعلى ربنا توكلنا. أي: الدخول والخروج مستعيناً بالله ومتوكلاً عليه.</string>
+    <string name="dua_daily_enter_home_benefit">يمنع الشيطان من دخول المنزل أو المبيت مع الأهل فيه.</string>
+
+    <string name="dua_daily_wearing_clothes_title">دعاء لبس الثوب الجديد</string>
+    <string name="dua_daily_wearing_clothes_trans">الحمد لله الذي كساني هذا ورزقنيه من غير حول مني ولا قوة. أي: شكر الله على نعمة الكسوة والإقرار بأنها من فضله لا بحول الإنسان.</string>
+    <string name="dua_daily_wearing_clothes_benefit">يُرسِّخ التواضع والشكر على نعمة الستر ويُكفِّر ما مضى من التقصير.</string>
+
+    <!-- Quranic Duas -->
+    <string name="dua_quranic_rabbana_atina_title">خير الدنيا والآخرة (ربنا آتنا)</string>
+    <string name="dua_quranic_rabbana_atina_trans">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. أي: سؤال الله جمع خيري الدنيا والآخرة والوقاية من النار في دعاء جامع.</string>
+    <string name="dua_quranic_rabbana_atina_benefit">أكثر دعاء كان يدعو به النبي ﷺ، يجمع خير الدنيا والآخرة معاً.</string>
+
+    <string name="dua_quranic_la_tuzigh_title">ثبات القلب وعدم الزيغ</string>
+    <string name="dua_quranic_la_tuzigh_trans">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ. أي: سؤال الله التثبيت على الهداية والوقاية من الزيغ بعد معرفة الحق.</string>
+    <string name="dua_quranic_la_tuzigh_benefit">يحفظ القلب من الشبهات والنفاق والارتباك والانحدار الروحي.</string>
+
+    <string name="dua_quranic_zidni_ilma_title">الدعاء بزيادة العلم</string>
+    <string name="dua_quranic_zidni_ilma_trans">رَّبِّ زِدْنِي عِلْمًا. أي: طلب الزيادة من العلم النافع من الله وحده.</string>
+    <string name="dua_quranic_zidni_ilma_benefit">الأمر الدنيوي الوحيد الذي أمر الله نبيَّه ﷺ مباشرةً بأن يطلب الزيادة منه.</string>
+
+    <string name="dua_quranic_patience_firmness_title">الصبر والنصر على المحن</string>
+    <string name="dua_quranic_patience_firmness_trans">رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ. أي: سؤال الله الصبر الكامل وتثبيت الأقدام والنصر على أهل الكفر.</string>
+    <string name="dua_quranic_patience_firmness_benefit">دعاء جيش طالوت الصالح في مواجهة جالوت؛ يُلهم الشجاعة والإيمان الراسخ.</string>
+
+    <string name="dua_quranic_perfect_light_title">اكتمال النور يوم القيامة</string>
+    <string name="dua_quranic_perfect_light_trans">رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ. أي: سؤال الله اكتمال النور يوم القيامة والمغفرة.</string>
+    <string name="dua_quranic_perfect_light_benefit">دعاء المؤمنين على الصراط حين ينطفئ نور المنافقين.</string>
+
+    <string name="dua_quranic_musa_speech_title">انشراح الصدر وفصاحة اللسان (دعاء موسى عليه السلام)</string>
+    <string name="dua_quranic_musa_speech_trans">رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي يَفْقَهُوا قَوْلِي. أي: سؤال الله انشراح الصدر وتيسير الأمر وحل اللسان ليُفهم الكلام.</string>
+    <string name="dua_quranic_musa_speech_benefit">يُزيل القلق قبل الخطب والامتحانات والمهام الكبرى والمسؤوليات الثقيلة.</string>
+
+    <!-- Health Duas -->
+    <string name="dua_health_ayyoob_healing_title">دعاء النبي أيوب عليه السلام للشفاء</string>
+    <string name="dua_health_ayyoob_healing_trans">أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ. أي: التضرع إلى الله بالاعتراف بالضر وسؤاله رحمته بوصفه أرحم الراحمين.</string>
+    <string name="dua_health_ayyoob_healing_benefit">الدعاء المتضرع الذي شفى الله به نبيَّه أيوب عليه السلام من مرض مزمن شديد امتد سنين.</string>
+
+    <string name="dua_health_prophetic_ruqyah_title">الرقية النبوية للمريض (أذهب الباس)</string>
+    <string name="dua_health_prophetic_ruqyah_trans">اللهم رب الناس أذهب الباس اشفه وأنت الشافي لا شفاء إلا شفاؤك شفاءً لا يغادر سقماً. أي: سؤال الله رب الناس إذهاب الداء والشفاء الكامل الذي لا يبقي سقماً.</string>
+    <string name="dua_health_prophetic_ruqyah_benefit">كان رسول الله ﷺ يرقي به المريض برفق يمسح يده اليمنى عليه.</string>
+
+    <string name="dua_health_hand_on_pain_title">وضع اليد على موضع الألم</string>
+    <string name="dua_health_hand_on_pain_trans">بسم الله (ثلاثاً). أعوذ بالله وقدرته من شر ما أجد وأحاذر (سبع مرات). أي: الاستعاذة بالله وقدرته من شر الألم المحسوس والمخشي.</string>
+    <string name="dua_health_hand_on_pain_benefit">علَّمه النبي ﷺ لعثمان بن أبي العاص لألم جسدي شديد فشُفي منه فوراً.</string>
+
+    <string name="dua_health_visiting_sick_title">دعاء عيادة المريض</string>
+    <string name="dua_health_visiting_sick_trans">لا بأس طهور إن شاء الله. أسأل الله العظيم رب العرش العظيم أن يشفيك. أي: تطمين المريض وسؤال الله العظيم بصفته رب العرش شفاءه.</string>
+    <string name="dua_health_visiting_sick_benefit">من عاد مريضاً وقرأ هذا الدعاء سبع مرات منحه الله الشفاء إلا أن يكون قد حضر أجله.</string>
+
+    <string name="dua_health_seeing_afflicted_title">دعاء رؤية المبتلى</string>
+    <string name="dua_health_seeing_afflicted_trans">الحمد لله الذي عافاني مما ابتلاك به وفضَّلني على كثير ممن خلق تفضيلاً. أي: شكر الله على العافية والتفضيل بها دون تكبُّر على المبتلى.</string>
+    <string name="dua_health_seeing_afflicted_benefit">من رأى مبتلى وقال هذا في نفسه وُقي ذلك البلاء طول حياته.</string>
+
+    <!-- Family Duas -->
+    <string name="dua_family_parents_mercy_title">الدعاء بالرحمة على الوالدين</string>
+    <string name="dua_family_parents_mercy_trans">رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا. أي: سؤال الله إفاضة الرحمة على الوالدين جزاءً على تربيتهما في الصغر.</string>
+    <string name="dua_family_parents_mercy_benefit">الأمر القرآني الإلهي بالبر المستمر والصدقة الجارية للوالدين الأحياء والأموات.</string>
+
+    <string name="dua_family_parents_forgiveness_title">الدعاء بالمغفرة للوالدين وجميع المؤمنين</string>
+    <string name="dua_family_parents_forgiveness_trans">رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ. أي: سؤال الله المغفرة للنفس والوالدين وجميع المؤمنين يوم الحساب.</string>
+    <string name="dua_family_parents_forgiveness_benefit">دعاء إبراهيم الخليل عليه السلام الذي جمع فيه الأسرة كلها في المغفرة الأبدية.</string>
+
+    <string name="dua_family_righteous_offspring_title">الدعاء بالذرية الصالحة (دعاء زكريا عليه السلام)</string>
+    <string name="dua_family_righteous_offspring_trans">رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ. أي: سؤال الله منحة الذرية الطيبة منه وحده إقراراً بأنه سميع الدعاء.</string>
+    <string name="dua_family_righteous_offspring_benefit">استُجيب بالمعجزة بمولد يحيى عليه السلام؛ يجلب الذرية الصالحة المكرَّمة.</string>
+
+    <string name="dua_family_comfort_of_eyes_title">قرة العين في الأزواج والأبناء</string>
+    <string name="dua_family_comfort_of_eyes_trans">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا. أي: سؤال الله منح قرة العين في الأسرة وجعلنا قادةً للمتقين.</string>
+    <string name="dua_family_comfort_of_eyes_benefit">الشعار المميز لعباد الرحمن الصادقين.</string>
+
+    <string name="dua_family_gratitude_parents_title">الشكر على الوالدين وصلاح الذرية</string>
+    <string name="dua_family_gratitude_parents_trans">رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي ۖ إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ. أي: سؤال الله إلهام الشكر على النعمة وصلاح العمل والذرية والتوبة والإسلام.</string>
+    <string name="dua_family_gratitude_parents_benefit">يجلب السكينة العميقة والبركة عبر الأجيال وقبول الأعمال الصالحة طوال العمر.</string>
+
+    <!-- Guidance Duas -->
+    <string name="dua_guidance_istikharah_complete_title">دعاء الاستخارة الكامل (طلب الهداية في القرارات)</string>
+    <string name="dua_guidance_istikharah_complete_trans">اللهم إني أستخيرك بعلمك وأستقدرك بقدرتك وأسألك من فضلك العظيم فإنك تقدر ولا أقدر وتعلم ولا أعلم وأنت علام الغيوب. اللهم إن كنت تعلم أن هذا الأمر خير لي في ديني ومعاشي وعاقبة أمري فاقدره لي ويسِّره لي ثم بارك لي فيه. وإن كنت تعلم أن هذا الأمر شر لي في ديني ومعاشي وعاقبة أمري فاصرفه عني واصرفني عنه واقدر لي الخير حيث كان ثم أرضني به.</string>
+    <string name="dua_guidance_istikharah_complete_benefit">كان النبي ﷺ يعلِّم الصحابة هذا الدعاء كما يعلِّمهم السورة من القرآن لكل قرار.</string>
+
+    <string name="dua_guidance_piety_chastity_title">الدعاء بالهداية والتقوى والعفاف والغنى</string>
+    <string name="dua_guidance_piety_chastity_trans">اللهم إني أسألك الهدى والتقى والعفاف والغنى. أي: سؤال الله أركان الرقي الروحي الأربعة: الهداية والتقوى والعفاف والغنى.</string>
+    <string name="dua_guidance_piety_chastity_benefit">يجمع أركان الارتقاء الروحي وكرم الأخلاق والاستقلالية عن الناس كلها.</string>
+
+    <string name="dua_guidance_turner_of_hearts_title">تثبيت القلب (يا مقلِّب القلوب)</string>
+    <string name="dua_guidance_turner_of_hearts_trans">يا مقلِّب القلوب ثبِّت قلبي على دينك. أي: سؤال مقلِّب القلوب تثبيت القلب على دينه حتى الممات.</string>
+    <string name="dua_guidance_turner_of_hearts_benefit">أكثر دعاء كان يدعو به النبي ﷺ في حياته كلها.</string>
+
+    <string name="dua_guidance_director_of_hearts_title">توجيه القلوب نحو طاعة الله</string>
+    <string name="dua_guidance_director_of_hearts_trans">اللهم مصرِّف القلوب صرِّف قلوبنا على طاعتك. أي: سؤال الله الذي يصرِّف القلوب أن يُوجِّه قلوبنا نحو طاعته.</string>
+    <string name="dua_guidance_director_of_hearts_benefit">بيَّن النبي ﷺ أن القلوب كلها بين أصبعين من أصابع الرحمن يقلِّبها كيف يشاء.</string>
+
+    <string name="dua_guidance_straight_path_title">الدعاء بالاستقامة والسداد</string>
+    <string name="dua_guidance_straight_path_trans">اللهم اهدني وسدِّدني. أي: سؤال الله الهداية إلى الصراط المستقيم والسداد في القول والعمل.</string>
+    <string name="dua_guidance_straight_path_benefit">علَّمه النبي ﷺ لعلي بن أبي طالب رضي الله عنه وقال: اذكر في الهدى هدايتك الطريق وفي التسديد تسديد السهم.</string>
+    <!-- Allah's 99 Names - Meanings & Explanations -->
+    <string name="name_meaning_1">الرحمن: الذي وسعت رحمته جميع الخلق في الدنيا</string>
+    <string name="name_exp_1">هو الذي تشمل رحمته جميع المخلوقات في هذه الدنيا، المؤمن والكافر، والبر والفاجر.</string>
+    <string name="name_meaning_2">الرحيم: الذي يرحم المؤمنين رحمةً خاصةً في الآخرة</string>
+    <string name="name_exp_2">هو الذي تختص رحمته بالمؤمنين في الدنيا والآخرة، فيرحمهم رحمةً وافرةً ومستمرة.</string>
+    <string name="name_meaning_3">الملك: مالك الملك كله والسيد المطلق على جميع الخلق</string>
+    <string name="name_exp_3">هو المالك الحقيقي لكل شيء، الحاكم بأمره على جميع مملكته، لا شريك له في ملكه.</string>
+    <string name="name_meaning_4">القدوس: المنزّه عن كل نقص وعيب وسوء</string>
+    <string name="name_exp_4">هو الطاهر الطيب المنزّه عن كل نقيصة وعيب، المقدّس عن كل ما لا يليق بجلاله.</string>
+    <string name="name_meaning_5">السلام: مصدر السلامة، المنزّه عن كل آفة وفناء</string>
+    <string name="name_exp_5">هو الذي سلم من كل عيب ونقص، ومنه تصدر السلامة لعباده، وهو مُعطي الأمان والطمأنينة.</string>
+    <string name="name_meaning_6">المؤمن: الذي يمنح عباده الأمان ويصدّق وعده</string>
+    <string name="name_exp_6">هو الذي أمّن عباده المؤمنين من عذابه، وصدّق رسله بالمعجزات، ووفّى وعده لأوليائه.</string>
+    <string name="name_meaning_7">المهيمن: الرقيب الحافظ على كل شيء والمطلع عليه</string>
+    <string name="name_exp_7">هو الذي يراقب جميع خلقه ويحفظهم، ويشهد على أعمالهم، ولا يخفى عليه شيء من أحوالهم.</string>
+    <string name="name_meaning_8">العزيز: الغالب الذي لا يُقهر ولا يُغلب</string>
+    <string name="name_exp_8">هو الذي لا يُغلب ولا يُقهر، تعزّ به الأشياء فتصير عزيزة بعزّته، ولا يناله ذلٌّ أبداً.</string>
+    <string name="name_meaning_9">الجبار: الذي يُصلح الكسير ويُنفّذ إرادته القاهرة</string>
+    <string name="name_exp_9">هو القاهر لكل شيء بقدرته، الذي يجبر الكسير ويُتمّ ما يشاء، ولا يُرد حكمه ولا يُعارض أمره.</string>
+    <string name="name_meaning_10">المتكبر: الذي يتعالى بعظمته وكبريائه على جميع خلقه</string>
+    <string name="name_exp_10">هو المتعظّم بجلاله وجماله، المتكبّر على كل من تكبّر من خلقه، وكبرياؤه حقٌّ لا يليق إلا به.</string>
+    <string name="name_meaning_11">الخالق: الذي أوجد الكائنات من العدم</string>
+    <string name="name_exp_11">هو الذي أنشأ الخلق من غير مثال سابق، وأوجد كل شيء من العدم بقدرته وحكمته.</string>
+    <string name="name_meaning_12">البارئ: المبدع الذي يخلق بتقدير محكم دون مثال</string>
+    <string name="name_exp_12">هو الذي خلق الخلق وميّز بعضهم عن بعض بأشكال مختلفة وخصائص متفردة، دون أن يحتذي مثالاً.</string>
+    <string name="name_meaning_13">المصوّر: الذي يُعطي لكل مخلوق صورته وشكله المميز</string>
+    <string name="name_exp_13">هو الذي يُصوّر كل مخلوق على هيئة خاصة به، فأبدع في التصوير وأتقن في التشكيل بغير مثال.</string>
+    <string name="name_meaning_14">الغفار: كثير المغفرة، الساتر لذنوب عباده</string>
+    <string name="name_exp_14">هو الذي يغفر الذنوب مهما عظمت ويسترها، ويقبل توبة عباده مرة بعد مرة، ولا يمل من العفو.</string>
+    <string name="name_meaning_15">القهار: الغالب بقهره على جميع الخلق</string>
+    <string name="name_exp_15">هو الذي قهر كل شيء وأخضع كل مخلوق لإرادته، لا يفوته شيء ولا يعجزه أمر.</string>
+    <string name="name_meaning_16">الوهاب: كثير العطاء والهبات بلا مقابل</string>
+    <string name="name_exp_16">هو الذي يهب لعباده بلا توقف ولا حساب، دون أن يطلب منهم عوضاً أو جزاء.</string>
+    <string name="name_meaning_17">الرزاق: الذي يتكفّل بأرزاق جميع الخلق</string>
+    <string name="name_exp_17">هو الذي يوصل الرزق إلى كل مخلوق في الوقت المناسب، يرزق الجسم والروح والعقل.</string>
+    <string name="name_meaning_18">الفتاح: الذي يفتح أبواب الرحمة والنصر والعلم</string>
+    <string name="name_exp_18">هو الذي يفتح للعباد أبواب رحمته وخيره، ويفصل بين الحق والباطل، ولا يغلق بابه في وجه سائل.</string>
+    <string name="name_meaning_19">العليم: الذي أحاط علمه بكل شيء ظاهر وخفي</string>
+    <string name="name_exp_19">هو المحيط علمه بكل شيء، الظاهر منه والباطن، لا يخفى عليه مثقال ذرة في الأرض ولا في السماء.</string>
+    <string name="name_meaning_20">القابض: الذي يقبض الأرزاق بحكمته وتدبيره</string>
+    <string name="name_exp_20">هو الذي يمسك ما يشاء ويضيّق الرزق على من يشاء وفق حكمته البالغة ومصلحة عباده.</string>
+    <string name="name_meaning_21">الباسط: الذي يبسط الأرزاق ويوسّع على من يشاء</string>
+    <string name="name_exp_21">هو الذي يوسّع الرزق على من يشاء من عباده، ويشرح الصدور بفضله ورحمته.</string>
+    <string name="name_meaning_22">الخافض: الذي يُذلّ المتجبّرين ويخفض من يشاء</string>
+    <string name="name_exp_22">هو الذي يخفض المتكبرين والطغاة ويُذلّهم، ويجعل الكلمة العليا لأهل الحق.</string>
+    <string name="name_meaning_23">الرافع: الذي يرفع المؤمنين في الدرجات والمنازل</string>
+    <string name="name_exp_23">هو الذي يرفع أولياءه بالإيمان والعمل الصالح، ويعلي شأن من يشاء من عباده.</string>
+    <string name="name_meaning_24">المعزّ: الذي يمنح العزة لمن يشاء من عباده</string>
+    <string name="name_exp_24">هو الذي يُعزّ من يشاء من عباده بطاعته، ويجعلهم مهيبين في القلوب موقّرين في النفوس.</string>
+    <string name="name_meaning_25">المذلّ: الذي يُذلّ المتكبرين والعصاة</string>
+    <string name="name_exp_25">هو الذي يسلب العزة ممن لا يستحقها من المتكبرين والطغاة، ويُذلّهم كيف شاء.</string>
+    <string name="name_meaning_26">السميع: الذي يسمع كل صوت ودعاء وهمس</string>
+    <string name="name_exp_26">هو الذي يسمع جميع الأصوات مهما خفتت، لا يشغله سمع عن سمع، ويسمع دعاء عباده فيجيبهم.</string>
+    <string name="name_meaning_27">البصير: الذي يرى كل حركة وسكنة وخافية</string>
+    <string name="name_exp_27">هو الذي يُبصر كل شيء دقيقه وجليله، يرى ما في أعماق البحار وما في خفايا الصدور.</string>
+    <string name="name_meaning_28">الحكم: القاضي العدل الذي لا يُرد حكمه</string>
+    <string name="name_exp_28">هو الحاكم العدل الذي يقضي بين عباده بالحق، ولا يُعترض على حكمه ولا يُنقض قضاؤه.</string>
+    <string name="name_meaning_29">العدل: المنصف الذي لا يظلم أحداً</string>
+    <string name="name_exp_29">هو تعالى العدل في ذاته وأفعاله وأحكامه، لا يظلم مثقال ذرة، ويعطي كل ذي حق حقه.</string>
+    <string name="name_meaning_30">اللطيف: الخبير بدقائق الأمور، المُنعم بالمعروف الخفي</string>
+    <string name="name_exp_30">هو الذي يعلم دقائق الأمور ويعلم ما لطف منها، ويوصل اللطف إلى عباده من حيث لا يحتسبون.</string>
+    <string name="name_meaning_31">الخبير: العالم ببواطن الأمور وحقائقها</string>
+    <string name="name_exp_31">هو الذي يعلم حقيقة كل شيء ظاهره وباطنه، ولا تخفى عليه خافية في الأرض ولا في السماء.</string>
+    <string name="name_meaning_32">الحليم: الذي يتأنى في العقوبة ويمهل التائبين</string>
+    <string name="name_exp_32">هو الذي لا يستعجل بالعقوبة على من عصاه، بل يمهل ويؤخّر رحمةً بعباده لعلهم يتوبون.</string>
+    <string name="name_meaning_33">العظيم: الذي يفوق عظمته كل وصف وإدراك</string>
+    <string name="name_exp_33">هو المتصف بالعظمة المطلقة التي تتضاءل دونها جميع العظمات، ولا تحيط بكنهها العقول.</string>
+    <string name="name_meaning_34">الغفور: الذي يغفر كبائر الذنوب لمن يشاء</string>
+    <string name="name_exp_34">هو الذي يتجاوز عن عظائم الذنوب ويمحوها بمغفرته الواسعة، ويقبل التوبة من جميع عباده.</string>
+    <string name="name_meaning_35">الشكور: الذي يُجزل الثواب على القليل من العمل</string>
+    <string name="name_exp_35">هو الذي يشكر لعباده طاعتهم ويضاعف الجزاء على أيسر العمل، ويُثني على المحسن ويكافئه.</string>
+    <string name="name_meaning_36">العلي: المتعالي في مقامه وسلطانه فوق كل شيء</string>
+    <string name="name_exp_36">هو المتعالي على جميع خلقه ذاتاً وقدراً وقهراً، لا تبلغ العقول كنه علوّه.</string>
+    <string name="name_meaning_37">الكبير: المتصف بالكبرياء اللانهائية التي تعلو على كل شيء</string>
+    <string name="name_exp_37">هو الكبير في ذاته وصفاته، يكبر عن كل وصف ومشابهة، وعظمته لا تُحاط بفكر ولا تُدرك بعقل.</string>
+    <string name="name_meaning_38">الحفيظ: الذي يحفظ الكون ويرصد كل الأعمال</string>
+    <string name="name_exp_38">هو الذي يحفظ ما استودعه العباد من أعمال ويحفظ المخلوقات من الهلاك، ولا يضيع عنده شيء.</string>
+    <string name="name_meaning_39">المقيت: الذي يتولى تغذية وقوّة جميع الأحياء</string>
+    <string name="name_exp_39">هو الذي يقوت كل مخلوق بما يحتاجه من غذاء وقوة، ولا يعجزه إطعام جميع خلقه.</string>
+    <string name="name_meaning_40">الحسيب: الكافي لمن توكّل عليه، المحاسب على الأعمال</string>
+    <string name="name_exp_40">هو الكافي لمن لجأ إليه وتوكّل عليه، وهو المحاسب لعباده على أعمالهم يوم القيامة بالدقة والعدل.</string>
+    <string name="name_meaning_41">الجليل: المتصف بصفات الجلال والعظمة والكمال</string>
+    <string name="name_exp_41">هو المتصف بصفات الجلال والكبرياء والعظمة، تتضاءل الأشياء كلها في مقابل جلاله وعظمته.</string>
+    <string name="name_meaning_42">الكريم: الجواد الذي يعطي بغير سؤال وبلا حد</string>
+    <string name="name_exp_42">هو الذي يجود بالعطاء دون أن يُسأل، ويتجاوز عن الذنب ويمنح الخير بلا منّ ولا حساب.</string>
+    <string name="name_meaning_43">الرقيب: المطلع على كل شيء في السماوات والأرض</string>
+    <string name="name_exp_43">هو الذي يراقب أحوال عباده ويُحصي أعمالهم، لا يغيب عن نظره شيء في السماوات ولا في الأرض.</string>
+    <string name="name_meaning_44">المجيب: الذي يستجيب لدعاء المضطر والسائل</string>
+    <string name="name_exp_44">هو الذي يسمع دعاء عباده ويستجيب لهم حين يناجونه، لا يرد سائلاً ولا يخيّب ضارعاً.</string>
+    <string name="name_meaning_45">الواسع: الذي لا تحدّه حدود في علمه ورحمته وملكه</string>
+    <string name="name_exp_45">هو الذي وسعت رحمته كل شيء ووسع علمه كل شيء، لا تضيق خزائنه ولا تنفد نعمه.</string>
+    <string name="name_meaning_46">الحكيم: صاحب الحكمة البالغة في كل أمر وخلق</string>
+    <string name="name_exp_46">هو الذي يضع الأمور في مواضعها ولا يفعل شيئاً إلا لحكمة بالغة، علمها من علمها وجهلها من جهلها.</string>
+    <string name="name_meaning_47">الودود: الذي يحب الصالحين ويُحبُّه الموقنون</string>
+    <string name="name_exp_47">هو الذي يحب عباده الصالحين المتقين ويحبّونه، ويودّ من أحسن العمل ويبغض من أساء.</string>
+    <string name="name_meaning_48">المجيد: المتصف بالمجد والسمو في ذاته وأفعاله</string>
+    <string name="name_exp_48">هو الموصوف بالمجد والشرف في ذاته وأفعاله وأسمائه وصفاته، ومجده أسمى من كل وصف.</string>
+    <string name="name_meaning_49">الباعث: الذي يبعث الموتى للحساب يوم القيامة</string>
+    <string name="name_exp_49">هو الذي يبعث الخلائق يوم القيامة بعد موتهم ليحاسبهم على أعمالهم، وهو على ذلك قدير.</string>
+    <string name="name_meaning_50">الشهيد: الذي يشهد على كل شيء ولا يغيب عنه شيء</string>
+    <string name="name_exp_50">هو الحاضر الذي يشهد على أعمال العباد وأقوالهم وخطرات القلوب، لا يغيب عنه شيء.</string>
+    <string name="name_meaning_51">الحق: الموجود الثابت الذي لا يقبل الشك والزوال</string>
+    <string name="name_exp_51">هو الثابت في وجوده الذي لا يتغير، الصادق في وعده، الحق في أسمائه وصفاته وأفعاله.</string>
+    <string name="name_meaning_52">الوكيل: الكافل لشؤون من توكّل عليه</string>
+    <string name="name_exp_52">هو الذي يتولى أمور من فوّضوا إليه، ويكفيهم ما أهمّهم، وهو خير من يُتوكّل عليه.</string>
+    <string name="name_meaning_53">القوي: صاحب القوة التي لا تنضب ولا تضعف</string>
+    <string name="name_exp_53">هو المتصف بالقوة الكاملة التي لا يعتريها ضعف ولا نقص، وكل شيء مقهور تحت قوته.</string>
+    <string name="name_meaning_54">المتين: الشديد القوة الذي لا يُغلب ولا يتزعزع</string>
+    <string name="name_exp_54">هو الذي لا يلحقه تعب ولا إعياء، ولا يعتريه ضعف في تدبير أمر الخلق جميعاً.</string>
+    <string name="name_meaning_55">الولي: الناصر والمعين والحامي للمؤمنين</string>
+    <string name="name_exp_55">هو المتولّي لشؤون عباده المؤمنين، ينصرهم ويُعينهم ويهديهم ويدافع عنهم.</string>
+    <string name="name_meaning_56">الحميد: المستحق لجميع الحمد والثناء من كل مخلوق</string>
+    <string name="name_exp_56">هو المحمود في ذاته وصفاته وأفعاله، يستحق الحمد والثناء لذاته وإن لم يحمده أحد.</string>
+    <string name="name_meaning_57">المحصي: الذي أحاط بعلمه وعدّ كل شيء دقيقه وجليله</string>
+    <string name="name_exp_57">هو الذي أحصى كل شيء علماً ولا يفوته عدّ شيء، يعلم أعداد الأشياء جميعها بلا استثناء.</string>
+    <string name="name_meaning_58">المبدئ: الذي ابتدأ خلق الكون من العدم دون سابقة</string>
+    <string name="name_exp_58">هو الذي أنشأ الخلق ابتداءً دون أن يكون لهم وجود، فأوجدهم من عدم بقدرته ومشيئته.</string>
+    <string name="name_meaning_59">المعيد: الذي يُعيد الخلق بعد فنائهم للحشر</string>
+    <string name="name_exp_59">هو الذي يُعيد إحياء الموتى يوم القيامة كما بدأهم أول مرة، وهو على إعادتهم قادر.</string>
+    <string name="name_meaning_60">المحيي: الذي يمنح الحياة والوعي والروح للكائنات</string>
+    <string name="name_exp_60">هو الذي يهب الحياة لمن يشاء من عباده، ويحيي الموتى بقدرته، وبيده مفاتيح الحياة.</string>
+    <string name="name_meaning_61">المميت: الذي قدّر الموت وجعله حقاً على كل نفس</string>
+    <string name="name_exp_61">هو الذي يقبض الأرواح عند بلوغ أجلها، ولا تموت نفس إلا بإذنه وفي الوقت الذي حدّده.</string>
+    <string name="name_meaning_62">الحي: الدائم الحياة الذي لا يموت ولا ينام</string>
+    <string name="name_exp_62">هو الحي الذي لا يموت ولا تأخذه سنة ولا نوم، حياته أزلية أبدية لا ابتداء لها ولا انتهاء.</string>
+    <string name="name_meaning_63">القيوم: القائم بنفسه، المُقيم لغيره</string>
+    <string name="name_exp_63">هو القائم بذاته الذي لا يحتاج إلى أحد، والمُقيم لجميع خلقه الذين لا يستغنون عن عونه.</string>
+    <string name="name_meaning_64">الواجد: الذي يجد كل ما يريد ولا يفتقر إلى شيء</string>
+    <string name="name_exp_64">هو الغني الذي لا يفتقر إلى أحد، يجد ما يشاء متى يشاء، وكل شيء في قبضته.</string>
+    <string name="name_meaning_65">الماجد: المتصف بالمجد والكرم والسخاء اللامحدود</string>
+    <string name="name_exp_65">هو الموصوف بالمجد الواسع والكرم الفائق والسخاء الذي لا ينضب ولا يحدّه حد.</string>
+    <string name="name_meaning_66">الواحد: الذي لا شريك له ولا نظير في ذاته وصفاته</string>
+    <string name="name_exp_66">هو المنفرد بالوحدانية، لا شريك له ولا نظير ولا مثيل في ذاته ولا في صفاته ولا في أفعاله.</string>
+    <string name="name_meaning_67">الأحد: الفرد المتوحّد بلا جزء ولا بداية ولا نهاية</string>
+    <string name="name_exp_67">هو الواحد الأحد الذي لا ينقسم ولا يتجزأ، أحديته مطلقة لا يُشبه ولا يُماثل بأي وجه.</string>
+    <string name="name_meaning_68">الصمد: الذي يُقصد في الحاجات وجميع الخلق تعتمد عليه</string>
+    <string name="name_exp_68">هو الذي يصمد إليه الخلق في حوائجهم، وهو غني عن كل أحد، ولا يحتاج إلى طعام ولا شراب.</string>
+    <string name="name_meaning_69">القادر: الذي يقدر على كل شيء وفق إرادته</string>
+    <string name="name_exp_69">هو الذي يتصف بالقدرة التامة على إيجاد كل ممكن وإعدامه، لا يعجزه شيء في السماوات والأرض.</string>
+    <string name="name_meaning_70">المقتدر: الذي تنفّذ قدرته ومشيئته في كل أمر</string>
+    <string name="name_exp_70">هو التام القدرة الذي لا يُعجزه شيء ولا يغلبه أحد، أمره نافذ وقضاؤه لا يُرد.</string>
+    <string name="name_meaning_71">المقدّم: الذي يُقدّم ما يشاء بحكمته وتدبيره</string>
+    <string name="name_exp_71">هو الذي يتقدم بما شاء ويُعجّل ما يشاء وفق حكمته، فيُقدّم من يشاء ويرفعه.</string>
+    <string name="name_meaning_72">المؤخّر: الذي يُؤخّر ما يشاء وفق العدل والحكمة</string>
+    <string name="name_exp_72">هو الذي يؤخّر ما يشاء ويُمهل من يشاء برحمته وعدله، فلا يُعجّل بالعقوبة رحمةً وحكمة.</string>
+    <string name="name_meaning_73">الأول: الذي لا ابتداء لوجوده قبل كل شيء</string>
+    <string name="name_exp_73">هو الأول بلا بداية، كان ولم يكن معه شيء، قبل كل شيء وجوداً وقِدَماً.</string>
+    <string name="name_meaning_74">الآخر: الذي لا نهاية لوجوده بعد فناء كل شيء</string>
+    <string name="name_exp_74">هو الباقي بعد فناء كل مخلوق، لا نهاية لوجوده ولا غاية لبقائه.</string>
+    <string name="name_meaning_75">الظاهر: الذي تدل آياته وأفعاله على وجوده</string>
+    <string name="name_exp_75">هو الظاهر بآياته وأدلته على من تفكّر، علوّه فوق كل شيء وآثاره في الكون تدل عليه.</string>
+    <string name="name_meaning_76">الباطن: المحتجب عن الأبصار العالم بالخفايا</string>
+    <string name="name_exp_76">هو المحتجب عن أبصار الخلق في هذه الدنيا، الذي يعلم أسرار الأمور وخفاياها.</string>
+    <string name="name_meaning_77">الوالي: المتولّي لتدبير أمر جميع الخلق</string>
+    <string name="name_exp_77">هو المتولّي لتدبير الكون وسياسته وإدارة أموره، يتصرف في ملكه كيف يشاء.</string>
+    <string name="name_meaning_78">المتعالي: المنزّه عن كل ما يتوهمه العقل من صفات النقص</string>
+    <string name="name_exp_78">هو الذي يتعالى ويتنزّه عن كل وصف نقص أو تشبيه، علوّه مطلق فوق كل تصوّر.</string>
+    <string name="name_meaning_79">البر: مصدر الخير والبرّ الشامل لعباده</string>
+    <string name="name_exp_79">هو الذي يُحسن إلى عباده بكل أنواع البر والخير والإحسان، ويصل إليهم بفضله من حيث لا يعلمون.</string>
+    <string name="name_meaning_80">التواب: الذي يقبل توبة عباده مراراً وتكراراً</string>
+    <string name="name_exp_80">هو الذي يتوب على عباده ويقبل رجوعهم إليه مهما تكرر منهم الذنب والإنابة.</string>
+    <string name="name_meaning_81">المنتقم: الذي ينتقم من الظالمين انتقاماً عادلاً</string>
+    <string name="name_exp_81">هو الذي ينتقم ممن استحق العقوبة ممن أصرّ على الظلم والطغيان ولم يتب.</string>
+    <string name="name_meaning_82">العفو: الذي يمحو الذنوب ويتجاوز عن السيئات</string>
+    <string name="name_exp_82">هو الذي يعفو عن الذنوب ويمحوها تماماً فلا يُؤاخذ بها، وعفوه يتجاوز ما تستحقه الذنوب.</string>
+    <string name="name_meaning_83">الرؤوف: الشديد الرأفة والرحمة بعباده</string>
+    <string name="name_exp_83">هو الذي تشمل رأفته العباد وتُقرّبهم من رحمته، ورأفته أشد من الرحمة وأكثر لطفاً وعناية.</string>
+    <string name="name_meaning_84">مالك الملك: المتصرف الحقيقي في ملكه كيف يشاء</string>
+    <string name="name_exp_84">هو مالك الملك الحقيقي لا يُنازَع فيه، يؤتي الملك من يشاء وينزعه ممن يشاء بحكمته وعدله.</string>
+    <string name="name_meaning_85">ذو الجلال والإكرام: صاحب الجلال والعظمة والكرم</string>
+    <string name="name_exp_85">هو الجامع للجلال والإكرام، تعظّمه القلوب وتهابه، وهو مع ذلك يُكرم عباده ويتفضّل عليهم.</string>
+    <string name="name_meaning_86">المقسط: الذي يُقيم العدل والقسط بين الخلق</string>
+    <string name="name_exp_86">هو العادل الذي لا يظلم أحداً، ويُقيم العدل والميزان بالحق، ويُنصف المظلوم من الظالم.</string>
+    <string name="name_meaning_87">الجامع: الذي يجمع الخلائق يوم القيامة للحساب</string>
+    <string name="name_exp_87">هو الذي يجمع ما يشاء متى يشاء، ويحشر الخلائق كلهم يوم الجمع للحساب والجزاء.</string>
+    <string name="name_meaning_88">الغني: الذي لا يحتاج إلى أحد وكل شيء يحتاج إليه</string>
+    <string name="name_exp_88">هو الغني بذاته عن كل ما سواه، لا يحتاج إلى طعام ولا شراب ولا عون، وكل الخلق فقراء إليه.</string>
+    <string name="name_meaning_89">المغني: الذي يُغني من يشاء ويرزقه القناعة والغنى</string>
+    <string name="name_exp_89">هو الذي يُغني من يشاء من عباده ويُفيض عليهم من خزائنه التي لا تنضب.</string>
+    <string name="name_meaning_90">المانع: الذي يمنع الأذى ويحجب الضر بحكمته</string>
+    <string name="name_exp_90">هو الذي يمنع من يشاء ويحجب الأذى والضرر عمّن يشاء بحكمته ورحمته.</string>
+    <string name="name_meaning_91">الضار: الذي يُقدّر الضر والمحن وفق حكمته</string>
+    <string name="name_exp_91">هو الذي خلق الضرر والبلاء وقدّره، وفي ذلك حكمة بالغة لتمحيص العباد وتزكيتهم.</string>
+    <string name="name_meaning_92">النافع: خالق النفع والخير والبركة في الوجود</string>
+    <string name="name_exp_92">هو الذي خلق النفع وقدّره، ويوصل الخير والبركة إلى من يشاء من عباده.</string>
+    <string name="name_meaning_93">النور: منير الكون وهادي القلوب إلى الحق</string>
+    <string name="name_exp_93">هو نور السماوات والأرض الذي تستضيء به العوالم، ويهدي بنوره من يشاء إلى الصراط المستقيم.</string>
+    <string name="name_meaning_94">الهادي: الذي يوجّه من يشاء إلى طريق الحق</string>
+    <string name="name_exp_94">هو الذي يهدي من يشاء إلى الصراط المستقيم، ويُوفّق عباده للخير والهدى.</string>
+    <string name="name_meaning_95">البديع: المبدع للخلق بلا مثال سابق ولا نظير</string>
+    <string name="name_exp_95">هو الذي أبدع الكون وأنشأه على غير مثال سبق، فكل ما خلقه بديع في تكوينه ونظامه.</string>
+    <string name="name_meaning_96">الباقي: الدائم الذي لا يزول ولا يفنى</string>
+    <string name="name_exp_96">هو الباقي الدائم الذي لا يفنى، يبقى بعد زوال جميع الأشياء وفنائها.</string>
+    <string name="name_meaning_97">الوارث: الذي يرث الكون بعد فناء الخلق جميعاً</string>
+    <string name="name_exp_97">هو الوارث الحقيقي الذي ترجع إليه جميع الملكيات والممالك بعد فناء جميع الخلق.</string>
+    <string name="name_meaning_98">الرشيد: الذي يدبّر الأمور بحكمة وسداد مطلقين</string>
+    <string name="name_exp_98">هو الذي يُدبّر الأمور بحكمته البالغة ويُرشد الخلق إلى ما فيه الخير والصواب.</string>
+    <string name="name_meaning_99">الصبور: الذي لا يتعجل في العقوبة، ويمهل بحلمه</string>
+    <string name="name_exp_99">هو الذي لا يستعجل في عقوبة العصاة والمذنبين، بل يُمهلهم بحلمه رجاء توبتهم وإنابتهم.</string>
+
+    <string name="_100_ads_free_prayer_times_qibla_amp_tasbeeh">أوقات صلاة وقبلة وتسبيح خالية 100% من الإعلانات</string>
+    <string name="upgrade">ترقية</string>
+    <string name="warship">عبادة</string>
+    <string name="without_distractions">بدون مشتتات</string>
+    <string name="enjoy_a_peaceful_100_ads_free_experience">استمتع بتجربة هادئة خالية 100% من الإعلانات</string>
+    <string name="smoother_amp_faster"><![CDATA[أسرع وأكثر سلاسة]]></string>
+
 
 </resources>

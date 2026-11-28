@@ -4,6 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    tools:context=".ui.fragments.TasbeehFragment"
     android:background="@color/sk_background"
     android:orientation="vertical">
 
@@ -125,7 +126,7 @@
                     android:layout_marginTop="2dp"
                     android:layout_marginBottom="4dp"
                     android:letterSpacing="0.06"
-                    android:text="+ TASBEEH MODE"
+                    android:text="@string/tasbeeh_mode_plus"
                     android:textColor="@color/sk_primary"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -146,7 +147,7 @@
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="@dimen/_10sdp"
                     app:cardBackgroundColor="@color/surface_light"
                     app:cardCornerRadius="16dp"
                     app:cardElevation="1dp"
@@ -155,9 +156,9 @@
 
                     <LinearLayout
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
+                        android:layout_height="match_parent"
                         android:orientation="vertical"
-                        android:padding="12dp">
+                        android:padding="@dimen/_10sdp">
 
                         <LinearLayout
                             android:layout_width="match_parent"
@@ -230,7 +231,7 @@
                             style="@style/Sk.Text"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="4dp"
+                            android:layout_marginTop="@dimen/_5sdp"
                             android:gravity="center"
                             android:lineSpacingExtra="4sp"
                             android:text="سُبْحَانَ ٱللَّٰهِ"
@@ -243,7 +244,7 @@
                             style="@style/Sk.Text.BodyMedium"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="2dp"
+                            android:layout_marginTop="@dimen/_5sdp"
                             android:gravity="center"
                             android:text="SubhanAllah"
                             android:textColor="@color/sk_primary"
@@ -265,8 +266,9 @@
                             android:id="@+id/pb_dhikr_progress"
                             style="?android:attr/progressBarStyleHorizontal"
                             android:layout_width="match_parent"
-                            android:layout_height="6dp"
-                            android:layout_marginTop="8dp"
+                            android:layout_height="@dimen/_10sdp"
+                            android:layout_marginBottom="@dimen/_15sdp"
+                            android:layout_marginTop="@dimen/_15sdp"
                             android:max="1000"
                             android:progressDrawable="@drawable/progress_sk_tasbeeh" />
                     </LinearLayout>
@@ -280,7 +282,8 @@
                     android:layout_marginTop="10dp"
                     android:layout_marginBottom="4dp"
                     android:letterSpacing="0.06"
-                    android:text="+ Quick Dhikr Switcher"
+                    android:visibility="gone"
+                    android:text="@string/quick_dhikr_switcher_plus"
                     android:textColor="@color/sk_primary"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -292,6 +295,7 @@
                     app:cardBackgroundColor="@color/surface_light"
                     app:cardCornerRadius="14dp"
                     app:cardElevation="0dp"
+                    android:visibility="gone"
                     app:strokeColor="@color/outline_border"
                     app:strokeWidth="0.5dp">
 
@@ -306,7 +310,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="QUICK DHIKR"
+                            android:text="@string/quick_dhikr_caps"
                             android:textColor="@color/text_primary"
                             android:textSize="11sp"
                             android:textStyle="bold" />
@@ -364,21 +368,10 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- Card holding Compose Visual Counter Dial -->
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                app:cardBackgroundColor="@color/surface_light"
-                app:cardCornerRadius="20dp"
-                app:cardElevation="0dp"
-                app:strokeColor="@color/outline_border"
-                app:strokeWidth="0.5dp">
-
                 <androidx.compose.ui.platform.ComposeView
                     android:id="@+id/compose_tasbeeh_visual"
                     android:layout_width="match_parent"
-                    android:layout_height="match_parent" />
-            </com.google.android.material.card.MaterialCardView>
+                    android:layout_height="wrap_content" />
 
         </LinearLayout>
 

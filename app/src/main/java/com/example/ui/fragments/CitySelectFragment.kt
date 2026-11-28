@@ -14,6 +14,7 @@ import androidx.fragment.app.setFragmentResult
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.R
 import com.example.databinding.FragmentCitySelectBinding
 import com.example.model.CityLocation
 import com.example.ui.adapters.CityAdapter
@@ -140,14 +141,14 @@ class CitySelectFragment : BaseFragment<FragmentCitySelectBinding>(FragmentCityS
   private fun filterCities(selected: CityLocation) {
     val allCities = CityLocation.getAllCities(context)
     val list = if (currentQuery.isBlank()) {
-      binding.tvCitySectionTitle.text = "POPULAR CITIES"
+      binding.tvCitySectionTitle.text = getString(R.string.popular_cities)
       allCities
     } else {
       val matches = allCities.filter {
         it.name.contains(currentQuery, ignoreCase = true) ||
           it.country.contains(currentQuery, ignoreCase = true)
       }
-      binding.tvCitySectionTitle.text = "SEARCH RESULTS (${matches.size})"
+      binding.tvCitySectionTitle.text = getString(R.string.search_results_format, matches.size)
       matches
     }
     adapter?.submitList(list, selected)

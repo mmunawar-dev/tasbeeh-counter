@@ -181,7 +181,7 @@
                         android:layout_height="wrap_content"
                         android:fontFamily="@font/montserrat_family"
                         android:letterSpacing="0.08"
-                        android:text="SPIRITUAL SIGNIFICANCE"
+                        android:text="@string/spiritual_significance"
                         android:textColor="@color/text_secondary"
                         android:textSize="10.5sp"
                         android:textStyle="bold" />

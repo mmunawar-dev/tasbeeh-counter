@@ -30,12 +30,12 @@ class DuaListFragment : BaseFragment<FragmentDuaListBinding>(FragmentDuaListBind
 
     val category = viewModel.uiState.value.selectedDuaCategory
     if (category != null) {
-      binding.tvDuaListCategoryTitle.text = category.title
+      binding.tvDuaListCategoryTitle.text = category.getTitle(requireContext())
       binding.tvDuaListCategoryArabic.text = category.arabicTitle
 
       val items = DuaItem.DUA_ITEMS.filter { it.categoryId == category.id }
       // All duas are rendered in full descriptive detail directly on the cards, no navigation to separate detail screen
-      val adapter = DuaListAdapter(items)
+      val adapter = DuaListAdapter(items, viewLifecycleOwner)
       binding.rvDuasList.layoutManager = LinearLayoutManager(requireContext())
       binding.rvDuasList.adapter = adapter
     } else {

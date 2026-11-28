@@ -38,7 +38,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:fontFamily="@font/montserrat_family"
-                    android:text="Morning &amp; Evening"
+                    android:text="@string/category_morning_evening"
                     android:textColor="@color/text_primary"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -76,7 +76,7 @@
                 android:ellipsize="end"
                 android:fontFamily="@font/montserrat_family"
                 android:maxLines="1"
-                android:text="Daily morning and evening fortress of the believer"
+                android:text="@string/category_morning_evening_desc"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
         </LinearLayout>

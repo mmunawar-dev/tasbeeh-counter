@@ -1,23 +1,13 @@
 package com.example.ui.fragments
 
-import android.content.Intent
-import android.net.Uri
-import android.os.Bundle
-import android.view.View
-import androidx.fragment.app.activityViewModels
-import androidx.navigation.fragment.findNavController
-import com.example.databinding.FragmentLiveStreamBinding
-import com.example.viewmodel.SakinahViewModel
-
+import com.example.R
 
 class LiveMakkahFragment : BaseLiveStreamFragment() {
-  override val streamTitle = "Live Makkah"
-  override val streamArabicTitle = "بث مباشر من المسجد الحرام بمكة المكرمة"
-  override val locationName = "Masjid al-Haram, Makkah"
-  override val channelName = "Saudi Quran TV (قناة القرآن الكريم)"
-  override val youtubeUrl = "https://www.youtube.com/@SaudiQuranTv/live"
-  override val streamDesc = "Continuous 24/7 live transmission of prayers, circumambulation (Tawaf), and recitations from the Holy Kaaba."
-  override val isMakkah = true
+    override val streamTitleRes      = R.string.live_makkah
+    override val streamArabicTitleRes = R.string.live_makkah_arabic_title
+    override val locationNameRes     = R.string.masjid_al_haram
+    override val channelNameRes      = R.string.saudi_quran_tv
+    override val streamDescRes       = R.string.makkah_stream_desc
+    override val youtubeUrl          = "https://www.youtube.com/@SaudiQuranTv/live"
+    override val isMakkah            = true
 }
-
-

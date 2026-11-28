@@ -91,12 +91,14 @@ import androidx.compose.ui.graphics.drawscope.Fill
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.R
 import com.example.model.DhikrPreset
 import com.example.model.TasbeehStyle
 import kotlinx.coroutines.delay
@@ -120,8 +122,7 @@ fun TasbeehInteractiveVisual(
 ) {
   Box(
     modifier = Modifier
-      .fillMaxWidth()
-      .padding(horizontal = 16.dp),
+      .fillMaxWidth(),
     contentAlignment = Alignment.Center
   ) {
     when (selectedStyle) {
@@ -172,14 +173,14 @@ private fun SeedTasbeehInteractive(
   Card(
     modifier = modifier
       .fillMaxWidth()
-      .height(340.dp),
+      .height(300.dp),
     shape = RoundedCornerShape(24.dp),
     colors = CardDefaults.cardColors(
       containerColor = if (isDark) Color(0xFF121B24) else Color(0xFFFBF8F3)
     ),
     border = androidx.compose.foundation.BorderStroke(
-      1.5.dp,
-      if (isDark) Color(0xFF243342) else Color(0xFFE8DFD1)
+      0.5.dp,
+      if (isDark) Color(0xFF334155) else Color(0xFFCBD5E1)
     )
   ) {
     Box(
@@ -202,9 +203,10 @@ private fun SeedTasbeehInteractive(
       // Background subtle wood grain circle
       Canvas(
         modifier = Modifier
-          .size(290.dp)
+          .size(260.dp)
           .scale(scaleAnim.value)
-      ) {
+      )
+      {
         val center = Offset(size.width / 2f, size.height / 2f)
         val radius = size.width * 0.40f
 
@@ -318,7 +320,7 @@ private fun SeedTasbeehInteractive(
           letterSpacing = (-1).sp
         )
         Text(
-          text = "OF $target",
+          text = stringResource(R.string.of_target_format, target),
           fontSize = 13.sp,
           fontWeight = FontWeight.Bold,
           color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -330,7 +332,7 @@ private fun SeedTasbeehInteractive(
           shape = RoundedCornerShape(12.dp)
         ) {
           Text(
-            text = "TAP BEAD",
+            text = stringResource(R.string.tap_bead_caps),
             fontSize = 11.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0xFF059669),
@@ -361,13 +363,13 @@ private fun HandTasbeehInteractive(
   Card(
     modifier = modifier
       .fillMaxWidth()
-      .height(340.dp),
+      .height(300.dp),
     shape = RoundedCornerShape(24.dp),
     colors = CardDefaults.cardColors(
       containerColor = if (isDark) Color(0xFF0F172A) else Color(0xFFF8FAFC)
     ),
     border = androidx.compose.foundation.BorderStroke(
-      1.5.dp,
+      0.5.dp,
       if (isDark) Color(0xFF334155) else Color(0xFFCBD5E1)
     )
   ) {
@@ -408,27 +410,6 @@ private fun HandTasbeehInteractive(
           modifier = Modifier.fillMaxWidth()
         ) {
           // Metallic brand strip
-          Row(
-            modifier = Modifier
-              .fillMaxWidth()
-              .padding(horizontal = 8.dp, vertical = 4.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
-          ) {
-            Text(
-              text = "SAKINAH",
-              fontSize = 11.sp,
-              fontWeight = FontWeight.Bold,
-              color = Color(0xFFFBBF24),
-              letterSpacing = 2.sp
-            )
-            Text(
-              text = "TALLY 99",
-              fontSize = 9.sp,
-              fontWeight = FontWeight.Medium,
-              color = Color.White.copy(alpha = 0.6f)
-            )
-          }
 
           Spacer(modifier = Modifier.height(4.dp))
 
@@ -449,7 +430,7 @@ private fun HandTasbeehInteractive(
               verticalAlignment = Alignment.CenterVertically
             ) {
               Text(
-                text = "COUNT",
+                text = stringResource(R.string.count_caps),
                 fontSize = 9.sp,
                 fontWeight = FontWeight.Black,
                 color = Color(0xFF263320).copy(alpha = 0.6f)
@@ -509,7 +490,7 @@ private fun HandTasbeehInteractive(
                 modifier = Modifier.size(24.dp)
               )
               Text(
-                text = "COUNT",
+                text = stringResource(R.string.count_caps),
                 fontSize = 10.sp,
                 fontWeight = FontWeight.Black,
                 color = Color.White,
@@ -560,13 +541,13 @@ private fun BalloonsLineTasbeehInteractive(
   Card(
     modifier = modifier
       .fillMaxWidth()
-      .height(340.dp),
+      .height(300.dp),
     shape = RoundedCornerShape(24.dp),
     colors = CardDefaults.cardColors(
       containerColor = if (isDark) Color(0xFF0B132B) else Color(0xFFF0F9FF)
     ),
     border = androidx.compose.foundation.BorderStroke(
-      1.5.dp,
+      0.7.dp,
       if (isDark) Color(0xFF1C2541) else Color(0xFFBAE6FD)
     )
   ) {
@@ -585,14 +566,7 @@ private fun BalloonsLineTasbeehInteractive(
       ) {
         Column {
           Text(
-            text = "FLOATING BALLOONS",
-            fontSize = 11.sp,
-            fontWeight = FontWeight.Bold,
-            color = Color(0xFF0284C7),
-            letterSpacing = 1.5.sp
-          )
-          Text(
-            text = "$count / $target completed",
+            text = stringResource(R.string.count_target_completed_format, count, target),
             style = MaterialTheme.typography.bodyMedium,
             fontWeight = FontWeight.SemiBold
           )
@@ -602,7 +576,7 @@ private fun BalloonsLineTasbeehInteractive(
           shape = RoundedCornerShape(8.dp)
         ) {
           Text(
-            text = "TAP CENTER BALLOON",
+            text = stringResource(R.string.tap_center_balloon),
             fontSize = 10.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0xFF0369A1),
@@ -616,7 +590,7 @@ private fun BalloonsLineTasbeehInteractive(
         modifier = Modifier
           .fillMaxWidth()
           .padding(vertical = 12.dp),
-        horizontalArrangement = Arrangement.SpaceEvenly,
+        horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
       ) {
         // Display -2, -1, Current(0), +1, +2 relative positions
@@ -730,31 +704,31 @@ private fun BalloonsLineTasbeehInteractive(
         }
       }
 
-      // Tap instructions footer
-      Surface(
-        color = if (isDark) Color(0xFF1E293B) else Color.White,
-        shape = RoundedCornerShape(12.dp),
-        shadowElevation = 2.dp,
-        modifier = Modifier.fillMaxWidth()
-      ) {
-        Row(
-          modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
-          horizontalArrangement = Arrangement.SpaceBetween,
-          verticalAlignment = Alignment.CenterVertically
-        ) {
-          Text(
-            text = "Total Sessions Done: ${count / target}",
-            style = MaterialTheme.typography.bodySmall,
-            fontWeight = FontWeight.Medium
-          )
-          Text(
-            text = "Tap Center to Pop Next",
-            style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.Bold,
-            color = Color(0xFF0284C7)
-          )
-        }
-      }
+//      // Tap instructions footer
+//      Surface(
+//        color = if (isDark) Color(0xFF1E293B) else Color.White,
+//        shape = RoundedCornerShape(12.dp),
+//        shadowElevation = 2.dp,
+//        modifier = Modifier.fillMaxWidth()
+//      ) {
+//        Row(
+//          modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+//          horizontalArrangement = Arrangement.SpaceBetween,
+//          verticalAlignment = Alignment.CenterVertically
+//        ) {
+//          Text(
+//            text = stringResource(R.string.total_sessions_done_format, count / target),
+//            style = MaterialTheme.typography.bodySmall,
+//            fontWeight = FontWeight.Medium
+//          )
+//          Text(
+//            text = stringResource(R.string.tap_center_to_pop_next),
+//            style = MaterialTheme.typography.labelSmall,
+//            fontWeight = FontWeight.Bold,
+//            color = Color(0xFF0284C7)
+//          )
+//        }
+//      }
     }
   }
 }

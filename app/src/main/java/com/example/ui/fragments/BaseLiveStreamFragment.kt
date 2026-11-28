@@ -4,6 +4,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.view.View
+import androidx.annotation.StringRes
 import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import com.example.R
@@ -14,12 +15,14 @@ abstract class BaseLiveStreamFragment : BaseFragment<FragmentLiveStreamBinding>(
 
     protected val viewModel: SakinahViewModel by activityViewModels()
 
-    protected abstract val streamTitle: String
-    protected abstract val streamArabicTitle: String
-    protected abstract val locationName: String
-    protected abstract val channelName: String
+    // Each subclass provides string resource IDs instead of raw strings,
+    // so the system resolves them in the active locale automatically.
+    @get:StringRes protected abstract val streamTitleRes: Int
+    @get:StringRes protected abstract val streamArabicTitleRes: Int
+    @get:StringRes protected abstract val locationNameRes: Int
+    @get:StringRes protected abstract val channelNameRes: Int
+    @get:StringRes protected abstract val streamDescRes: Int
     protected abstract val youtubeUrl: String
-    protected abstract val streamDesc: String
     protected abstract val isMakkah: Boolean
 
     private var isPlaying = true
@@ -31,33 +34,23 @@ abstract class BaseLiveStreamFragment : BaseFragment<FragmentLiveStreamBinding>(
         binding.btnLiveBack.setOnClickListener {
             findNavController().navigateUp()
         }
-        binding.tvLiveTitle.text = streamTitle
-        binding.tvLiveArabicTitle.text = streamArabicTitle
+        binding.tvLiveTitle.text = getString(streamTitleRes)
+        binding.tvLiveArabicTitle.text = getString(streamArabicTitleRes)
 
         // Player card
         binding.tvLiveSiteEmoji.text = if (isMakkah) "🕋" else "🕌"
         binding.ivLiveSiteBg.setImageResource(
             if (isMakkah) R.drawable.makkah else R.drawable.madinah
         )
-        binding.tvLiveStreamStatus.text = "Streaming Live from $locationName"
+        binding.tvLiveStreamStatus.text = getString(
+            R.string.streaming_live_from_format,
+            getString(locationNameRes)
+        )
 
         // Info card
-        binding.tvLiveLocation.text = locationName
-        binding.tvLiveChannel.text = channelName
-        binding.tvLiveDesc.text = streamDesc
-
-        // Play / Pause toggle (UI only — no actual player)
-//        binding.btnLivePlayPause.setOnClickListener {
-//            isPlaying = !isPlaying
-//            binding.tvLiveStreamStatus.text =
-//                if (isPlaying) "Streaming Live from $locationName" else "Stream Paused"
-//            binding.btnLivePlayPause.setImageResource(
-//                if (isPlaying) android.R.drawable.ic_media_pause else android.R.drawable.ic_media_play
-//            )
-//        }
-
-        // Open on YouTube — icon button in player bar
-//        binding.btnLiveOpenYoutube.setOnClickListener { openYoutube() }
+        binding.tvLiveLocation.text = getString(locationNameRes)
+        binding.tvLiveChannel.text = getString(channelNameRes)
+        binding.tvLiveDesc.text = getString(streamDescRes)
 
         // Open on YouTube — row in info card
         binding.btnLiveOpenYoutubeRow.setOnClickListener { openYoutube() }

@@ -47,15 +47,15 @@
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
-                android:layout_marginEnd="12dp"
-                android:layout_weight="42"
+                android:layout_marginEnd="@dimen/_6sdp"
+                android:layout_weight="60"
                 android:gravity="center_horizontal"
                 android:orientation="vertical">
 
 
                     <androidx.constraintlayout.widget.ConstraintLayout
                         android:layout_width="wrap_content"
-                        android:layout_height="@dimen/_180sdp">
+                        android:layout_height="@dimen/_200sdp">
 
                         <com.google.android.material.imageview.ShapeableImageView
                             android:id="@+id/imageView"
@@ -76,8 +76,8 @@
                             android:letterSpacing="0.12"
                             android:layout_marginBottom="@dimen/_10sdp"
                             android:paddingHorizontal="14dp"
-                            android:paddingVertical="4dp"
-                            android:text="DEEN PREMIUM"
+                            android:paddingVertical="@dimen/_7sdp"
+                            android:text="@string/deen_premium"
                             android:textColor="@color/gold_accent"
                             android:textSize="10.5sp"
                             android:textStyle="bold"
@@ -87,11 +87,13 @@
 
                         <LinearLayout
                             android:id="@+id/linearLayout4"
-                            android:layout_width="wrap_content"
+                            android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:gravity="center"
+                            android:paddingVertical="@dimen/_5sdp"
+                            android:layout_marginHorizontal="@dimen/_5sdp"
                             android:orientation="horizontal"
-                            app:layout_constraintBottom_toBottomOf="@+id/imageView"
+                            app:layout_constraintBottom_toTopOf="@id/textView2"
                             app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintStart_toStartOf="parent">
 
@@ -99,22 +101,35 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="Elevate Your "
-                                android:paddingVertical="@dimen/_5sdp"
+                                android:text="Warship"
                                 android:textColor="@color/premium_text_hero"
-                                android:textSize="18sp"
+                                android:textSize="@dimen/_15sdp"
                                 android:textStyle="bold" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="Daily Worship"
-                                android:paddingVertical="@dimen/_5sdp"
+                                android:text=" Without Distractions"
                                 android:textColor="@color/gold_accent"
-                                android:textSize="18sp"
+                                android:textSize="@dimen/_15sdp"
                                 android:textStyle="bold" />
                         </LinearLayout>
+                        <TextView
+                            android:id="@+id/textView2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/_10sdp"
+                            android:fontFamily="@font/montserrat_family"
+                            android:gravity="center"
+                            android:lineSpacingExtra="2dp"
+                            android:text="Enjoy a peaceful, 100% Ads free experience"
+                            android:textColor="@color/premium_text_subtitle"
+                            android:textSize="@dimen/_9sdp"
+                            android:textStyle="bold"
+                            app:layout_constraintBottom_toBottomOf="@+id/imageView"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent" />
                     </androidx.constraintlayout.widget.ConstraintLayout>
 
 
@@ -129,7 +144,7 @@
                     android:fontFamily="@font/montserrat_family"
                     android:gravity="center"
                     android:lineSpacingExtra="2dp"
-                    android:text="Uninterrupted prayer times and accurate qibla"
+                    android:text="@string/premium_hero_subtitle"
                     android:textColor="@color/premium_text_subtitle"
                     android:textSize="11.5sp"
                     android:textStyle="bold" />
@@ -171,7 +186,7 @@
                             android:layout_marginTop="4dp"
                             android:fontFamily="@font/montserrat_family"
                             android:gravity="center"
-                            android:text="Ad-Free"
+                            android:text="@string/feature_ad_free_short"
                             android:textColor="@color/premium_text_feature"
                             android:textSize="11sp"
                             android:textStyle="bold" />
@@ -209,7 +224,7 @@
                             android:layout_marginTop="4dp"
                             android:fontFamily="@font/montserrat_family"
                             android:gravity="center"
-                            android:text="Fast Access"
+                            android:text="@string/feature_fast_access_short"
                             android:textColor="@color/premium_text_feature"
                             android:textSize="11sp"
                             android:textStyle="bold" />
@@ -257,7 +272,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="Monthly Plan"
+                            android:text="@string/monthly_plan"
                             android:textColor="@color/premium_text_card_title"
                             android:textSize="14sp"
                             android:textStyle="bold" />
@@ -267,7 +282,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="One month payment"
+                            android:text="@string/one_month_payment"
                             android:textColor="@color/premium_text_card_subtitle"
                             android:textSize="11sp" />
                     </LinearLayout>
@@ -291,7 +306,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="/ month"
+                            android:text="@string/per_month"
                             android:textColor="@color/premium_text_card_subtitle"
                             android:textSize="10sp" />
                     </LinearLayout>
@@ -336,7 +351,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="Lifetime Plan"
+                                android:text="@string/lifetime_plan_title"
                                 android:textColor="@color/premium_text_card_title"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
@@ -346,7 +361,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="One time payment"
+                                android:text="@string/one_time_payment_caps"
                                 android:textColor="@color/premium_text_card_subtitle"
                                 android:textSize="11sp" />
                         </LinearLayout>
@@ -370,7 +385,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="/ once"
+                                android:text="@string/per_once"
                                 android:textColor="@color/gold_accent"
                                 android:textSize="10sp" />
                         </LinearLayout>
@@ -385,7 +400,7 @@
                         android:letterSpacing="0.1"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="3dp"
-                        android:text="RECOMMENDED"
+                        android:text="@string/recommended"
                         android:textColor="@color/premium_recommended_badge_text"
                         android:textSize="9.5sp"
                         android:textStyle="bold" />
@@ -396,7 +411,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
-                    android:text="You will be charged once. Subscription will auto-renew. Cancel at any time."
+                    android:text="@string/premium_disclaimer_renew"
                     android:textColor="@color/premium_text_feature"
                     android:textSize="10sp" />
 
@@ -434,7 +449,7 @@
                             android:layout_weight="1"
                             android:fontFamily="@font/montserrat_family"
                             android:gravity="center"
-                            android:text="Continue"
+                            android:text="@string/btn_continue"
                             android:textColor="#FFFFFF"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -463,7 +478,7 @@
                             android:focusable="true"
                             android:fontFamily="@font/montserrat_family"
                             android:padding="4dp"
-                            android:text="Terms &amp; Conditions"
+                            android:text="@string/terms_and_conditions"
                             android:textColor="@color/premium_footer_link"
                             android:textSize="11sp" />
 
@@ -484,7 +499,7 @@
                             android:focusable="true"
                             android:fontFamily="@font/montserrat_family"
                             android:padding="4dp"
-                            android:text="Privacy Policy"
+                            android:text="@string/privacy_policy"
                             android:textColor="@color/premium_footer_link"
                             android:textSize="11sp" />
                     </LinearLayout>

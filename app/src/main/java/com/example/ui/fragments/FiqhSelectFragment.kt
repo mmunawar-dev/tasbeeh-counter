@@ -50,8 +50,8 @@ class FiqhSelectFragment : BaseFragment<FragmentFiqhSelectBinding>(FragmentFiqhS
       val itemBinding = ItemMadhabOptionBinding.inflate(inflater, binding.llMadhabContainer, false)
       val isSelected = madhab == selectedMadhab
 
-      itemBinding.tvMadhabName.text = madhab.displayName
-      itemBinding.tvMadhabSubtitle.text = madhab.subtitle
+      itemBinding.tvMadhabName.text = madhab.getDisplayName(requireContext())
+      itemBinding.tvMadhabSubtitle.text = madhab.getSubtitle(requireContext())
 
 //      if (madhab == Madhab.HANAFI) {
 //        itemBinding.tvMadhabRecommendedBadge.visibility = View.VISIBLE
@@ -93,8 +93,8 @@ class FiqhSelectFragment : BaseFragment<FragmentFiqhSelectBinding>(FragmentFiqhS
       val itemBinding = ItemCalculationMethodOptionBinding.inflate(inflater, binding.llMethodsContainer, false)
       val isSelected = method == selectedMethod
 
-      itemBinding.tvMethodName.text = method.displayName
-      itemBinding.tvMethodRegion.text = "Used in: ${method.recommendedRegion}"
+      itemBinding.tvMethodName.text = method.getDisplayName(requireContext())
+      itemBinding.tvMethodRegion.text = getString(R.string.used_in_format, method.getRecommendedRegion(requireContext()))
 
       val context = requireContext()
       if (isSelected) {

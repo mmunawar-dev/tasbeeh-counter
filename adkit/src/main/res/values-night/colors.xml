@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="adkit_ad_background">#FF1E1F22</color>
+    <color name="adkit_ad_stroke">#FF3C4043</color>
+    <color name="adkit_text_primary">#FFE8EAED</color>
+    <color name="adkit_text_secondary">#FFBDC1C6</color>
+    <color name="adkit_cta_background">#FF8AB4F8</color>
+    <color name="adkit_cta_text">#FF1F1F1F</color>
+    <color name="adkit_badge_background">#FFFDD663</color>
+    <color name="adkit_badge_text">#FF1F1F1F</color>
+    <color name="adkit_shimmer_block">#FF3C4043</color>
+</resources>

@@ -40,7 +40,7 @@ class CityAdapter(
 
       binding.tvCityName.text = city.name
       val gmtStr = if (city.timeZoneOffsetHours >= 0) "+${city.timeZoneOffsetHours.toInt()}" else "${city.timeZoneOffsetHours.toInt()}"
-      binding.tvCityCountryGmt.text = "${city.country} • GMT $gmtStr"
+      binding.tvCityCountryGmt.text = context.getString(R.string.city_country_gmt_format, city.country, gmtStr)
 
       if (isSelected) {
         binding.cardCity.setCardBackgroundColor(ContextCompat.getColor(context, R.color.surface_variant_light))

@@ -1,26 +1,23 @@
 package com.example.model
 
+import android.content.Context
+import androidx.annotation.StringRes
+import com.example.R
+
 enum class PrayerType(
   val englishName: String,
   val arabicName: String,
-  val urduName: String,
-  val isObligatory: Boolean
+  val isObligatory: Boolean,
+  @StringRes val nameRes: Int
 ) {
-  FAJR("Fajr", "الفجر", "فجر", true),
-  SUNRISE("Sunrise", "الشروق", "طلوع آفتاب", false),
-  DHUHR("Dhuhr", "الظهر", "ظہر", true),
-  ASR("Asr", "العصر", "عصر", true),
-  MAGHRIB("Maghrib", "المغرب", "مغرب", true),
-  ISHA("Isha", "العشاء", "عشاء", true);
+  FAJR("Fajr", "الفجر", true, R.string.prayer_fajr),
+  SUNRISE("Sunrise", "الشروق", false, R.string.prayer_sunrise),
+  DHUHR("Dhuhr", "الظهر", true, R.string.prayer_dhuhr),
+  ASR("Asr", "العصر", true, R.string.prayer_asr),
+  MAGHRIB("Maghrib", "المغرب", true, R.string.prayer_maghrib),
+  ISHA("Isha", "العشاء", true, R.string.prayer_isha);
 
-  fun localizedName(language: AppLanguage): String {
-    return when (language) {
-      AppLanguage.ENGLISH -> englishName
-      AppLanguage.URDU -> urduName
-      AppLanguage.ARABIC, AppLanguage.PERSIAN -> arabicName
-      else -> englishName
-    }
-  }
+  fun getName(context: Context): String = context.getString(nameRes)
 
   val iconRes: Int
     get() = when (this) {

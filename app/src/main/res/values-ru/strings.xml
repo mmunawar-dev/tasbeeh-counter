@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Sakinah</string>
+    <string name="app_name">Время Намаза и Тасбих</string>
     <string name="sakinah_plus">Sakinah Plus</string>
 
     <!-- General / Navigation -->
@@ -94,12 +94,8 @@
     <string name="tasbeeh_mode">РЕЖИМ ТАСБИХА</string>
     <string name="tap_to_increment">Коснитесь бусины или экрана для счёта</string>
 
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 
     <!-- Settings Screen Additional -->
-    <string name="sakinah_plus_vip">Sakinah Plus VIP</string>
-    <string name="sakinah_plus_vip_subtitle">Без рекламы, аудио азана и виджеты</string>
-    <string name="go_premium_arrow">Перейти на Premium →</string>
     <string name="fiqh_val_default">Ханафи • Карачи</string>
     <string name="prayer_notif_subtitle">Звуки азана, вибрация и сдвиг времени</string>
     <string name="share_subtitle">Поделитесь миром и умиротворением с близкими</string>
@@ -181,9 +177,9 @@
     <string name="official_broadcast">Официальное 24/7 HD вещание</string>
     <string name="live_badge_24_7">ПРЯМОЙ ЭФИР</string>
     <string name="watching_count">48.2 тыс. зрителей</string>
-    <string name="masjid_al_haram">Мечеть аль-Харам, Мекка</string>
+    <string name="masjid_al_haram">Масджид аль-Харам, Мекка</string>
     <string name="saudi_quran_tv">Saudi Quran TV (قناة القرآن الكريم)</string>
-    <string name="makkah_stream_desc">Круглосуточная трансляция намазов, тавафа и чтения Корана у Каабы.</string>
+    <string name="makkah_stream_desc">Непрерывная прямая трансляция 24/7 намазов, обхода Каабы (таваф) и чтения Корана из Священной Каабы.</string>
     <string name="watch_stream_youtube">Смотреть в Full HD на YouTube ↗</string>
 
     <!-- Premium Screen Extra -->
@@ -216,5 +212,764 @@
     <string name="yearly_billed_desc">$1.66 / мес при оплате за год</string>
     <string name="lifetime_sadaqah">Бессрочная садака-джария</string>
     <string name="lifetime_perpetual_desc">Постоянный доступ по единой цене</string>
+
+    <string name="splash_disclaimer">Это приложение может содержать рекламу.</string>
+    <string name="fajr">Фаджр</string>
+    <string name="dhuhr">Зухр</string>
+    <string name="asr">Аср</string>
+    <string name="maghrib">Магриб</string>
+    <string name="isha">Иша</string>
+    <string name="hanafi">Ханафи</string>
+    <string name="shafi_i_maliki_hanbali">Шафии, Малики, Ханбали</string>
+    <string name="notification_mode">Режим уведомлений</string>
+    <string name="madhab_method">Мазхаб / Метод</string>
+    <string name="calculation_source">Источник расчёта</string>
+    <string name="method_format">Метод: %1$s</string>
+    <string name="madhab_format">Мазхаб: %1$s</string>
+    <string name="hanafi_asr_desc">Аср начинается, когда тень вдвое длиннее предмета</string>
+    <string name="karachi_method_desc">Используется в: Пакистан, Бангладеш, Индия, Афганистан</string>
+    <string name="used_in_format">Используется в: %1$s</string>
+    <string name="masjid_al_haram_24_7">Масджид аль-Харам • 24/7</string>
+    <string name="al_masjid_an_nabawi_24_7">Масджид ан-Набави • 24/7</string>
+    <string name="ends_time_format">Заканчивается %1$s</string>
+    <string name="started_time_format">Начался %1$s</string>
+    <string name="starts_time_format">Начинается %1$s</string>
+    <string name="aladhan_api_source">%1$s • API Aladhan</string>
+    <string name="watch_on_youtube">Смотреть на YouTube</string>
+    <string name="full_hd_official_channel">Full HD • Официальный канал</string>
+    <string name="streaming_live_from_format">Прямая трансляция из %1$s</string>
+    <string name="starts_caps">НАЧАЛО</string>
+    <string name="ends_caps">КОНЕЦ</string>
+    <string name="sunnah_guidance">Руководство Сунны</string>
+    <string name="bearing_from_north_format">Азимут: %1$d° от Севера</string>
+    <string name="rotate_phone_format">Поверните телефон %1$s (%2$d° для выравнивания)</string>
+    <string name="choose_compass_style">Выбрать стиль компаса</string>
+    <string name="turn_left">Влево</string>
+    <string name="turn_right">Вправо</string>
+    <string name="kaaba_caps">КААБА</string>
+    <string name="qibla_caps">КИБЛА</string>
+    <string name="compass_classic_gold">Классическое золото</string>
+    <string name="compass_emerald_modern">Изумрудный современный</string>
+    <string name="compass_astrolabe">Исламский астролябий</string>
+    <string name="compass_kaaba_arrow">Стрела сокола Каабы</string>
+    <string name="compass_night_celestial">Небесный полуночный</string>
+    <string name="tasbeeh_mode_plus">+ РЕЖИМ ТАСБИХ</string>
+    <string name="quick_dhikr_switcher_plus">+ Быстрый переключатель зикра</string>
+    <string name="quick_dhikr_caps">БЫСТРЫЙ ЗИКР</string>
+    <string name="tasbeeh_lap_target_format">Круг %1$d • Цель %2$d</string>
+    <string name="tasbeeh_target_completed_format">МашаАллах! Цель %1$d достигнута! Начинается круг %2$d</string>
+    <string name="presets_count_format">%1$d пресетов</string>
+    <string name="counts_format">%1$d счётов</string>
+    <string name="tap_bead_caps">НАЖАТЬ БУСИНУ</string>
+    <string name="zikr_list">Список зикров</string>
+    <string name="select_dhikr_to_count">Выберите зикр для счёта</string>
+    <string name="tap_center_balloon">НАЖАТЬ ЦЕНТРАЛЬНЫЙ ШАРИК</string>
+    <string name="total_sessions_done_format">Всего сессий: %1$d</string>
+    <string name="tap_center_to_pop_next">Нажмите центр для следующего</string>
+    <string name="floating_balloons">ПЛАВАЮЩИЕ ШАРИКИ</string>
+    <string name="count_target_completed_format">%1$d / %2$d выполнено</string>
+    <string name="count_caps">СЧЁТ</string>
+    <string name="of_target_format">ИЗ %1$d</string>
+    <string name="style_seeds_title">Оливковые Чётки</string>
+    <string name="style_hand_title">Ручной Счётчик</string>
+    <string name="style_balloons_title">Плавающие Шары</string>
+    <string name="style_minimal_title">Минимальный Счётчик</string>
+    <string name="style_circular_title">Кольцо Чёток</string>
+    <string name="style_premium_title">Премиум Тёмный</string>
+    <string name="dhikr_trans_subhanallah">Слава Аллаху</string>
+    <string name="dhikr_trans_alhamdulillah">Хвала Аллаху</string>
+    <string name="dhikr_trans_allahuakbar">Аллах Велик</string>
+    <string name="dhikr_trans_lailahaillallah">Нет бога, кроме Аллаха</string>
+    <string name="dhikr_trans_astaghfirullah">Прошу прощения у Аллаха</string>
+    <string name="dhikr_trans_subhanallah_bihamdihi">Слава Аллаху и хвала Ему</string>
+    <string name="dhikr_trans_hawqala">Нет силы и мощи, кроме как от Аллаха</string>
+    <string name="dhikr_trans_salawat">О Аллах, пошли благословение Мухаммаду</string>
+    <string name="dhikr_trans_subhanallahiladheem">Слава Аллаху Великому</string>
+    <string name="dhikr_trans_hasbunallah">Нам достаточно Аллаха, Он лучший Покровитель</string>
+    <string name="dua_count_single">1 Дуа</string>
+    <string name="duas_count_format">%1$d дуа</string>
+    <string name="dua_cat_morning_evening">Утро &amp; Вечер</string>
+    <string name="dua_cat_desc_morning_evening">Божественная защита, духовный свет и благодарность на заре и в сумерках.</string>
+    <string name="dua_cat_prayer">Намаз &amp; После Салата</string>
+    <string name="dua_cat_desc_prayer">Мольбы в суджуде, руку, ташаххуде и зикр сунны после фардов.</string>
+    <string name="dua_cat_protection">Защита &amp; Прибежище</string>
+    <string name="dua_cat_desc_protection">Защита от сглаза, зависти, шайтана и невидимого вреда.</string>
+    <string name="dua_cat_forgiveness">Прощение &amp; Покаяние</string>
+    <string name="dua_cat_desc_forgiveness">Саййид аль-Истигфар и мольбы о Божественной милости.</string>
+    <string name="dua_cat_anxiety">Тревога &amp; Трудности</string>
+    <string name="dua_cat_desc_anxiety">Душевный покой и стойкость перед горем, бедой и долгами.</string>
+    <string name="dua_cat_sleep">Сон &amp; Ночь</string>
+    <string name="dua_cat_desc_sleep">Пробуждение с хвалой, отход ко сну в мире и ночная защита.</string>
+    <string name="dua_cat_travel">Путешествие</string>
+    <string name="dua_cat_desc_travel">Благословение в пути и безопасное возвращение домой.</string>
+    <string name="dua_cat_daily_life">Повседневная жизнь &amp; Еда</string>
+    <string name="dua_cat_desc_daily_life">Вход в дом, до и после еды, ежедневные привычки.</string>
+    <string name="dua_cat_quranic">Коранические дуа Раббана</string>
+    <string name="dua_cat_desc_quranic">Вечные мольбы, ниспосланные Аллахом в Благородном Коране.</string>
+    <string name="dua_cat_health">Здоровье &amp; Болезнь</string>
+    <string name="dua_cat_desc_health">Аутентичная Пророческая Рукья, исцеление и посещение больных.</string>
+    <string name="dua_cat_family">Родители &amp; Семья</string>
+    <string name="dua_cat_desc_family">Сострадание к родителям, праведный супруг и благословенные потомки.</string>
+    <string name="dua_cat_guidance">Руководство &amp; Истихара</string>
+    <string name="dua_cat_desc_guidance">Божественный совет для важных решений и твёрдость веры.</string>
+    <string name="listen_learn_reflect">Слушать • Учиться • Размышлять</string>
+    <string name="play_start_listening">Воспроизвести &amp; Слушать</string>
+    <string name="spiritual_significance">ДУХОВНОЕ ЗНАЧЕНИЕ</string>
+    <string name="name_number_format">ИМЯ #%1$d</string>
+    <string name="search_by_name_or_meaning">Поиск по имени или значению...</string>
+    <string name="search_results_format">РЕЗУЛЬТАТЫ ПОИСКА (%1$d)</string>
+    <string name="selected">Выбрано</string>
+    <string name="city_country_gmt_format">%1$s • GMT %2$s</string>
+    <string name="search_duas_hint">Поиск дуа или категорий...</string>
+    <string name="benefit_format">Польза: %1$s</string>
+    <string name="category_morning_evening">Утро &amp; Вечер</string>
+    <string name="category_morning_evening_desc">Ежедневная утренняя и вечерняя крепость верующего</string>
+    <string name="deen_premium">ДИН ПРЕМИУМ</string>
+    <string name="elevate_your">Возвысьте своё</string>
+    <string name="daily_worship">Ежедневное Поклонение</string>
+    <string name="premium_hero_subtitle">Непрерывное расписание намазов и точная Кибла</string>
+    <string name="feature_ad_free_exp">Работа без рекламы</string>
+    <string name="feature_ad_free_short">Без рекламы</string>
+    <string name="feature_fast_access">Молниеносный доступ</string>
+    <string name="feature_fast_access_short">Быстрый доступ</string>
+    <string name="feature_no_ads_forever">Никакой рекламы навсегда 💎</string>
+    <string name="feature_instant_load_times">Мгновенная загрузка\n(всегда)</string>
+    <string name="feature_faster_load_times">Более быстрая загрузка</string>
+    <string name="feature_early_access">Ранний доступ\nк функциям</string>
+    <string name="feature_multi_device_sync">Синхронизация на разных устройствах</string>
+    <string name="one_month_payment">Ежемесячный платёж</string>
+    <string name="one_time_payment_caps">Единовременный платёж</string>
+    <string name="lifetime_plan_title">Пожизненный план</string>
+    <string name="per_once">/ один раз</string>
+    <string name="recommended">РЕКОМЕНДУЕТСЯ</string>
+    <string name="premium_disclaimer_monthly">Плата взимается ежемесячно. Подписка автоматически продлевается. Отмените в любое время.</string>
+    <string name="premium_disclaimer_renew">Плата взимается один раз. Подписка автоматически продлевается. Отмените в любое время.</string>
+    <string name="btn_select_yearly">ВЫБРАТЬ ГОДОВОЙ</string>
+    <string name="btn_go_lifetime">ВЫБРАТЬ ПОЖИЗНЕННЫЙ</string>
+    <string name="onboarding_title_1_tag">ТОЧНЫЙ И ЛОКАЛИЗОВАННЫЙ</string>
+    <string name="onboarding_title_1">Узнайте Время Намаза</string>
+    <string name="onboarding_desc_1">Точное ежедневное расписание намазов, рассчитанное для вашего местоположения, положения солнца и предпочтений фикха.</string>
+    <string name="error_no_browser">На устройстве нет браузера</string>
+    <string name="rate_dialog_title">Оцените наше приложение</string>
+    <string name="rate_dialog_subtitle">Нажмите на звёзды, чтобы оценить нас в Google Play. Ваш отзыв помогает нам улучшаться!</string>
+    <string name="rate_dialog_btn_rate">Оценить</string>    <string name="style_active">✓ Активно</string>
+    <string name="tap_style_to_preview">Нажмите на любой стиль выше для предпросмотра, затем нажмите Применить</string>
+    <string name="notif_mode_sound">Будильник / Звук</string>
+    <string name="notif_mode_vibrate">Вибрация</string>
+    <string name="notif_mode_silent">Без звука</string>
+    <string name="notif_mode_off">Выкл</string>
+    <string name="tasbeeh_click_ring">Звонок</string>
+    <string name="madhab_hanafi_sub">Тень достигает двойной длины предмета</string>
+    <string name="madhab_hanafi_desc">Аср начинается позже, когда тень предмета становится вдвое больше его длины плюс полуденная тень.</string>
+    <string name="madhab_shafi_sub">Стандартная тень равна длине предмета</string>
+    <string name="madhab_shafi_desc">Аср начинается раньше, когда тень предмета равна его длине плюс полуденная тень.</string>
+    <string name="calc_karachi_name">Университет исламских наук, Карачи</string>
+    <string name="calc_karachi_short">Карачи</string>
+    <string name="calc_karachi_region">Пакистан, Индия, Бангладеш, Афганистан</string>
+    <string name="calc_umm_al_qura_name">Университет Умм аль-Кура, Мекка</string>
+    <string name="calc_umm_al_qura_short">Умм аль-Кура</string>
+    <string name="calc_umm_al_qura_region">Саудовская Аравия, Аравийский полуостров</string>
+    <string name="calc_mwl_name">Всемирная исламская лига</string>
+    <string name="calc_mwl_short">MWL</string>
+    <string name="calc_mwl_region">Европа, Дальний Восток, часть США</string>
+    <string name="calc_egypt_name">Египетское главное управление геодезии</string>
+    <string name="calc_egypt_short">Египетская геодезия</string>
+    <string name="calc_egypt_region">Египет, Африка, Сирия, Ливан</string>
+    <string name="calc_isna_name">Исламское общество Северной Америки</string>
+    <string name="calc_isna_short">ISNA</string>
+    <string name="calc_isna_region">Северная Америка (США и Канада)</string>
+    <string name="calc_dubai_name">Залив / Вакф Дубая</string>
+    <string name="calc_dubai_short">Вакф Дубая</string>
+    <string name="calc_dubai_region">ОАЭ, страны Персидского залива</string>
+    <string name="notif_prayer_time_title">Время намаза %1$s (%2$s)</string>
+    <string name="notif_prayer_time_body">Наступило время намаза %1$s в городе %2$s.</string>
+    <string name="onboarding_title_2">Поминайте Аллаха / Тасбих</string>
+    <string name="onboarding_desc_2">Совершайте ежедневный зикр с цифровым счётчиком тасбих, готовыми пресетами и отслеживанием целей.</string>
+    <string name="onboarding_title_2_tag">ЦИФРОВОЙ ТАСБИХ И ЗИКР</string>
+    <string name="onboarding_title_3">Кибла и руководство</string>
+    <string name="onboarding_desc_3">Найдите точное направление на Священную Каабу с помощью точного компаса, а также ежедневные дуа и исламский календарь.</string>
+    <string name="onboarding_title_3_tag">КОМПАС КИБЛЫ И ДУА</string>
+    <string name="continuing_with_plan_format">Продолжение с %1$s...</string>
+    <string name="terms_toast_message">Условия использования: исламский спутник без рекламы.</string>
+    <string name="privacy_toast_message">Политика конфиденциальности: мы уважаем вашу приватность и не продаём данные.</string>
+    <string name="added_to_favorites">Добавлено в избранное</string>
+    <string name="removed_from_favorites">Удалено из избранного</string>
+    <string name="reference_prefix">Источник: </string>
+    <string name="share_supplication">Поделиться дуа</string>
+
+    <!-- Dua Items Localized Strings -->
+
+    <!-- Morning: dua_morning_praise -->
+    <string name="dua_morning_praise_title">Утренняя хвала и суверенитет Аллаха</string>
+    <string name="dua_morning_praise_trans">Мы вошли в утро, а власть принадлежит Аллаху, и вся хвала Аллаху. Нет достойного поклонения, кроме одного лишь Аллаха, без соучастника. Ему принадлежат власть и хвала, и Он всё может. О Господь мой, прошу Тебя о благе этого дня и о том, что последует за ним, и прибегаю к Тебе от зла этого дня и того, что последует за ним. О Господь мой, прибегаю к Тебе от лени и тягот старости. О Господь мой, прибегаю к Тебе от наказания в Огне и наказания в могиле.</string>
+    <string name="dua_morning_praise_benefit">Укрепляет сердце в благодарности, осознании власти Аллаха и полном духовном прибежище на заре нового дня.</string>
+
+    <!-- Morning: dua_morning_bika_asbahna -->
+    <string name="dua_morning_bika_asbahna_title">Утверждение жизни и воскресения</string>
+    <string name="dua_morning_bika_asbahna_trans">О Аллах, Тобой мы вступаем в утро и Тобой входим в вечер, Тобой живём и Тобой умираем, и к Тебе возвращение.</string>
+    <string name="dua_morning_bika_asbahna_benefit">Читается каждое утро для обновления осознания того, что существование, пропитание и воскресение всецело зависят от Аллаха.</string>
+
+    <!-- Morning: dua_morning_afiyah_protection -->
+    <string name="dua_morning_afiyah_protection_title">Дуа о благополучии и защите со всех сторон</string>
+    <string name="dua_morning_afiyah_protection_trans">О Аллах, прошу Тебя о прощении и благополучии в этом мире и в будущей жизни. О Аллах, прошу Тебя о прощении и благополучии в моей религии, в моих мирских делах, в моей семье и в моём имуществе. О Аллах, прикрой мои недостатки и успокой мои страхи. О Аллах, защити меня спереди, сзади, справа, слева и сверху, и прибегаю к Твоему Величию от того, чтобы меня поглотили снизу.</string>
+    <string name="dua_morning_afiyah_protection_benefit">Посланник Аллаха (с.а.в.) никогда не оставлял этот всеобъемлющий щит с защитой шести сторон каждое утро и каждый вечер.</string>
+
+    <!-- Morning: dua_morning_contentment -->
+    <string name="dua_morning_contentment_title">Довольство Аллахом, исламом и Пророком</string>
+    <string name="dua_morning_contentment_trans">Я доволен Аллахом как Господом, исламом как религией и Мухаммадом (мир ему и благословение Аллаха) как Пророком.</string>
+    <string name="dua_morning_contentment_benefit">Кто произносит это трижды каждое утро и вечер, Аллах обязуется порадовать его в День воскресения.</string>
+
+    <!-- Morning: dua_morning_ya_hayyu -->
+    <string name="dua_morning_ya_hayyu_title">Мольба к Вечно Живому о полном руководстве</string>
+    <string name="dua_morning_ya_hayyu_trans">О Вечно Живой, О Самодостаточный, Твоей милостью прошу помощи. Исправь мне все мои дела и не оставляй меня наедине с самим собой даже на миг.</string>
+    <string name="dua_morning_ya_hayyu_benefit">Снимает беспомощность и гарантирует Божественную опеку над психологическим и духовным состоянием человека.</string>
+
+    <!-- Morning: dua_morning_hasbiyallah -->
+    <string name="dua_morning_hasbiyallah_title">Достаточность Аллаха (Хасбияллах)</string>
+    <string name="dua_morning_hasbiyallah_trans">Аллаха мне достаточно; нет достойного поклонения, кроме Него. На Него уповаю, и Он — Господь Великого Трона.</string>
+    <string name="dua_morning_hasbiyallah_benefit">Кто произносит это семь раз утром и вечером, Аллах избавит его от всего, что его заботит.</string>
+
+    <!-- Morning: dua_morning_bismillahil_ladhi -->
+    <string name="dua_morning_bismillahil_ladhi_title">Абсолютный щит от напастей</string>
+    <string name="dua_morning_bismillahil_ladhi_trans">С именем Аллаха, с именем Которого ничто не причинит вреда ни на земле, ни на небесах, и Он — Всеслышащий, Всезнающий.</string>
+    <string name="dua_morning_bismillahil_ladhi_benefit">Читается трижды утром и вечером — никакая внезапная беда или ядовитый вред не коснутся раба Аллаха.</string>
+
+    <!-- Morning: dua_morning_sayyid_istighfar_entry -->
+    <string name="dua_morning_sayyid_istighfar_entry_title">Саййид аль-Истигфар утром</string>
+    <string name="dua_morning_sayyid_istighfar_entry_trans">О Аллах, Ты мой Господь, нет достойного поклонения, кроме Тебя. Ты создал меня, и я — Твой раб, и я держусь Твоего завета и обещания настолько, насколько могу. Прибегаю к Тебе от зла того, что я совершил. Признаю Твою милость ко мне и признаю свой грех, прости же меня, ибо никто не прощает грехи, кроме Тебя.</string>
+    <string name="dua_morning_sayyid_istighfar_entry_benefit">Если произнести это с убеждённостью утром и умереть в этот день, войдёт в Рай.</string>
+
+    <!-- Prayer: dua_prayer_istiftah -->
+    <string name="dua_prayer_istiftah_title">Начальное дуа намаза (Дуа аль-Истифтах)</string>
+    <string name="dua_prayer_istiftah_trans">Слава Тебе, о Аллах, и хвала Тебе. Благословенно Имя Твоё, возвышено Твоё величие, и нет достойного поклонения, кроме Тебя.</string>
+    <string name="dua_prayer_istiftah_benefit">Читается после открывающего такбира и до суры аль-Фатиха в обязательных и добровольных намазах.</string>
+
+    <!-- Prayer: dua_prayer_ruku -->
+    <string name="dua_prayer_ruku_title">Дуа в руку (поклоне)</string>
+    <string name="dua_prayer_ruku_trans">Слава моему Господу Великому.</string>
+    <string name="dua_prayer_ruku_benefit">Произносится трижды (или более) во время поясного поклона в глубоком смирении перед Величием Аллаха.</string>
+
+    <!-- Prayer: dua_prayer_rising_ruku -->
+    <string name="dua_prayer_rising_ruku_title">Хвала при выпрямлении из руку</string>
+    <string name="dua_prayer_rising_ruku_trans">Господь наш, Тебе принадлежит вся хвала — хвала обильная, благая и благословенная.</string>
+    <string name="dua_prayer_rising_ruku_benefit">Пророк (с.а.в.) увидел более тридцати ангелов, спешащих записать первыми эту величественную хвалу.</string>
+
+    <!-- Prayer: dua_prayer_sujood -->
+    <string name="dua_prayer_sujood_title">Дуа в суджуде (земном поклоне)</string>
+    <string name="dua_prayer_sujood_trans">Слава моему Господу Всевышнему.</string>
+    <string name="dua_prayer_sujood_benefit">Произносится трижды (или более) в суджуде — наиближайшем положении раба к его Создателю.</string>
+
+    <!-- Prayer: dua_prayer_sujood_forgiveness -->
+    <string name="dua_prayer_sujood_forgiveness_title">Дуа о полном прощении в суджуде</string>
+    <string name="dua_prayer_sujood_forgiveness_trans">О Аллах, прости мне все мои грехи — малые и великие, первые и последние, явные и тайные.</string>
+    <string name="dua_prayer_sujood_forgiveness_benefit">Всеобъемлющее Пророческое дуа в суджуде, очищающее от каждой категории прегрешений.</string>
+
+    <!-- Prayer: dua_prayer_between_sujood -->
+    <string name="dua_prayer_between_sujood_title">Дуа между двумя суджудами (джальса)</string>
+    <string name="dua_prayer_between_sujood_trans">Господи, прости меня, Господи, прости меня. О Аллах, прости меня, помилуй меня, даруй мне благополучие, наставь меня на прямой путь и наделй меня уделом.</string>
+    <string name="dua_prayer_between_sujood_benefit">Включает духовное прощение, телесное благополучие, Божественное руководство и дозволенный удел.</string>
+
+    <!-- Prayer: dua_prayer_before_tasleem -->
+    <string name="dua_prayer_before_tasleem_title">Защита от четырёх зол перед таслимом</string>
+    <string name="dua_prayer_before_tasleem_trans">О Аллах, прибегаю к Тебе от наказания Ада, от наказания в могиле, от искушений жизни и смерти, и от злого испытания Лжемессии (Даджджала).</string>
+    <string name="dua_prayer_before_tasleem_benefit">Пророк (с.а.в.) настоятельно наставлял читать это после последнего ташаххуда перед завершением намаза.</string>
+
+    <!-- Prayer: dua_prayer_after_tasleem -->
+    <string name="dua_prayer_after_tasleem_title">Дуа сразу после таслима</string>
+    <string name="dua_prayer_after_tasleem_trans">Прошу прощения у Аллаха (трижды). О Аллах, Ты — Мир, и от Тебя исходит мир. Благословен Ты, о Обладатель Величия и Щедрости.</string>
+    <string name="dua_prayer_after_tasleem_benefit">Первый зикр сунны, произносимый по завершении каждого обязательного намаза.</string>
+
+    <!-- Prayer: dua_prayer_muadh_dhikr -->
+    <string name="dua_prayer_muadh_dhikr_title">Дуа о помощи в поклонении (Муаз)</string>
+    <string name="dua_prayer_muadh_dhikr_trans">О Аллах, помоги мне поминать Тебя, благодарить Тебя и поклоняться Тебе наилучшим образом.</string>
+    <string name="dua_prayer_muadh_dhikr_benefit">Пророк (с.а.в.) с любовью держал руку Муаза ибн Джабаля и наставлял его никогда не оставлять это после каждого намаза.</string>
+
+    <!-- Protection: dua_protection_ayat_kursi -->
+    <string name="dua_protection_ayat_kursi_title">Аят аль-Курси (Аят Трона)</string>
+    <string name="dua_protection_ayat_kursi_trans">Аллах! Нет достойного поклонения, кроме Него, Вечно Живого, Всеподдерживающего. Ни дремота, ни сон не овладевают Им. Ему принадлежит всё, что на небесах и что на земле. Кто заступится перед Ним без Его дозволения? Он знает то, что было до них, и то, что будет после них; они же не постигают ничего из Его знания, кроме того, что Он пожелает. Его Курси объемлет небеса и землю, и не тяготит Его их сохранение. Он — Всевышний, Великий.</string>
+    <string name="dua_protection_ayat_kursi_benefit">Величайший аят Корана. Кто прочтёт его после каждого намаза, между ним и Раем не будет преграды, кроме смерти.</string>
+
+    <!-- Protection: dua_protection_evil_eye_children -->
+    <string name="dua_protection_evil_eye_children_title">Защита от сглаза и шайтанов</string>
+    <string name="dua_protection_evil_eye_children_trans">Прибегаю к совершенным словам Аллаха от каждого шайтана и ядовитого гада, и от каждого завистливого вредоносного взгляда.</string>
+    <string name="dua_protection_evil_eye_children_benefit">Эту мольбу Пророк Ибрахим читал над Исхаком и Исмаилом, а Пророк Мухаммад (с.а.в.) — над аль-Хасаном и аль-Хусайном.</string>
+
+    <!-- Protection: dua_protection_three_times -->
+    <string name="dua_protection_three_times_title">Защита именем Аллаха</string>
+    <string name="dua_protection_three_times_trans">С именем Аллаха, с именем Которого ничто не причинит вреда ни на земле, ни на небесах, и Он — Всеслышащий, Всезнающий.</string>
+    <string name="dua_protection_three_times_benefit">Полностью оберегает верующего от вреда, ядов и неожиданных несчастий, если прочитать трижды.</string>
+
+    <!-- Protection: dua_protection_words_of_allah -->
+    <string name="dua_protection_words_of_allah_title">Прибежище в совершенных словах Аллаха</string>
+    <string name="dua_protection_words_of_allah_trans">Прибегаю к совершенным словам Аллаха от зла того, что Он сотворил.</string>
+    <string name="dua_protection_words_of_allah_benefit">Кто остановится на каком-либо месте и произнесёт это, ничто не навредит ему, пока он не покинет это место.</string>
+
+    <!-- Protection: dua_protection_leaving_home -->
+    <string name="dua_protection_leaving_home_title">Дуа при выходе из дома</string>
+    <string name="dua_protection_leaving_home_trans">С именем Аллаха, уповаю на Аллаха; нет силы и мощи, кроме как от Аллаха.</string>
+    <string name="dua_protection_leaving_home_benefit">Ангелы говорят верующему: «Ты наставлен, защищён и оберегаем», — и шайтан удаляется с его пути.</string>
+
+    <!-- Protection: dua_protection_evil_companions -->
+    <string name="dua_protection_evil_companions_title">Защита от разрушительных соседей и предателей</string>
+    <string name="dua_protection_evil_companions_trans">О Аллах, прибегаю к Тебе от злого соседа, от товарища, который поседит меня прежде старости, от ребёнка, который станет надо мной господином, от богатства, которое стало для меня мучением, и от лживого друга, чьи глаза следят за мной, а сердце наблюдает за мной: если видит хорошее — скрывает, если видит плохое — разносит.</string>
+    <string name="dua_protection_evil_companions_benefit">Защищает от токсичных социальных связей, клеветы, бытовых мучений и предателей.</string>
+
+    <!-- Forgiveness: dua_sayyid_istighfar -->
+    <string name="dua_sayyid_istighfar_title">Саййид аль-Истигфар (Господин прощения)</string>
+    <string name="dua_sayyid_istighfar_trans">О Аллах, Ты мой Господь, нет достойного поклонения, кроме Тебя. Ты создал меня, и я — Твой раб, и я держусь Твоего завета и обещания настолько, насколько могу. Прибегаю к Тебе от зла того, что я совершил. Признаю Твою милость ко мне и признаю свой грех, прости же меня, ибо никто не прощает грехи, кроме Тебя.</string>
+    <string name="dua_sayyid_istighfar_benefit">Высочайшая формула покаяния. Гарантирует Рай тому, кто произнесёт её с искренним убеждением.</string>
+
+    <!-- Forgiveness: dua_forgiveness_yunus -->
+    <string name="dua_forgiveness_yunus_title">Дуа Пророка Юнуса (Зуннуна) во чреве кита</string>
+    <string name="dua_forgiveness_yunus_trans">Нет достойного поклонения, кроме Тебя, слава Тебе! Воистину, я был из числа несправедливых.</string>
+    <string name="dua_forgiveness_yunus_benefit">Ни один верующий не взывает к Аллаху этой мольбой в трудности или беде, кроме как Аллах облегчает его положение.</string>
+
+    <!-- Forgiveness: dua_forgiveness_adam_hawwa -->
+    <string name="dua_forgiveness_adam_hawwa_title">Дуа Адама и Хаввы о искреннем покаянии</string>
+    <string name="dua_forgiveness_adam_hawwa_trans">Господь наш! Мы поступили несправедливо с собой. Если Ты не простишь нас и не помилуешь нас, мы окажемся среди потерпевших урон.</string>
+    <string name="dua_forgiveness_adam_hawwa_benefit">Первые слова сокрушения, которые Аллах научил Адама и Хаввау, когда они просили Его прощения.</string>
+
+    <!-- Forgiveness: dua_forgiveness_abu_bakr -->
+    <string name="dua_forgiveness_abu_bakr_title">Дуа, переданное Абу Бакру ас-Сыддику</string>
+    <string name="dua_forgiveness_abu_bakr_trans">О Аллах, я причинил душе своей великую несправедливость, а прощает грехи только Ты. Прости же меня прощением от Тебя и помилуй меня; воистину Ты — Прощающий, Милосердный.</string>
+    <string name="dua_forgiveness_abu_bakr_benefit">Непосредственно передано Посланником Аллаха (с.а.в.) Абу Бакру для чтения в намазе.</string>
+
+    <!-- Forgiveness: dua_forgiveness_general_cleansing -->
+    <string name="dua_forgiveness_general_cleansing_title">Истигфар для полного стирания прошлых грехов</string>
+    <string name="dua_forgiveness_general_cleansing_trans">Прошу прощения у Аллаха Великого, кроме Которого нет достойного поклонения, Вечно Живого, Всеподдерживающего, и каюсь Ему.</string>
+    <string name="dua_forgiveness_general_cleansing_benefit">Кто произнесёт это, его грехи будут прощены, даже если он бежал с поля боя.</string>
+
+    <!-- Forgiveness: dua_forgiveness_kaffaratul_majlis -->
+    <string name="dua_forgiveness_kaffaratul_majlis_title">Искупление грехов собрания (Каффарату-ль-Маджлис)</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_trans">Слава Тебе, о Аллах, и хвала Тебе. Свидетельствую, что нет достойного поклонения, кроме Тебя. Прошу Твоего прощения и каюсь Тебе.</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_benefit">Искупает каждое праздное слово, оплошность или пустословие, имевшее место на любом собрании.</string>
+
+    <!-- Anxiety: dua_anxiety_relief -->
+    <string name="dua_anxiety_relief_title">Дуа от горя, лени и долгов</string>
+    <string name="dua_anxiety_relief_trans">О Аллах, прибегаю к Тебе от тревоги и горя, от немощи и лени, от трусости и скупости, от бремени долга и от власти людей надо мной.</string>
+    <string name="dua_anxiety_relief_benefit">Всеобъемлющая мольба для эмоционального покоя, продуктивности, финансовой свободы и достоинства.</string>
+
+    <!-- Anxiety: dua_anxiety_karb -->
+    <string name="dua_anxiety_karb_title">Дуа при тяжком бедствии (Дуа аль-Карб)</string>
+    <string name="dua_anxiety_karb_trans">Нет достойного поклонения, кроме Аллаха, Великого, Кроткого. Нет достойного поклонения, кроме Аллаха, Господа Великого Трона. Нет достойного поклонения, кроме Аллаха, Господа небес и земли, и Господа Благородного Трона.</string>
+    <string name="dua_anxiety_karb_benefit">Пророк (с.а.в.) читал это всякий раз, когда его охватывало сильное душевное смятение или кризис.</string>
+
+    <!-- Anxiety: dua_anxiety_making_hard_easy -->
+    <string name="dua_anxiety_making_hard_easy_title">Дуа, когда что-то становится трудным</string>
+    <string name="dua_anxiety_making_hard_easy_trans">О Аллах, нет ничего лёгкого, кроме того, что Ты делаешь лёгким, и Ты делаешь трудное лёгким, если Ты того пожелаешь.</string>
+    <string name="dua_anxiety_making_hard_easy_benefit">Читается перед сложными экзаменами, трудными задачами, тяжёлыми собеседованиями и непростыми препятствиями.</string>
+
+    <!-- Anxiety: dua_anxiety_debt_settlement -->
+    <string name="dua_anxiety_debt_settlement_title">Дуа об освобождении от долга</string>
+    <string name="dua_anxiety_debt_settlement_trans">О Аллах, сделай так, чтобы дозволенное обеспечило меня от запретного, и обогати меня Своей щедростью от нужды в ком-либо, кроме Тебя.</string>
+    <string name="dua_anxiety_debt_settlement_benefit">Али (да будет доволен им Аллах) сказал: «Даже если твой долг как гора Сир, Аллах выплатит его вместо тебя».</string>
+
+    <!-- Anxiety: dua_anxiety_rahmataka_arju -->
+    <string name="dua_anxiety_rahmataka_arju_title">Мольба о Божественной милости во всех делах</string>
+    <string name="dua_anxiety_rahmataka_arju_trans">О Аллах, Твоей милости я надеюсь, не оставляй же меня наедине с собой даже на миг. Исправь мне все мои дела; нет достойного поклонения, кроме Тебя.</string>
+    <string name="dua_anxiety_rahmataka_arju_benefit">Мольба опечаленного; защищает сердце от беспомощности, отчаяния и депрессии.</string>
+
+    <!-- Anxiety: dua_anxiety_in_affliction -->
+    <string name="dua_anxiety_in_affliction_title">Дуа при получении тревожных известий или утрате</string>
+    <string name="dua_anxiety_in_affliction_trans">Воистину, мы принадлежим Аллаху и воистину к Нему возвращаемся. О Аллах, вознагради меня в моей беде и дай мне взамен нечто лучшее.</string>
+    <string name="dua_anxiety_in_affliction_benefit">Умм Салама произнесла это после смерти Абу Салама, и Аллах даровал ей в мужья Пророка Мухаммада (с.а.в.).</string>
+
+    <!-- Sleep: dua_sleep_dua -->
+    <string name="dua_sleep_dua_title">Дуа перед сном</string>
+    <string name="dua_sleep_dua_trans">Твоим именем, о Аллах, умираю и живу.</string>
+    <string name="dua_sleep_dua_benefit">Вверяет душу Аллаху перед погружением в сон — малую смерть.</string>
+
+    <!-- Sleep: dua_sleep_side_dusting -->
+    <string name="dua_sleep_side_dusting_title">Дуа при укладывании на правый бок</string>
+    <string name="dua_sleep_side_dusting_trans">Твоим именем, Господь мой, я кладу бок свой, и Твоим именем поднимаю его. Если заберёшь мою душу, помилуй её, а если отошлёшь её обратно, защити её, как защищаешь Своих праведных рабов.</string>
+    <string name="dua_sleep_side_dusting_benefit">Сунна-дуа, читаемое при отряхивании постели трижды перед сном на правом боку.</string>
+
+    <!-- Sleep: dua_sleep_fitrah_surrender -->
+    <string name="dua_sleep_fitrah_surrender_title">Полная покорность души (дуа на фитру)</string>
+    <string name="dua_sleep_fitrah_surrender_trans">О Аллах, я вверил Тебе душу свою, поручил Тебе свои дела, обратил к Тебе лицо своё и опёрся спиной на Тебя из стремления к Тебе и страха перед Тобой. Нет прибежища и спасения от Тебя, кроме как у Тебя. Я верую в Твою Книгу, которую Ты ниспослал, и в Твоего Пророка, которого Ты отправил.</string>
+    <string name="dua_sleep_fitrah_surrender_benefit">Пророк (с.а.в.) велел, чтобы это были самые последние слова перед сном; кто умрёт этой ночью, умрёт с чистой верой.</string>
+
+    <!-- Sleep: dua_sleep_waking_up -->
+    <string name="dua_sleep_waking_up_title">Дуа при пробуждении</string>
+    <string name="dua_sleep_waking_up_trans">Хвала Аллаху, Который оживил нас после того, как умертвил нас, и к Нему возвращение.</string>
+    <string name="dua_sleep_waking_up_benefit">Первый вдох благодарности, встречающий новый день жизни и возможность совершить добро.</string>
+
+    <!-- Sleep: dua_sleep_turning_restless -->
+    <string name="dua_sleep_turning_restless_title">Дуа при беспокойном сне или переворачивании</string>
+    <string name="dua_sleep_turning_restless_trans">Нет достойного поклонения, кроме Аллаха, Единого, Всепокоряющего, Господа небес и земли и того, что между ними, Могущественного, Всепрощающего.</string>
+    <string name="dua_sleep_turning_restless_benefit">Пророк (с.а.в.) читал это всякий раз, когда просыпался и переворачивался ночью.</string>
+
+    <!-- Travel: dua_travel_dua -->
+    <string name="dua_travel_dua_title">Дуа при отправлении в путь (посадка в транспорт)</string>
+    <string name="dua_travel_dua_trans">Слава Тому, Кто подчинил нам это, тогда как сами мы не смогли бы этого сделать, и воистину к Господу нашему мы вернёмся.</string>
+    <string name="dua_travel_dua_benefit">Читается при посадке в любое транспортное средство — машину, самолёт, поезд или судно.</string>
+
+    <!-- Travel: dua_travel_complete_journey -->
+    <string name="dua_travel_complete_journey_title">Полное дуа путника для защиты</string>
+    <string name="dua_travel_complete_journey_trans">О Аллах, просим Тебя в этом путешествии о праведности и богобоязненности и о деяниях, которые Ты одобришь. О Аллах, облегчи нам это путешествие и сократи его расстояние. О Аллах, Ты — Спутник в пути и Хранитель семьи. О Аллах, прибегаю к Тебе от тягот пути, от удручающих зрелищ и от дурного возвращения в имущество и семью.</string>
+    <string name="dua_travel_complete_journey_benefit">Окружает путника, транспорт, багаж и оставшихся дома близких Божественной защитой.</string>
+
+    <!-- Travel: dua_travel_entrusting_resident -->
+    <string name="dua_travel_entrusting_resident_title">Дуа путника, вверяющего остающихся дома</string>
+    <string name="dua_travel_entrusting_resident_trans">Вверяю тебя Аллаху, Чьи вклады никогда не пропадают.</string>
+    <string name="dua_travel_entrusting_resident_benefit">Всё, что вверено заботе Всемогущего, сохраняется от гибели и вреда.</string>
+
+    <!-- Travel: dua_travel_return_home -->
+    <string name="dua_travel_return_home_title">Дуа при благополучном возвращении из путешествия</string>
+    <string name="dua_travel_return_home_trans">Мы возвращаемся, кающимися, поклоняющимися и хвалящими нашего Господа.</string>
+    <string name="dua_travel_return_home_benefit">Читается по прибытии обратно в родной город или дом после путешествия.</string>
+
+    <!-- Travel: dua_travel_entering_town -->
+    <string name="dua_travel_entering_town_title">Дуа при въезде в новый город или место</string>
+    <string name="dua_travel_entering_town_trans">О Аллах, Господь семи небес и того, что они осеняют, Господь семи земель и того, что они несут, Господь шайтанов и тех, кого они вводят в заблуждение, и Господь ветров и того, что они несут: прошу Тебя о благе этого города и благе его жителей и благе того, что в нём; и прибегаю к Тебе от его зла, зла его жителей и зла того, что в нём.</string>
+    <string name="dua_travel_entering_town_benefit">Защищает путника от иноземных болезней, нечестных жителей и несчастий в новом месте назначения.</string>
+
+    <!-- Food: dua_food_before_eating -->
+    <string name="dua_food_before_eating_title">Дуа перед едой и питьём</string>
+    <string name="dua_food_before_eating_trans">С именем Аллаха. О Аллах, благослови нам то, чем Ты нас наделил, и убереги нас от наказания Огнём.</string>
+    <string name="dua_food_before_eating_benefit">Призывает баракят в еду, питает тело и не позволяет шайтану участвовать в трапезе.</string>
+
+    <!-- Food: dua_food_forgot_bismillah -->
+    <string name="dua_food_forgot_bismillah_title">Если забыл «Бисмиллях» в начале трапезы</string>
+    <string name="dua_food_forgot_bismillah_trans">С именем Аллаха — в начале его и в конце.</string>
+    <string name="dua_food_forgot_bismillah_benefit">Восстанавливает Божественное благословение трапезы, даже если вспомнил в середине еды.</string>
+
+    <!-- Food: dua_food_after_eating -->
+    <string name="dua_food_after_eating_title">Дуа после окончания трапезы (прощаются прошлые грехи)</string>
+    <string name="dua_food_after_eating_trans">Хвала Аллаху, Который накормил меня этим и наделил им меня без всякой силы и мощи с моей стороны.</string>
+    <string name="dua_food_after_eating_benefit">Пророк (с.а.в.) сказал: кто произнесёт это после еды, ему будут прощены прошлые малые грехи.</string>
+
+    <!-- Daily: dua_daily_washroom_enter -->
+    <string name="dua_daily_washroom_enter_title">Дуа перед входом в туалет</string>
+    <string name="dua_daily_washroom_enter_trans">С именем Аллаха. О Аллах, прибегаю к Тебе от нечистых джиннов мужского и женского пола.</string>
+    <string name="dua_daily_washroom_enter_benefit">Устанавливает духовную завесу между человеческой стыдливостью и взором невидимых джиннов.</string>
+
+    <!-- Daily: dua_daily_washroom_exit -->
+    <string name="dua_daily_washroom_exit_title">Дуа после выхода из туалета</string>
+    <string name="dua_daily_washroom_exit_trans">Прошу Твоего прощения. Хвала Аллаху, Который удалил от меня вредное и даровал мне облегчение и здоровье.</string>
+    <string name="dua_daily_washroom_exit_benefit">Выражает глубокую благодарность за чудо пищеварительного очищения и телесного здоровья.</string>
+
+    <!-- Daily: dua_daily_enter_home -->
+    <string name="dua_daily_enter_home_title">Дуа при входе в дом</string>
+    <string name="dua_daily_enter_home_trans">Именем Аллаха входим, именем Аллаха выходим и на Господа нашего уповаем.</string>
+    <string name="dua_daily_enter_home_benefit">Не позволяет шайтану войти в дом и провести ночь с семьёй.</string>
+
+    <!-- Daily: dua_daily_wearing_clothes -->
+    <string name="dua_daily_wearing_clothes_title">Дуа при надевании новой одежды</string>
+    <string name="dua_daily_wearing_clothes_trans">Хвала Аллаху, Который одел меня в это и наделил им меня без всякой силы и мощи с моей стороны.</string>
+    <string name="dua_daily_wearing_clothes_benefit">Воспитывает смирение, благодарность за прикрытие срама и искупает прошлые упущения.</string>
+
+    <!-- Quranic: dua_quranic_rabbana_atina -->
+    <string name="dua_quranic_rabbana_atina_title">Благо в обоих мирах (Раббана атина)</string>
+    <string name="dua_quranic_rabbana_atina_trans">Господь наш, дай нам в этом мире благо и в будущей жизни благо, и защити нас от наказания Огнём.</string>
+    <string name="dua_quranic_rabbana_atina_benefit">Самое частое дуа Пророка Мухаммада (с.а.в.), объединяющее всё благо этой жизни и следующей.</string>
+
+    <!-- Quranic: dua_quranic_la_tuzigh -->
+    <string name="dua_quranic_la_tuzigh_title">Стойкость сердца перед отклонением</string>
+    <string name="dua_quranic_la_tuzigh_trans">Господь наш! Не дай сердцам нашим уклониться от истины после того, как Ты наставил нас, и даруй нам Свою милость, ибо Ты — Дарующий.</string>
+    <string name="dua_quranic_la_tuzigh_benefit">Сохраняет сердце от сомнений, лицемерия, смятения и духовного упадка.</string>
+
+    <!-- Quranic: dua_quranic_zidni_ilma -->
+    <string name="dua_quranic_zidni_ilma_title">Дуа об умножении знания</string>
+    <string name="dua_quranic_zidni_ilma_trans">Господь мой! Прибавь мне полезных знаний.</string>
+    <string name="dua_quranic_zidni_ilma_benefit">Единственная мирская вещь, относительно которой Аллах непосредственно повелел Своему Пророку (с.а.в.) просить об увеличении.</string>
+
+    <!-- Quranic: dua_quranic_patience_firmness -->
+    <string name="dua_quranic_patience_firmness_title">Терпение и победа над невзгодами</string>
+    <string name="dua_quranic_patience_firmness_trans">Господь наш! Пролей на нас терпение, укрепи наши стопы и помоги нам одержать победу над неверующим народом.</string>
+    <string name="dua_quranic_patience_firmness_benefit">Эту мольбу возносило праведное войско Талута против Джалута; вдохновляет мужество и непоколебимую веру.</string>
+
+    <!-- Quranic: dua_quranic_perfect_light -->
+    <string name="dua_quranic_perfect_light_title">Завершение света в День воскресения</string>
+    <string name="dua_quranic_perfect_light_trans">Господь наш, заверши наш свет для нас и прости нас; воистину Ты на всё Способен.</string>
+    <string name="dua_quranic_perfect_light_benefit">Мольба верующих, идущих по Сырату, когда гаснет свет лицемеров.</string>
+
+    <!-- Quranic: dua_quranic_musa_speech -->
+    <string name="dua_quranic_musa_speech_title">Лёгкость в делах и красноречие (Пророк Муса)</string>
+    <string name="dua_quranic_musa_speech_trans">Господь мой! Расширь для меня грудь мою и облегчи мне моё дело, и развяжи узел на языке моём, чтобы они понимали мою речь.</string>
+    <string name="dua_quranic_musa_speech_benefit">Снимает тревогу перед презентациями, речами, экзаменами и пугающими обязанностями.</string>
+
+    <!-- Health: dua_health_ayyoob_healing -->
+    <string name="dua_health_ayyoob_healing_title">Мольба Пророка Айюба об исцелении</string>
+    <string name="dua_health_ayyoob_healing_trans">Поистине, постигла меня беда, и Ты — Милосерднейший из милосердных.</string>
+    <string name="dua_health_ayyoob_healing_benefit">Смиренная мольба, через которую Аллах исцелил Пророка Айюба после многолетней тяжкой болезни.</string>
+
+    <!-- Health: dua_health_prophetic_ruqyah -->
+    <string name="dua_health_prophetic_ruqyah_title">Пророческая Рукья при болезни (Адхибиль-ба с)</string>
+    <string name="dua_health_prophetic_ruqyah_trans">О Аллах, Господь людей, устрани болезнь и исцели; Ты — Исцелитель, нет исцеления, кроме Твоего, — исцеление, после которого не остаётся болезни.</string>
+    <string name="dua_health_prophetic_ruqyah_benefit">Посланник Аллаха (с.а.в.) читал это, нежно проводя правой рукой по больному.</string>
+
+    <!-- Health: dua_health_hand_on_pain -->
+    <string name="dua_health_hand_on_pain_title">Возложение руки на место телесной боли</string>
+    <string name="dua_health_hand_on_pain_trans">С именем Аллаха (трижды). Прибегаю к Аллаху и Его Мощи от зла того, что я ощущаю и чего опасаюсь (семь раз).</string>
+    <string name="dua_health_hand_on_pain_benefit">Научено Пророком (с.а.в.) Усману ибн Аби аль- Асу при сильной физической боли; тот немедленно исцелился.</string>
+
+    <!-- Health: dua_health_visiting_sick -->
+    <string name="dua_health_visiting_sick_title">Дуа при посещении больного</string>
+    <string name="dua_health_visiting_sick_trans">Не беда, будет очищением, если на то воля Аллаха. Прошу Аллаха Великого, Господа Великого Трона, исцелить тебя.</string>
+    <string name="dua_health_visiting_sick_benefit">Кто навестит больного и прочтёт это семь раз, Аллах дарует ему исцеление, если только не пришёл его срок.</string>
+
+    <!-- Health: dua_health_seeing_afflicted -->
+    <string name="dua_health_seeing_afflicted_title">Дуа при виде человека, постигнутого испытанием</string>
+    <string name="dua_health_seeing_afflicted_trans">Хвала Аллаху, Который уберёг меня от того, чем Он испытал тебя, и возвысил меня над многими из Своих созданий.</string>
+    <string name="dua_health_seeing_afflicted_benefit">Кто увидит постигнутого бедой и тихо произнесёт это про себя, будет защищён от этого испытания на всю жизнь.</string>
+
+    <!-- Family: dua_family_parents_mercy -->
+    <string name="dua_family_parents_mercy_title">Дуа о милосердии к родителям</string>
+    <string name="dua_family_parents_mercy_trans">Господь мой! Помилуй их обоих, так же как они воспитывали меня в детстве.</string>
+    <string name="dua_family_parents_mercy_benefit">Коранический завет сыновней преданности и непрерывной садаки для живых и ушедших родителей.</string>
+
+    <!-- Family: dua_family_parents_forgiveness -->
+    <string name="dua_family_parents_forgiveness_title">Прощение родителей и всех верующих</string>
+    <string name="dua_family_parents_forgiveness_trans">Господь наш! Прости меня и моих родителей, и верующих в тот День, когда будет установлен счёт.</string>
+    <string name="dua_family_parents_forgiveness_benefit">Сердечная мольба Пророка Ибрахима, объединяющая всю семью в вечном прощении.</string>
+
+    <!-- Family: dua_family_righteous_offspring -->
+    <string name="dua_family_righteous_offspring_title">Дуа о праведном потомстве (Пророк Закарийя)</string>
+    <string name="dua_family_righteous_offspring_trans">Господь мой! Даруй мне от Себя праведного потомка; воистину Ты — Слышащий мольбы.</string>
+    <string name="dua_family_righteous_offspring_benefit">Была отвечена чудесным рождением Пророка Яхьи; приносит благочестивое и достойное потомство.</string>
+
+    <!-- Family: dua_family_comfort_of_eyes -->
+    <string name="dua_family_comfort_of_eyes_title">Супруги и дети как отрада очей</string>
+    <string name="dua_family_comfort_of_eyes_trans">Господь наш! Даруй нам от наших супругов и потомства отраду очей и сделай нас примером для богобоязненных.</string>
+    <string name="dua_family_comfort_of_eyes_benefit">Отличительная черта истинных рабов Милостивого (Ибадур-Рахман).</string>
+
+    <!-- Family: dua_family_gratitude_parents -->
+    <string name="dua_family_gratitude_parents_title">Благодарность за родителей и праведные поколения</string>
+    <string name="dua_family_gratitude_parents_trans">Господь мой, вдохнови меня быть благодарным за Твои милости, которыми Ты облагодетельствовал меня и моих родителей, и совершать праведные дела, которыми Ты доволен, и исправь моих потомков. Воистину, я обратился к Тебе с покаянием, и воистину я из числа предавшихся Тебе.</string>
+    <string name="dua_family_gratitude_parents_benefit">Приносит глубокий покой, баракат на протяжении поколений и Божественное принятие дел всей жизни.</string>
+
+    <!-- Guidance: dua_guidance_istikharah_complete -->
+    <string name="dua_guidance_istikharah_complete_title">Полное дуа истихара (поиск руководства в решениях)</string>
+    <string name="dua_guidance_istikharah_complete_trans">О Аллах, прошу Тебя через Твоё Знание и прошу Тебя через Твою Мощь, и прошу Тебя из Твоей Великой Милости, ибо Ты Мощен, а я бессилен, Ты Знаешь, а я не знаю, и Ты — Знающий скрытое. О Аллах, если Ты знаешь, что это дело благо для меня в религии моей, в жизни моей и в конце моих дел, то предопредели его для меня, облегчи его для меня и благослови меня в нём. А если Ты знаешь, что это дело плохо для меня в религии моей, в жизни моей и в конце моих дел, то отврати его от меня и отврати меня от него и предопредели для меня благо, где бы оно ни было, и сделай меня довольным им.</string>
+    <string name="dua_guidance_istikharah_complete_benefit">Пророк (с.а.в.) учил этой мольбе сподвижников так же, как учил суре из Корана, — для всех важных решений.</string>
+
+    <!-- Guidance: dua_guidance_piety_chastity -->
+    <string name="dua_guidance_piety_chastity_title">Дуа о руководстве, богобоязненности и самодостаточности</string>
+    <string name="dua_guidance_piety_chastity_trans">О Аллах, прошу Тебя о руководстве, богобоязненности, целомудрии и самодостаточности.</string>
+    <string name="dua_guidance_piety_chastity_benefit">Объединяет все основные столпы духовного возвышения, праведного нрава и независимости от людей.</string>
+
+    <!-- Guidance: dua_guidance_turner_of_hearts -->
+    <string name="dua_guidance_turner_of_hearts_title">Стойкость сердца (Йа Мукаллибаль-кулюб)</string>
+    <string name="dua_guidance_turner_of_hearts_trans">О Переворачивающий сердца, сделай моё сердце стойким на Твоей религии.</string>
+    <string name="dua_guidance_turner_of_hearts_benefit">Самая частая мольба, которую Пророк (с.а.в.) возносил на протяжении всей своей жизни.</string>
+
+    <!-- Guidance: dua_guidance_director_of_hearts -->
+    <string name="dua_guidance_director_of_hearts_title">Направление сердец к Божественному повиновению</string>
+    <string name="dua_guidance_director_of_hearts_trans">О Аллах, Направляющий сердца, направь наши сердца к Своему повиновению.</string>
+    <string name="dua_guidance_director_of_hearts_benefit">Пророк (с.а.в.) объяснил, что все сердца находятся между двумя перстами Милостивого, и Он поворачивает их как пожелает.</string>
+
+    <!-- Guidance: dua_guidance_straight_path -->
+    <string name="dua_guidance_straight_path_title">Дуа о прямоте и стойкости</string>
+    <string name="dua_guidance_straight_path_trans">О Аллах, наставь меня на прямой путь и сделай меня стойким.</string>
+    <string name="dua_guidance_straight_path_benefit">Переданное Пророком (с.а.в.) Али ибн Аби Талибу, который сказал: «Произноси: О Аллах, наставь меня и сделай меня стойким; и под руководством разумей следование прямому пути, а под стойкостью — прямоту стрелы».</string>
+
+    <!-- Allah's 99 Names - Meanings and Explanations -->
+    <string name="name_meaning_1">Ар-Рахман — Всемилостивый</string>
+    <string name="name_exp_1">Тот, Кто обладает безграничной милостью ко всему творению в этом мире.</string>
+    <string name="name_meaning_2">Ар-Рахим — Милосердный</string>
+    <string name="name_exp_2">Тот, Кто одаряет верующих обильной и неиссякаемой милостью.</string>
+    <string name="name_meaning_3">Аль-Малик — Царь</string>
+    <string name="name_exp_3">Верховный Владелец и Абсолютный Правитель всего творения и власти.</string>
+    <string name="name_meaning_4">Аль-Куддус — Всесвятой</string>
+    <string name="name_exp_4">Пречистый, совершенно свободный от любого несовершенства или недостатка.</string>
+    <string name="name_meaning_5">Ас-Салам — Источник Мира</string>
+    <string name="name_exp_5">Дарующий мир и безопасность, свободный от всяких изъянов.</string>
+    <string name="name_meaning_6">Аль-Мумин — Дарующий Веру</string>
+    <string name="name_exp_6">Гарант безопасности, исполняющий все Свои обещания верующим.</string>
+    <string name="name_meaning_7">Аль-Мухаймин — Хранитель</string>
+    <string name="name_exp_7">Надзиратель и Защитник, наблюдающий и сохраняющий все сущее.</string>
+    <string name="name_meaning_8">Аль-Азиз — Всемогущий</string>
+    <string name="name_exp_8">Непобедимый, Чья мощь и сила не могут быть преодолены.</string>
+    <string name="name_meaning_9">Аль-Джаббар — Всевластный</string>
+    <string name="name_exp_9">Восстановитель, исправляющий всё сломленное и исполняющий Свою абсолютную волю.</string>
+    <string name="name_meaning_10">Аль-Мутакаббир — Превознесённый</string>
+    <string name="name_exp_10">Тот, Кто воистину велик и возвышен над всем творением.</string>
+    <string name="name_meaning_11">Аль-Халик — Творец</string>
+    <string name="name_exp_11">Тот, Кто выводит всё из небытия в существование.</string>
+    <string name="name_meaning_12">Аль-Бари — Создатель</string>
+    <string name="name_exp_12">Созидатель, творящий в совершенном соответствии без предшествующего образца.</string>
+    <string name="name_meaning_13">Аль-Мусаввир — Формообразователь</string>
+    <string name="name_exp_13">Конструктор, придающий каждому творению особую форму и красоту.</string>
+    <string name="name_meaning_14">Аль-Гаффар — Всепрощающий</string>
+    <string name="name_exp_14">Тот, Кто непрестанно прощает грехи и скрывает прегрешения.</string>
+    <string name="name_meaning_15">Аль-Каhhар — Всеподчиняющий</string>
+    <string name="name_exp_15">Владыка, обладающий полным господством над всем творением.</string>
+    <string name="name_meaning_16">Аль-Ваhhаб — Щедрый Даритель</string>
+    <string name="name_exp_16">Тот, Кто непрестанно дарует дары, не ожидая ничего взамен.</string>
+    <string name="name_meaning_17">Ар-Раззак — Наделяющий Уделом</string>
+    <string name="name_exp_17">Тот, Кто обеспечивает пропитанием разум, тело и душу.</string>
+    <string name="name_meaning_18">Аль-Фаттах — Открывающий</string>
+    <string name="name_exp_18">Открывающий врата милости, победы и знания.</string>
+    <string name="name_meaning_19">Аль-Алим — Всезнающий</string>
+    <string name="name_exp_19">Всеведущий, Чьё знание охватывает явное и скрытое.</string>
+    <string name="name_meaning_20">Аль-Кабид — Сжимающий</string>
+    <string name="name_exp_20">Тот, Кто ограничивает удел согласно Своей Божественной мудрости.</string>
+    <string name="name_meaning_21">Аль-Басит — Расширяющий</string>
+    <string name="name_exp_21">Тот, Кто щедро расширяет и открывает сердца и пропитание.</string>
+    <string name="name_meaning_22">Аль-Хафид — Унижающий</string>
+    <string name="name_exp_22">Тот, Кто смиряет угнетателей и унижает кого пожелает.</string>
+    <string name="name_meaning_23">Ар-Рафи — Возвышающий</string>
+    <string name="name_exp_23">Тот, Кто возвышает верующих в достоинстве, вере и положении.</string>
+    <string name="name_meaning_24">Аль-Муизз — Дарующий Честь</string>
+    <string name="name_exp_24">Дарующий честь и уважение тем, кто следует праведности.</string>
+    <string name="name_meaning_25">Аль-Музилл — Унижающий</string>
+    <string name="name_exp_25">Тот, Кто навлекает позор на высокомерие и беззаконие.</string>
+    <string name="name_meaning_26">Ас-Самиъ — Всеслышащий</string>
+    <string name="name_exp_26">Тот, Кто слышит каждый звук, каждую молитву и каждую шёпотом произнесённую мысль.</string>
+    <string name="name_meaning_27">Аль-Басир — Всевидящий</string>
+    <string name="name_exp_27">Тот, Кто видит каждое скрытое движение и тайное деяние.</string>
+    <string name="name_meaning_28">Аль-Хакам — Верховный Судья</string>
+    <string name="name_exp_28">Высший Арбитр, решение Которого не может быть отменено.</string>
+    <string name="name_meaning_29">Аль-Адль — Абсолютно Справедливый</string>
+    <string name="name_exp_29">Воплощение абсолютной справедливости, не обидевшее никого.</string>
+    <string name="name_meaning_30">Аль-Латиф — Тонкий и Добросердечный</string>
+    <string name="name_exp_30">Знаток тонких глубин, Кто дарует доброту незримыми путями.</string>
+    <string name="name_meaning_31">Аль-Хабир — Всеосведомлённый</string>
+    <string name="name_exp_31">Тот, Кто знает внутреннюю реальность и тайны всего сущего.</string>
+    <string name="name_meaning_32">Аль-Халим — Кроткий</string>
+    <string name="name_exp_32">Тот, Кто не спешит с наказанием и даёт время для покаяния.</string>
+    <string name="name_meaning_33">Аль-Азим — Великий</string>
+    <string name="name_exp_33">Высший, Чьё величие превосходит всякое человеческое понимание.</string>
+    <string name="name_meaning_34">Аль-Гафур — Прощающий</string>
+    <string name="name_exp_34">Тот, Чьё прощение покрывает величайшие грехи верующих.</string>
+    <string name="name_meaning_35">Аш-Шакур — Благодарный</string>
+    <string name="name_exp_35">Тот, Кто щедро вознаграждает даже за малейшие добрые деяния.</string>
+    <string name="name_meaning_36">Аль-Алийй — Возвышенный</string>
+    <string name="name_exp_36">Превознесённый над всем творением по рангу, власти и положению.</string>
+    <string name="name_meaning_37">Аль-Кабир — Великий</string>
+    <string name="name_exp_37">Бесконечно Великий, Чьё величие превосходит всякое воображение.</string>
+    <string name="name_meaning_38">Аль-Хафиз — Хранитель</string>
+    <string name="name_exp_38">Страж, защищающий вселенную и записывающий все деяния.</string>
+    <string name="name_meaning_39">Аль-Мукит — Питающий</string>
+    <string name="name_exp_39">Тот, Кто обеспечивает питанием и силой всё живое.</string>
+    <string name="name_meaning_40">Аль-Хасиб — Достаточный и Исчисляющий</string>
+    <string name="name_exp_40">Тот, Кого достаточно всем, кто уповает на Него, и Кто ведёт полный счёт.</string>
+    <string name="name_meaning_41">Аль-Джалиль — Величественный</string>
+    <string name="name_exp_41">Величественный, обладающий великолепным величием, возвышенностью и совершенством.</string>
+    <string name="name_meaning_42">Аль-Карим — Щедрый</string>
+    <string name="name_exp_42">Великодушный, дарующий безграничные блага без просьбы.</string>
+    <string name="name_meaning_43">Ар-Ракиб — Наблюдающий</string>
+    <string name="name_exp_43">Всевидящий Страж, от Которого ничто не скрыто ни на небесах, ни на земле.</string>
+    <string name="name_meaning_44">Аль-Муджиб — Отвечающий</string>
+    <string name="name_exp_44">Тот, Кто отвечает на мольбы и молитвы нуждающихся.</string>
+    <string name="name_meaning_45">Аль-Васи — Всеобъемлющий</string>
+    <string name="name_exp_45">Бесконечный, Чья милость, знание и власть не имеют пределов.</string>
+    <string name="name_meaning_46">Аль-Хаким — Мудрый</string>
+    <string name="name_exp_46">Обладатель высшей мудрости в каждом повелении и творении.</string>
+    <string name="name_meaning_47">Аль-Вадуд — Любящий</string>
+    <string name="name_exp_47">Любвеобильный, Кто любит праведных и достоин всей преданности.</string>
+    <string name="name_meaning_48">Аль-Маджид — Преславный</string>
+    <string name="name_exp_48">Наидостойнейший поклонения, Чья сущность и деяния исполнены достоинства и великолепия.</string>
+    <string name="name_meaning_49">Аль-Баис — Воскрешающий</string>
+    <string name="name_exp_49">Тот, Кто воскрешает мёртвых в День Воскресения.</string>
+    <string name="name_meaning_50">Аш-Шахид — Свидетель</string>
+    <string name="name_exp_50">Высший Свидетель, наблюдающий все события и деяния людей.</string>
+    <string name="name_meaning_51">Аль-Хакк — Истина</string>
+    <string name="name_exp_51">Абсолютная Реальность, существование Которой неоспоримо, вечно и неизменно.</string>
+    <string name="name_meaning_52">Аль-Вакиль — Попечитель</string>
+    <string name="name_exp_52">Надёжный Хранитель, Кому всё творение может полностью доверять.</string>
+    <string name="name_meaning_53">Аль-Кавийй — Всесильный</string>
+    <string name="name_exp_53">Обладатель неиссякаемой силы, которая никогда не слабеет и не иссякает.</string>
+    <string name="name_meaning_54">Аль-Матин — Крепкий</string>
+    <string name="name_exp_54">Стойкий, Чья мощь непобедима и совершенно незыблема.</string>
+    <string name="name_meaning_55">Аль-Валийй — Покровитель</string>
+    <string name="name_exp_55">Поддерживающий Союзник, охраняющий, помогающий и ведущий верующих.</string>
+    <string name="name_meaning_56">Аль-Хамид — Достохвальный</string>
+    <string name="name_exp_56">Тот, Кто заслуживает всего поклонения, благодарности и хвалы от каждого существа.</string>
+    <string name="name_meaning_57">Аль-Мухси — Исчисляющий</string>
+    <string name="name_exp_57">Всеведущий, подсчитывающий и записывающий каждую деталь и каждое деяние в мироздании.</string>
+    <string name="name_meaning_58">Аль-Мубди — Начинающий Творение</string>
+    <string name="name_exp_58">Инициатор, сотворивший вселенную из ничего без предшествующего примера.</string>
+    <string name="name_meaning_59">Аль-Муид — Восстанавливающий</string>
+    <string name="name_exp_59">Тот, Кто возвращает всё творение к жизни после его исчезновения.</string>
+    <string name="name_meaning_60">Аль-Мухйи — Дарующий Жизнь</string>
+    <string name="name_exp_60">Творец, дарующий жизнь, сознание и дух существам.</string>
+    <string name="name_meaning_61">Аль-Мумит — Умерщвляющий</string>
+    <string name="name_exp_61">Творец смерти, определяющий назначенный конец каждой живой души.</string>
+    <string name="name_meaning_62">Аль-Хайй — Вечноживой</string>
+    <string name="name_exp_62">Вечно Живой, не нуждающийся в отдыхе и никогда не погибающий.</string>
+    <string name="name_meaning_63">Аль-Каййум — Самодостаточный</string>
+    <string name="name_exp_63">Поддерживающий, сохраняющий существование всего сущего.</string>
+    <string name="name_meaning_64">Аль-Ваджид — Находящий</string>
+    <string name="name_exp_64">Тот, Кто без труда воплощает и обладает всем, что пожелает.</string>
+    <string name="name_meaning_65">Аль-Маджид — Благородный</string>
+    <string name="name_exp_65">Благородный и Великолепный, Чья щедрость и великолепие безграничны.</string>
+    <string name="name_meaning_66">Аль-Вахид — Единый</string>
+    <string name="name_exp_66">Единственный, у Которого нет ни партнёра, ни равного, ни соучастника в Его атрибутах.</string>
+    <string name="name_meaning_67">Аль-Ахад — Единственный</string>
+    <string name="name_exp_67">Единственная Реальность без частей, начала или конца.</string>
+    <string name="name_meaning_68">Ас-Самад — Вечное Прибежище</string>
+    <string name="name_exp_68">Самодостаточный, от Кого зависит всё творение в каждой своей нужде.</string>
+    <string name="name_meaning_69">Аль-Кадир — Всемогущий</string>
+    <string name="name_exp_69">Всемогущий, способный совершить что угодно по Своей воле.</string>
+    <string name="name_meaning_70">Аль-Муктадир — Владычественный</string>
+    <string name="name_exp_70">Всемогущий, Чья верховная власть и сила управляют каждым повелением.</string>
+    <string name="name_meaning_71">Аль-Мукаддим — Выдвигающий</string>
+    <string name="name_exp_71">Тот, Кто выдвигает вперёд что пожелает по Своей Божественной мудрости и в нужное время.</string>
+    <string name="name_meaning_72">Аль-Муаххир — Откладывающий</string>
+    <string name="name_exp_72">Тот, Кто откладывает и удерживает что пожелает согласно справедливости.</string>
+    <string name="name_meaning_73">Аль-Авваль — Первый</string>
+    <string name="name_exp_73">Вечный, Чьё существование предшествовало всему творению и не имело начала.</string>
+    <string name="name_meaning_74">Аль-Ахир — Последний</string>
+    <string name="name_exp_74">Вечный, Чьё существование продолжается вечно после окончания всего творения.</string>
+    <string name="name_meaning_75">Аз-Захир — Явный</string>
+    <string name="name_exp_75">Очевидный, Чьи знамения и мощь ясно видны во всей вселенной.</string>
+    <string name="name_meaning_76">Аль-Батин — Сокровенный</string>
+    <string name="name_exp_76">Незримый для человеческих глаз, но знающий самые глубокие тайны.</string>
+    <string name="name_meaning_77">Аль-Вали — Правящий</string>
+    <string name="name_exp_77">Верховный Правитель, управляющий и направляющий всё творение.</string>
+    <string name="name_meaning_78">Аль-Мутаали — Высочайший</string>
+    <string name="name_exp_78">Превознесённый далеко выше всяческого человеческого воображения и несовершенства.</string>
+    <string name="name_meaning_79">Аль-Барр — Источник Благости</string>
+    <string name="name_exp_79">Благодетельный, Чья праведность и щедрое благо охватывают всё сущее.</string>
+    <string name="name_meaning_80">Ат-Таввааб — Принимающий Покаяние</string>
+    <string name="name_exp_80">Тот, Кто непрестанно принимает искреннее покаяние возвращающихся рабов.</string>
+    <string name="name_meaning_81">Аль-Мунтаким — Мстящий</string>
+    <string name="name_exp_81">Тот, Кто справедливо наказывает нераскаявшихся тиранов и угнетателей.</string>
+    <string name="name_meaning_82">Аль-Афувв — Снисходительный</string>
+    <string name="name_exp_82">Тот, Кто полностью стирает прегрешения и снимает вину.</string>
+    <string name="name_meaning_83">Ар-Рауф — Сострадательный</string>
+    <string name="name_exp_83">Сострадательный, Чья нежная милость и жалость утешают страждущие сердца.</string>
+    <string name="name_meaning_84">Малик уль-Мульк — Владелец Царства</string>
+    <string name="name_exp_84">Вечный Владелец всей власти, всех царств и всякого господства.</string>
+    <string name="name_meaning_85">Зуль-Джалали валь-Икрам — Обладатель Величия и Щедрости</string>
+    <string name="name_exp_85">Обладатель величественного трепета, высшего почитания и щедрой чести.</string>
+    <string name="name_meaning_86">Аль-Муксит — Справедливый</string>
+    <string name="name_exp_86">Беспристрастный Судья, устанавливающий совершенное равенство и баланс.</string>
+    <string name="name_meaning_87">Аль-Джами — Собирающий</string>
+    <string name="name_exp_87">Тот, Кто соберёт всё человечество в День Суда.</string>
+    <string name="name_meaning_88">Аль-Ганийй — Самодостаточный</string>
+    <string name="name_exp_88">Богатый, не нуждающийся ни в чём, тогда как всё на небесах и на земле нуждается в Нём.</string>
+    <string name="name_meaning_89">Аль-Мугни — Обогащающий</string>
+    <string name="name_exp_89">Тот, Кто дарует богатство, довольство и удовлетворение кому пожелает.</string>
+    <string name="name_meaning_90">Аль-Мани — Удерживающий Вред</string>
+    <string name="name_exp_90">Защитник, ограждающий от вреда и удерживающий по Своей Божественной мудрости.</string>
+    <string name="name_meaning_91">Ад-Дарр — Причиняющий Испытания</string>
+    <string name="name_exp_91">Тот, Чья мудрость допускает трудности и невзгоды для очищения верующих.</string>
+    <string name="name_meaning_92">Ан-Нафи — Дающий Благо</string>
+    <string name="name_exp_92">Создатель всякого добра, пользы и благословений в мироздании.</string>
+    <string name="name_meaning_93">Ан-Нур — Свет</string>
+    <string name="name_exp_93">Освещающий космос и Путеводитель, озаряющий сердца.</string>
+    <string name="name_meaning_94">Аль-Хади — Ведущий Верным Путём</string>
+    <string name="name_exp_94">Дарующий руководство, направляющий ищущих на путь истины.</string>
+    <string name="name_meaning_95">Аль-Бади — Несравненный Создатель</string>
+    <string name="name_exp_95">Инициатор дивных, беспрецедентных творений и вселенской гармонии.</string>
+    <string name="name_meaning_96">Аль-Баки — Вечносущий</string>
+    <string name="name_exp_96">Вечный, Чьё существование длится вечно после гибели всего творения.</string>
+    <string name="name_meaning_97">Аль-Варис — Верховный Наследник</string>
+    <string name="name_exp_97">Высший Наследник, Которому возвращаются все царства, когда прекращается жизнь.</string>
+    <string name="name_meaning_98">Ар-Рашид — Ведущий Верным Путём</string>
+    <string name="name_exp_98">Высший Путеводитель, направляющий все дела с безошибочной мудростью.</string>
+    <string name="name_meaning_99">Ас-Сабур — Терпеливый</string>
+    <string name="name_exp_99">Вечный, не торопящийся и действующий в совершенном Божественном терпении.</string>
+
+    <string name="_100_ads_free_prayer_times_qibla_amp_tasbeeh">Время намаза, Кибла и Тасбих на 100% без рекламы</string>
+    <string name="upgrade">Обновить</string>
+    <string name="warship">Поклонение</string>
+    <string name="without_distractions">Без отвлекающих факторов</string>
+    <string name="enjoy_a_peaceful_100_ads_free_experience">Наслаждайтесь спокойным опытом, 100% без рекламы</string>
+    <string name="smoother_amp_faster"><![CDATA[Плавнее и быстрее]]></string>
+
 
 </resources>

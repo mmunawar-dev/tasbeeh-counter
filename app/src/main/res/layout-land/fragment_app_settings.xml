@@ -104,7 +104,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="@string/sakinah_plus_vip"
+                                android:text="@string/deen_premium"
                                 android:textColor="@color/white"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
@@ -115,7 +115,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
                                 android:fontFamily="@font/montserrat_family"
-                                android:text="@string/sakinah_plus_vip_subtitle"
+                                android:text="@string/_100_ads_free_prayer_times_qibla_amp_tasbeeh"
                                 android:textColor="#FFF7ED"
                                 android:textSize="11sp" />
                         </LinearLayout>
@@ -130,7 +130,7 @@
                             android:fontFamily="@font/montserrat_family"
                             android:paddingHorizontal="10dp"
                             android:paddingVertical="6dp"
-                            android:text="@string/go_premium_arrow"
+                            android:text="@string/upgrade"
                             android:textColor="#C2410C"
                             android:textSize="11sp"
                             android:textStyle="bold"

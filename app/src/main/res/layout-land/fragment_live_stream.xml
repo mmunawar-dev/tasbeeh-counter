@@ -280,7 +280,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:fontFamily="@font/montserrat_family"
-                                    android:text="Watch on YouTube"
+                                    android:text="@string/watch_on_youtube"
                                     android:textColor="@color/text_primary"
                                     android:textSize="13sp"
                                     android:textStyle="bold" />
@@ -289,7 +289,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:fontFamily="@font/montserrat_family"
-                                    android:text="Full HD • Official Channel"
+                                    android:text="@string/full_hd_official_channel"
                                     android:textColor="@color/text_secondary"
                                     android:textSize="11sp"
                                     android:visibility="gone" />

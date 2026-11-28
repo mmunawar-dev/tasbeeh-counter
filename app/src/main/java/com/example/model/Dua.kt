@@ -1,14 +1,26 @@
 package com.example.model
 
+import android.content.Context
+import androidx.annotation.StringRes
+import com.example.R
+
 data class DuaCategory(
   val id: String,
   val title: String,
   val arabicTitle: String,
   val iconName: String,
-  val description: String
+  val description: String,
+  @StringRes val titleRes: Int = 0,
+  @StringRes val descriptionRes: Int = 0
 ) {
   val count: Int
     get() = DuaItem.DUA_ITEMS.count { it.categoryId == id }
+
+  fun getTitle(context: Context): String =
+    if (titleRes != 0) context.getString(titleRes) else title
+
+  fun getDescription(context: Context): String =
+    if (descriptionRes != 0) context.getString(descriptionRes) else description
 
   companion object {
     val CATEGORIES = listOf(
@@ -17,84 +29,108 @@ data class DuaCategory(
         title = "Morning & Evening",
         arabicTitle = "أَذْكَارُ الصَّبَاحِ وَالْمَسَاءِ",
         iconName = "wb_sunny",
-        description = "Divine protection, spiritual light, and gratitude for dawn and twilight."
+        description = "Divine protection, spiritual light, and gratitude for dawn and twilight.",
+        titleRes = R.string.dua_cat_morning_evening,
+        descriptionRes = R.string.dua_cat_desc_morning_evening
       ),
       DuaCategory(
         id = "prayer",
         title = "Prayer & After Salah",
         arabicTitle = "أَدْعِيَةُ الصَّلَاةِ وَمَا بَعْدَهَا",
         iconName = "mosque",
-        description = "Supplications in Sujood, Ruku, Tashahhud, and Sunnah dhikr after Fard prayers."
+        description = "Supplications in Sujood, Ruku, Tashahhud, and Sunnah dhikr after Fard prayers.",
+        titleRes = R.string.dua_cat_prayer,
+        descriptionRes = R.string.dua_cat_desc_prayer
       ),
       DuaCategory(
         id = "protection",
         title = "Protection & Refuge",
         arabicTitle = "أَدْعِيَةُ الْحِفْظِ وَالِاسْتِعَاذَةِ",
         iconName = "shield",
-        description = "Refuge from evil eye, envy, shaytan, calamities, and unseen harm."
+        description = "Refuge from evil eye, envy, shaytan, calamities, and unseen harm.",
+        titleRes = R.string.dua_cat_protection,
+        descriptionRes = R.string.dua_cat_desc_protection
       ),
       DuaCategory(
         id = "forgiveness",
         title = "Forgiveness & Repentance",
         arabicTitle = "الِاسْتِغْفَارُ وَالتَّوْبَةُ",
         iconName = "favorite",
-        description = "Sayyid al-Istighfar and heartfelt pleas for divine mercy and pardon."
+        description = "Sayyid al-Istighfar and heartfelt pleas for divine mercy and pardon.",
+        titleRes = R.string.dua_cat_forgiveness,
+        descriptionRes = R.string.dua_cat_desc_forgiveness
       ),
       DuaCategory(
         id = "anxiety",
         title = "Anxiety & Hardship",
         arabicTitle = "تَفْرِيجُ الْهَمِّ وَالْكَرْبِ",
         iconName = "spa",
-        description = "Peace of mind, resilience against grief, distress, debt, and sorrow."
+        description = "Peace of mind, resilience against grief, distress, debt, and sorrow.",
+        titleRes = R.string.dua_cat_anxiety,
+        descriptionRes = R.string.dua_cat_desc_anxiety
       ),
       DuaCategory(
         id = "sleep",
         title = "Sleep & Night",
         arabicTitle = "أَذْكَارُ النَّوْمِ وَالِاسْتِيقَاظِ",
         iconName = "bedtime",
-        description = "Waking up with praise, retiring to bed with peace, and night protection."
+        description = "Waking up with praise, retiring to bed with peace, and night protection.",
+        titleRes = R.string.dua_cat_sleep,
+        descriptionRes = R.string.dua_cat_desc_sleep
       ),
       DuaCategory(
         id = "travel",
         title = "Travel & Journey",
         arabicTitle = "دُعَاءُ السَّفَرِ وَالرُّكُوبِ",
         iconName = "flight",
-        description = "Blessings on the road, embarking on transit, and returning safely home."
+        description = "Blessings on the road, embarking on transit, and returning safely home.",
+        titleRes = R.string.dua_cat_travel,
+        descriptionRes = R.string.dua_cat_desc_travel
       ),
       DuaCategory(
         id = "daily_life",
         title = "Daily Life & Food",
         arabicTitle = "الْحَيَاةُ الْيَوْمِيَّةُ وَالطَّعَامُ",
         iconName = "restaurant",
-        description = "Entering home, before and after meals, and everyday habits."
+        description = "Entering home, before and after meals, and everyday habits.",
+        titleRes = R.string.dua_cat_daily_life,
+        descriptionRes = R.string.dua_cat_desc_daily_life
       ),
       DuaCategory(
         id = "quranic_duas",
         title = "Quranic Rabbana Duas",
         arabicTitle = "أَدْعِيَةٌ مِنَ الْقُرْآنِ الْكَرِيمِ",
         iconName = "book",
-        description = "Timeless supplications revealed by Allah in the Noble Quran."
+        description = "Timeless supplications revealed by Allah in the Noble Quran.",
+        titleRes = R.string.dua_cat_quranic,
+        descriptionRes = R.string.dua_cat_desc_quranic
       ),
       DuaCategory(
         id = "health_illness",
         title = "Health & Sickness",
         arabicTitle = "أَدْعِيَةُ الشِّفَاءِ وَالْعِيَادَةِ",
         iconName = "healing",
-        description = "Authentic Prophetic Ruqyah, cure from bodily illness, and visiting the sick."
+        description = "Authentic Prophetic Ruqyah, cure from bodily illness, and visiting the sick.",
+        titleRes = R.string.dua_cat_health,
+        descriptionRes = R.string.dua_cat_desc_health
       ),
       DuaCategory(
         id = "parents_family",
         title = "Parents & Family",
         arabicTitle = "أَدْعِيَةُ الْوَالِدَيْنِ وَالْأُسْرَةِ",
         iconName = "family",
-        description = "Compassion for parents, righteous spouses, and blessed offspring."
+        description = "Compassion for parents, righteous spouses, and blessed offspring.",
+        titleRes = R.string.dua_cat_family,
+        descriptionRes = R.string.dua_cat_desc_family
       ),
       DuaCategory(
         id = "guidance_istikhara",
         title = "Guidance & Istikharah",
         arabicTitle = "الِاسْتِخَارَةُ وَطَلَبُ الْهِدَايَةِ",
         iconName = "compass",
-        description = "Divine consultation for pivotal decisions and firmness of faith."
+        description = "Divine consultation for pivotal decisions and firmness of faith.",
+        titleRes = R.string.dua_cat_guidance,
+        descriptionRes = R.string.dua_cat_desc_guidance
       )
     )
   }
@@ -110,6 +146,15 @@ data class DuaItem(
   val reference: String,
   val benefit: String
 ) {
+  private fun resolveString(context: Context, keyName: String, fallback: String): String {
+    val resId = context.resources.getIdentifier(keyName, "string", context.packageName)
+    return if (resId != 0) context.getString(resId) else fallback
+  }
+
+  fun getTitle(context: Context): String = resolveString(context, "dua_${id}_title", title)
+  fun getTranslation(context: Context): String = resolveString(context, "dua_${id}_trans", translation)
+  fun getBenefit(context: Context): String = resolveString(context, "dua_${id}_benefit", benefit)
+
   companion object {
     val DUA_ITEMS = listOf(
       // ══════════════════════════════════════════════════════════════════════

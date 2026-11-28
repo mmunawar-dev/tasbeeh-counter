@@ -6,8 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/sk_background"
-    android:orientation="vertical"
-    tools:context=".ui.fragments.QiblaFragment">
+    android:orientation="vertical">
 
     <!-- TOP BAR -->
     <LinearLayout
@@ -19,17 +18,23 @@
         android:paddingTop="12dp"
         android:paddingBottom="8dp">
 
+        <FrameLayout
+            android:id="@+id/btn_qibla_back"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_circle_back_btn"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackgroundBorderless">
 
-        <ImageView
-            android:id="@+id/backBtn"
-            android:layout_width="@dimen/_28sdp"
-            android:layout_height="@dimen/_28sdp"
-            android:layout_gravity="center"
-            android:padding="@dimen/_5sdp"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:importantForAccessibility="no"
-            android:src="@drawable/ic_arrow_back_24"
-            app:tint="@color/sk_on_surface" />
+            <ImageView
+                android:layout_width="13dp"
+                android:layout_height="28dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_arrow_back_24"
+                app:tint="@color/sk_on_surface" />
+        </FrameLayout>
 
         <LinearLayout
             android:layout_width="wrap_content"
@@ -68,7 +73,6 @@
             android:id="@+id/layoutLocation"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_10sdp"
             android:background="@drawable/bg_sk_pill_card"
             android:gravity="center_vertical"
             android:orientation="horizontal"
@@ -78,6 +82,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
             app:layout_constraintVertical_chainStyle="spread_inside">
 
             <ImageView
@@ -158,26 +163,26 @@
         <!-- 2. Compass Dial (Compose Canvas) -->
         <androidx.compose.ui.platform.ComposeView
             android:id="@+id/compose_qibla_dial"
-            android:layout_width="@dimen/_220sdp"
-            android:layout_height="@dimen/_220sdp"
-
-            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:layout_marginVertical="8dp"
             android:contentDescription="qibla_compass_dial"
-            app:layout_constraintEnd_toEndOf="@+id/layoutLocation"
-            app:layout_constraintStart_toStartOf="@+id/layoutLocation"
+            app:layout_constraintBottom_toTopOf="@+id/ll_selected_style_header"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/layoutLocation" />
 
         <!-- 3. Active Style Header (Title + ✓ Active pill badge) -->
-      <!--  <LinearLayout
+        <LinearLayout
             android:id="@+id/ll_selected_style_header"
-            android:layout_width="0dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@+id/card_compass_styles"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/compose_qibla_dial">
+            app:layout_constraintTop_toBottomOf="@id/compose_qibla_dial">
 
             <TextView
                 android:id="@+id/tv_selected_style_name"
@@ -201,52 +206,65 @@
                 android:textColor="#167B51"
                 android:textSize="11sp"
                 android:textStyle="bold" />
-        </LinearLayout>-->
+        </LinearLayout>
 
         <!-- 4. Compass Theme Preview Selector Card -->
         <FrameLayout
             android:id="@+id/card_compass_styles"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/_3sdp"
+            android:layout_marginVertical="6dp"
             android:background="@drawable/bg_compass_carousel_card"
             android:paddingHorizontal="6dp"
-            android:layout_marginHorizontal="@dimen/_15sdp"
-            android:paddingVertical="@dimen/_4sdp"
+            android:paddingVertical="10dp"
+            app:layout_constraintBottom_toTopOf="@+id/tv_compass_helper"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/compose_qibla_dial">
+            app:layout_constraintTop_toBottomOf="@id/ll_selected_style_header">
 
             <HorizontalScrollView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
-
                 android:overScrollMode="never"
                 android:scrollbars="none">
 
                 <LinearLayout
                     android:id="@+id/ll_compass_styles"
                     android:layout_width="wrap_content"
-                    android:layout_height="@dimen/_38sdp"
+                    android:layout_height="wrap_content"
                     android:gravity="center_vertical"
                     android:orientation="horizontal" />
             </HorizontalScrollView>
         </FrameLayout>
 
         <!-- 5. Tap to preview helper text -->
+        <TextView
+            android:id="@+id/tv_compass_helper"
+            style="@style/Sk.Text.BodySmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/tap_style_to_preview"
+            android:textColor="@color/sk_on_surface_variant_70"
+            android:textSize="11sp"
+            app:layout_constraintBottom_toTopOf="@+id/linearLayout2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/card_compass_styles" />
 
         <!-- 6. Status & calibration -->
         <LinearLayout
             android:id="@+id/linearLayout2"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="@dimen/_10sdp"
+            android:layout_marginBottom="8dp"
             android:gravity="center_horizontal"
             android:orientation="vertical"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent">
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_compass_helper">
 
             <LinearLayout
                 android:id="@+id/ll_qibla_aligned"
@@ -317,4 +335,10 @@
                 android:textSize="10.5sp" />
         </LinearLayout>
     </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Bottom Banner Ad -->
+    <com.adkit.ui.AdSlotView
+        android:id="@+id/ad_slot_qibla"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
 </LinearLayout>

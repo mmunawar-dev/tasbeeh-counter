@@ -20,38 +20,39 @@ android {
     versionCode = 1
     versionName = "1.0"
 
+    base.archivesName.set("prayerstimes-v${versionName}.apk")
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-//    resourceConfigurations += listOf(
-//      "en", "ar", "ur", "id", "tr", "fr", "es", "ms",
-//      "bn", "ru", "fa", "hi", "de", "uz", "ha", "so"
-//    )
+    resourceConfigurations += listOf(
+      "en", "ar", "ur", "id", "tr", "fr", "es", "ms",
+      "bn", "ru", "fa", "hi", "de", "uz", "ha", "so"
+    )
   }
 
-//  signingConfigs {
-//    create("release") {
-//      val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
-//      storeFile = file(keystorePath)
-//      storePassword = System.getenv("STORE_PASSWORD")
-//      keyAlias = "upload"
-//      keyPassword = System.getenv("KEY_PASSWORD")
-//    }
-//    create("debugConfig") {
-//      storeFile = file("${rootDir}/debug.keystore")
-//      storePassword = "android"
-//      keyAlias = "androiddebugkey"
-//      keyPassword = "android"
-//    }
-//  }
+  signingConfigs {
+    create("release") {
+      storeFile = file("${rootDir}/mhstudioapps")
+      storePassword = System.getenv("4401228")
+      keyAlias = "key0"
+      keyPassword = System.getenv("4401228")
+    }
+    create("debugConfig") {
+      storeFile = file("${rootDir}/mhstudioapps")
+      storePassword = "4401228"
+      keyAlias = "key0"
+      keyPassword = "4401228"
+    }
+  }
 
   buildTypes {
     release {
       isCrunchPngs = false
-      isMinifyEnabled = false
+      isMinifyEnabled = true
+      isShrinkResources = true
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-//      signingConfig = signingConfigs.getByName("release")
+      signingConfig = signingConfigs.getByName("release")
     }
     debug {
-//      signingConfig = signingConfigs.getByName("debugConfig")
+      signingConfig = signingConfigs.getByName("debugConfig")
     }
   }
   compileOptions {
@@ -149,7 +150,9 @@ dependencies {
   debugImplementation(libs.androidx.compose.ui.tooling)
   "ksp"(libs.moshi.kotlin.codegen)
   implementation("com.intuit.sdp:sdp-android:1.1.1")
-  implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
-  implementation("com.google.firebase:firebase-analytics")
-  implementation("com.google.firebase:firebase-crashlytics")
+  implementation(platform(libs.firebase.bom))
+  implementation(libs.firebase.analytics)
+  implementation(libs.firebase.crashlytics)
+  implementation(libs.firebase.config)
+  implementation(project(":adkit"))
 }

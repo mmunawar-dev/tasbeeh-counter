@@ -431,6 +431,8 @@
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="@dimen/_8sdp"
                     android:layout_marginVertical="@dimen/_6sdp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
@@ -443,6 +445,8 @@
                         android:layout_height="wrap_content"
                         android:background="@drawable/bg_hero_prayer_item_active"
                         android:clickable="true"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
                         android:focusable="true"
                         android:gravity="center"
                         android:orientation="vertical"
@@ -454,14 +458,22 @@
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toTopOf="parent">
 
-                        <ImageView
-                            android:id="@+id/img1"
-                            android:layout_width="@dimen/_8sdp"
-                            android:layout_height="@dimen/_8sdp"
-                            android:layout_marginTop="@dimen/_5sdp"
-                            android:contentDescription="Fajr Active Indicator"
-                            android:rotation="45"
-                            android:src="@drawable/bg_prayer_line_inactive" />
+                        <FrameLayout
+                            android:layout_width="@dimen/_16sdp"
+                            android:layout_height="@dimen/_16sdp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+
+                            <com.example.waveview.WaveView
+                                android:id="@+id/img1"
+                                android:layout_width="@dimen/_32sdp"
+                                android:layout_height="@dimen/_32sdp"
+                                android:layout_gravity="center"
+                                android:contentDescription="Fajr Active Indicator"
+                                android:rotation="45"
+                                android:src="@drawable/bg_prayer_line_inactive" />
+                        </FrameLayout>
+
 
                         <TextView
                             android:id="@+id/tv_prayer_name_fajr"
@@ -470,7 +482,7 @@
                             android:layout_marginTop="@dimen/_5sdp"
                             android:fontFamily="@font/montserrat_family"
                             android:maxLines="1"
-                            android:text="Fajr"
+                            android:text="@string/fajr"
                             android:textColor="@color/text_secondary"
                             android:textSize="@dimen/_9sdp"
                             android:textStyle="bold" />
@@ -496,6 +508,8 @@
                         android:layout_width="wrap_content"
                         android:layout_height="0dp"
                         android:clickable="true"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
                         android:focusable="true"
                         android:gravity="center"
                         android:orientation="vertical"
@@ -505,16 +519,21 @@
                         app:layout_constraintEnd_toStartOf="@+id/layout_prayer_asr"
                         app:layout_constraintStart_toEndOf="@+id/layout_prayer_fajr"
                         app:layout_constraintTop_toTopOf="parent">
+                        <FrameLayout
+                            android:layout_width="@dimen/_16sdp"
+                            android:layout_height="@dimen/_16sdp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
 
-                        <ImageView
-                            android:id="@+id/img2"
-                            android:layout_width="@dimen/_8sdp"
-                            android:layout_height="@dimen/_8sdp"
-                            android:layout_marginTop="@dimen/_5sdp"
-                            android:contentDescription="Dhuhr Active Indicator"
-
-                            android:rotation="45"
-                            android:src="@drawable/bg_prayer_line_inactive" />
+                            <com.example.waveview.WaveView
+                                android:id="@+id/img2"
+                                android:layout_width="@dimen/_32sdp"
+                                android:layout_height="@dimen/_32sdp"
+                                android:layout_gravity="center"
+                                android:contentDescription="Dhuhr Active Indicator"
+                                android:rotation="45"
+                                android:src="@drawable/bg_prayer_line_inactive" />
+                        </FrameLayout>
 
                         <TextView
                             android:id="@+id/tv_prayer_name_dhuhr"
@@ -523,7 +542,7 @@
                             android:layout_marginTop="@dimen/_5sdp"
                             android:fontFamily="@font/montserrat_family"
                             android:maxLines="1"
-                            android:text="Dhuhr"
+                            android:text="@string/dhuhr"
                             android:textColor="@color/text_secondary"
                             android:textSize="@dimen/_9sdp"
                             android:textStyle="bold" />
@@ -548,6 +567,8 @@
                         android:layout_width="wrap_content"
                         android:layout_height="0dp"
                         android:clickable="true"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
                         android:focusable="true"
                         android:gravity="center"
                         android:orientation="vertical"
@@ -557,17 +578,21 @@
                         app:layout_constraintEnd_toStartOf="@+id/layout_prayer_maghrib"
                         app:layout_constraintStart_toEndOf="@+id/layout_prayer_dhuhr"
                         app:layout_constraintTop_toTopOf="parent">
+                        <FrameLayout
+                            android:layout_width="@dimen/_16sdp"
+                            android:layout_height="@dimen/_16sdp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
 
-                        <ImageView
-                            android:id="@+id/img3"
-                            android:layout_width="@dimen/_8sdp"
-                            android:layout_height="@dimen/_8sdp"
-                            android:layout_marginTop="@dimen/_5sdp"
-                            android:contentDescription="Asr Active Indicator"
-
-                            android:rotation="45"
-                            android:src="@drawable/bg_prayer_line_inactive" />
-
+                            <com.example.waveview.WaveView
+                                android:id="@+id/img3"
+                                android:layout_width="@dimen/_32sdp"
+                                android:layout_height="@dimen/_32sdp"
+                                android:layout_gravity="center"
+                                android:contentDescription="Asr Active Indicator"
+                                android:rotation="45"
+                                android:src="@drawable/bg_prayer_line_inactive" />
+                        </FrameLayout>
                         <TextView
                             android:id="@+id/tv_prayer_name_asr"
                             android:layout_width="wrap_content"
@@ -575,7 +600,7 @@
                             android:layout_marginTop="@dimen/_5sdp"
                             android:fontFamily="@font/montserrat_family"
                             android:maxLines="1"
-                            android:text="Asr"
+                            android:text="@string/asr"
                             android:textColor="@color/text_secondary"
                             android:textSize="@dimen/_9sdp"
                             android:textStyle="bold" />
@@ -600,6 +625,8 @@
                         android:layout_width="wrap_content"
                         android:layout_height="0dp"
                         android:clickable="true"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
                         android:focusable="true"
                         android:gravity="center"
                         android:orientation="vertical"
@@ -609,17 +636,21 @@
                         app:layout_constraintEnd_toStartOf="@+id/layout_prayer_isha"
                         app:layout_constraintStart_toEndOf="@+id/layout_prayer_asr"
                         app:layout_constraintTop_toTopOf="parent">
+                        <FrameLayout
+                            android:layout_width="@dimen/_16sdp"
+                            android:layout_height="@dimen/_16sdp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
 
-                        <ImageView
-                            android:id="@+id/img4"
-                            android:layout_width="@dimen/_8sdp"
-                            android:layout_height="@dimen/_8sdp"
-                            android:layout_marginTop="@dimen/_5sdp"
-                            android:contentDescription="Maghrib Active Indicator"
-
-                            android:rotation="45"
-                            android:src="@drawable/bg_prayer_line_inactive" />
-
+                            <com.example.waveview.WaveView
+                                android:id="@+id/img4"
+                                android:layout_width="@dimen/_32sdp"
+                                android:layout_height="@dimen/_32sdp"
+                                android:layout_gravity="center"
+                                android:contentDescription="Maghrib Active Indicator"
+                                android:rotation="45"
+                                android:src="@drawable/bg_prayer_line_inactive" />
+                        </FrameLayout>
                         <TextView
                             android:id="@+id/tv_prayer_name_maghrib"
                             android:layout_width="wrap_content"
@@ -627,7 +658,7 @@
                             android:layout_marginTop="@dimen/_5sdp"
                             android:fontFamily="@font/montserrat_family"
                             android:maxLines="1"
-                            android:text="Maghrib"
+                            android:text="@string/maghrib"
                             android:textColor="@color/text_secondary"
                             android:textSize="@dimen/_9sdp"
                             android:textStyle="bold" />
@@ -654,6 +685,8 @@
                         android:layout_height="0dp"
                         android:layout_marginEnd="@dimen/_10sdp"
                         android:clickable="true"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
                         android:focusable="true"
                         android:gravity="center"
                         android:orientation="vertical"
@@ -664,16 +697,21 @@
                         app:layout_constraintStart_toEndOf="@+id/layout_prayer_maghrib"
                         app:layout_constraintTop_toTopOf="parent">
 
-                        <ImageView
-                            android:id="@+id/img5"
-                            android:layout_width="@dimen/_8sdp"
-                            android:layout_height="@dimen/_8sdp"
-                            android:layout_marginTop="@dimen/_5sdp"
-                            android:contentDescription="Isha Active Indicator"
+                        <FrameLayout
+                            android:layout_width="@dimen/_16sdp"
+                            android:layout_height="@dimen/_16sdp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
 
-                            android:rotation="45"
-                            android:src="@drawable/bg_prayer_line_inactive" />
-
+                            <com.example.waveview.WaveView
+                                android:id="@+id/img5"
+                                android:layout_width="@dimen/_32sdp"
+                                android:layout_height="@dimen/_32sdp"
+                                android:layout_gravity="center"
+                                android:contentDescription="Isha Active Indicator"
+                                android:rotation="45"
+                                android:src="@drawable/bg_prayer_line_inactive" />
+                        </FrameLayout>
                         <TextView
                             android:id="@+id/tv_prayer_name_isha"
                             android:layout_width="wrap_content"
@@ -681,7 +719,7 @@
                             android:layout_marginTop="@dimen/_5sdp"
                             android:fontFamily="@font/montserrat_family"
                             android:maxLines="1"
-                            android:text="Isha"
+                            android:text="@string/isha"
                             android:textColor="@color/text_secondary"
                             android:textSize="@dimen/_9sdp"
                             android:textStyle="bold" />
@@ -707,6 +745,11 @@
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
+            <com.adkit.ui.AdSlotView
+                android:id="@+id/adsFramelayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="@dimen/_5sdp"/>
             <!-- DAILY WORSHIP UTILITIES (2-Column Grid) -->
             <TextView
                 android:layout_width="wrap_content"
@@ -1200,7 +1243,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="Masjid al-Haram • 24/7"
+                            android:text="@string/masjid_al_haram_24_7"
                             android:textColor="#CCFFFFFF"
                             android:textSize="@dimen/_8sdp"
                             app:layout_constraintBottom_toBottomOf="parent"
@@ -1282,7 +1325,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/montserrat_family"
-                            android:text="Al-Masjid an-Nabawi • 24/7"
+                            android:text="@string/al_masjid_an_nabawi_24_7"
                             android:textColor="#CCFFFFFF"
                             android:textSize="@dimen/_8sdp"
                             app:layout_constraintBottom_toBottomOf="parent"

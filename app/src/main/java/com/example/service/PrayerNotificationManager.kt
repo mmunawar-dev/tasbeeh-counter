@@ -166,8 +166,9 @@ object PrayerNotificationManager {
     val notifId = NOTIFICATION_ID_BASE + prayerType.ordinal
 
     val city = SakinahPreferences.getSavedCity(context)
-    val title = "${prayerType.englishName} Prayer Time (${prayerType.arabicName})"
-    val message = "It is now time for ${prayerType.englishName} prayer in ${city.name}."
+    val prayerName = prayerType.getName(context)
+    val title = context.getString(R.string.notif_prayer_time_title, prayerName, prayerType.arabicName)
+    val message = context.getString(R.string.notif_prayer_time_body, prayerName, city.name)
 
     // Normal Activity launch on notification tap
     val contentIntent = Intent(context, MainActivity::class.java).apply {

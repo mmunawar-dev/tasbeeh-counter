@@ -44,7 +44,7 @@
                         style="@style/Sk.Text.TitleLarge"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Zikr List"
+                        android:text="@string/zikr_list"
                         android:textStyle="bold" />
 
                     <TextView
@@ -52,7 +52,7 @@
                         style="@style/Sk.Text.BodySmall"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Select the Dhikr (Zikr) to count"
+                        android:text="@string/select_dhikr_to_count"
                         android:textColor="@color/sk_on_surface_variant" />
                 </LinearLayout>
 

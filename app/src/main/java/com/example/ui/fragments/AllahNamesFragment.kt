@@ -93,7 +93,7 @@ class AllahNamesFragment : BaseFragment<FragmentAllahNamesBinding>(FragmentAllah
     } else {
       AllahName.NAMES_LIST.filter {
         it.transliteration.contains(currentSearch, ignoreCase = true) ||
-          it.englishMeaning.contains(currentSearch, ignoreCase = true) ||
+          it.meaning.contains(currentSearch, ignoreCase = true) ||
           it.arabic.contains(currentSearch)
       }
     }

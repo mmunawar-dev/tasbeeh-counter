@@ -4,6 +4,7 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.util.Log
 import android.view.View
 import android.widget.Toast
 import androidx.fragment.app.activityViewModels
@@ -92,18 +93,19 @@ class AppSettingsFragment :
                 val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
                 startActivity(intent)
             } catch (e: ActivityNotFoundException) {
-                Toast.makeText(requireActivity(), "Device does not have a browser", Toast.LENGTH_SHORT).show()
+                Toast.makeText(requireActivity(), R.string.error_no_browser, Toast.LENGTH_SHORT).show()
             }
         }
 
         viewLifecycleOwner.lifecycleScope.launch {
             viewModel.uiState.collectLatest { state ->
-                binding.tvSettingsLanguageVal.text = state.selectedLanguage.displayName
+                binding.tvSettingsLanguageVal.text = state.selectedLanguage.nativeName
+                Log.d("AppSettingsFragment", "onViewCreated: ${state.selectedLanguage.nativeName}")
                 binding.tvSettingsFiqhVal.text =
-                    "${state.selectedMadhab.displayName} • ${state.calculationMethod.shortName}"
+                    "${state.selectedMadhab.getDisplayName(requireContext())} • ${state.calculationMethod.getShortName(requireContext())}"
                 binding.tvSettingsLocationVal.text = state.selectedCity.name
 
-                binding.tvSettingsThemeVal.text = state.themeMode.label
+                binding.tvSettingsThemeVal.text = state.themeMode.getLabel(requireContext())
                 val isDark = state.themeMode == ThemeMode.DARK
                 if (binding.switchTheme.isChecked != isDark) {
                     binding.switchTheme.isChecked = isDark

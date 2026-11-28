@@ -19,8 +19,10 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.R
 import com.example.model.*
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -80,12 +82,12 @@ fun PrayerDetailBottomSheet(
 
           Column {
             Text(
-              text = prayerItem.type.localizedName(language),
+              text = stringResource(prayerItem.type.nameRes),
               style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
               color = MaterialTheme.colorScheme.onSurface
             )
             Text(
-              text = prayerItem.type.arabicName,
+              text = stringResource(prayerItem.type.nameRes),
               style = MaterialTheme.typography.bodyMedium,
               color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -133,7 +135,7 @@ fun PrayerDetailBottomSheet(
         ) {
           Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
-              text = "STARTS",
+              text = stringResource(R.string.starts_caps),
               style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
               color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -154,7 +156,7 @@ fun PrayerDetailBottomSheet(
 
           Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
-              text = "ENDS",
+              text = stringResource(R.string.ends_caps),
               style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
               color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -172,7 +174,7 @@ fun PrayerDetailBottomSheet(
 
       // Notification Mode Selector (Sound, Vibrate, Silent, Off)
       Text(
-        text = "Notification Mode",
+        text = stringResource(R.string.notification_mode),
         style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.SemiBold),
         color = MaterialTheme.colorScheme.onSurface
       )
@@ -189,7 +191,7 @@ fun PrayerDetailBottomSheet(
             onClick = { onNotificationModeChange(mode) },
             label = {
               Text(
-                text = mode.name.lowercase().replaceFirstChar { it.uppercase() },
+                text = stringResource(mode.labelRes),
                 style = MaterialTheme.typography.labelMedium.copy(fontSize = 12.sp)
               )
             },
@@ -220,7 +222,7 @@ fun PrayerDetailBottomSheet(
       ) {
         Column(modifier = Modifier.padding(14.dp)) {
           Text(
-            text = "Sunnah Guidance",
+            text = stringResource(R.string.sunnah_guidance),
             style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
             color = MaterialTheme.colorScheme.primary
           )
@@ -242,12 +244,12 @@ fun PrayerDetailBottomSheet(
       ) {
         Column {
           Text(
-            text = "Madhab / Method",
+            text = stringResource(R.string.madhab_method),
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant
           )
           Text(
-            text = madhab.displayName,
+            text = stringResource(madhab.displayNameRes),
             style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Medium),
             color = MaterialTheme.colorScheme.onSurface
           )
@@ -255,12 +257,12 @@ fun PrayerDetailBottomSheet(
 
         Column(horizontalAlignment = Alignment.End) {
           Text(
-            text = "Calculation Source",
+            text = stringResource(R.string.calculation_source),
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant
           )
           Text(
-            text = calculationMethod.shortName,
+            text = stringResource(calculationMethod.shortNameRes),
             style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Medium),
             color = MaterialTheme.colorScheme.onSurface
           )

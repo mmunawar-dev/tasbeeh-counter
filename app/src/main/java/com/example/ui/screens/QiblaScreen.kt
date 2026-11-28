@@ -33,6 +33,8 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import com.example.R
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -495,7 +497,7 @@ private fun CompassNeedleView(
           }
 
           Text(
-            text = "QIBLA",
+            text = stringResource(R.string.qibla_caps),
             style = MaterialTheme.typography.labelSmall.copy(
               fontWeight = FontWeight.ExtraBold,
               fontSize = 8.5.sp,
@@ -629,7 +631,7 @@ private fun CompassNeedleView(
           }
 
           Text(
-            text = "KAABA",
+            text = stringResource(R.string.kaaba_caps),
             style = MaterialTheme.typography.labelSmall.copy(
               fontWeight = FontWeight.ExtraBold,
               fontSize = 8.5.sp,

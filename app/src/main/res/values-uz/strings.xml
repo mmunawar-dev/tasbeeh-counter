@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Sakinah</string>
+    <string name="app_name">Namoz Vaqtlari &amp; Tasbeh</string>
     <string name="sakinah_plus">Sakinah Plus</string>
 
     <!-- General / Navigation -->
@@ -41,7 +41,7 @@
     <string name="tasbeeh">Raqamli tasbeh</string>
     <string name="tasbeeh_subtitle">Zikr va hisoblagich</string>
     <string name="qibla_direction">Qibla yo‘nalishi</string>
-    <string name="qibla_subtitle">Ka\'baga yo‘nalish kompassi</string>
+    <string name="qibla_subtitle">Ka\ baga yo‘nalish kompassi</string>
     <string name="daily_duas">Kunlik duolar</string>
     <string name="daily_duas_subtitle">Sahih duolar to‘plami</string>
     <string name="live_makkah">Makka jonli efir</string>
@@ -90,16 +90,12 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Kalibrlash: Telefonni 8 shaklida harakatlantiring</string>
-    <string name="qibla_aligned">MUQADDAS KA\'BAGA TO‘G‘RILANDI</string>
+    <string name="qibla_aligned">MUQADDAS KA\ BAGA TO‘G‘RILANDI</string>
     <string name="tasbeeh_mode">TASBEH REJIMI</string>
     <string name="tap_to_increment">Zikr sanash uchun ekranga teging</string>
 
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 
     <!-- Settings Screen Additional -->
-    <string name="sakinah_plus_vip">Sakinah Plus VIP</string>
-    <string name="sakinah_plus_vip_subtitle">Reklamasiz, azon audio va vidjetlar</string>
-    <string name="go_premium_arrow">Premiumga o‘tish →</string>
     <string name="fiqh_val_default">Hanafiy • Karachi</string>
     <string name="prayer_notif_subtitle">Azon tovushlari, tebranish va vaqtni sozlash</string>
     <string name="share_subtitle">Tinchlik va xotirjamlikni yaqinlaringizga ulashing</string>
@@ -123,9 +119,9 @@
 
     <!-- Qibla Screen -->
     <string name="qibla_compass_themes">KOMPASS VA STRELKA MAVZULARI</string>
-    <string name="qibla_subtitle_full">🕌 Muqaddas Ka\'baga yo‘nalish</string>
+    <string name="qibla_subtitle_full">🕌 Muqaddas Ka\ baga yo‘nalish</string>
     <string name="change_location">Joylashuvni o‘zgartirish &gt;</string>
-    <string name="qibla_aligned_full">MUQADDAS KA\'BAGA TO‘G‘RILANDI (🕋 الكعبة)</string>
+    <string name="qibla_aligned_full">MUQADDAS KA\ BAGA TO‘G‘RILANDI (🕋 الكعبة)</string>
 
     <!-- Tasbeeh Screen -->
     <string name="digital_tasbeeh">Raqamli tasbeh</string>
@@ -169,7 +165,7 @@
     <string name="pause">Pauza</string>
     <string name="stop">To‘xtatish</string>
     <string name="play_audio_btn">99 Ismni tinglash (Audio MP3)</string>
-    <string name="search_names_hint">Ism yoki ma\'no bo‘yicha qidiruv...</string>
+    <string name="search_names_hint">Ism yoki ma\ no bo‘yicha qidiruv...</string>
     <string name="asma_ul_husna_ar">أسماء الله الحسنى</string>
 
     <!-- Calendar Screen -->
@@ -181,10 +177,10 @@
     <string name="official_broadcast">Rasmiy 24/7 HD ko‘rsatuv</string>
     <string name="live_badge_24_7">JONLI 24/7</string>
     <string name="watching_count">48.2 ming tomoshabin</string>
-    <string name="masjid_al_haram">Masjidul Haram, Makka</string>
-    <string name="saudi_quran_tv">Saudiya Qur\'on TV (قناة القرآن الكريم)</string>
-    <string name="makkah_stream_desc">Ka\'badan 24 soat uzluksiz namozlar, tavof va Qur\'on tilovati.</string>
-    <string name="watch_stream_youtube">YouTube\'da Full HD sifatda ko‘rish ↗</string>
+    <string name="masjid_al_haram">Masjid al-Haram, Makka</string>
+    <string name="saudi_quran_tv">Saudiya Qur\ on TV (قناة القرآن الكريم)</string>
+    <string name="makkah_stream_desc">Ka\ badan 24 soat uzluksiz namozlar, tavof va Qur\ on tilovati.</string>
+    <string name="watch_stream_youtube">YouTube\ da Full HD sifatda ko‘rish ↗</string>
 
     <!-- Premium Screen Extra -->
     <string name="make_prayer_serene">Ibodatlaringizga xotirjamlik baxsh eting</string>
@@ -215,6 +211,766 @@
     <string name="yearly_access">Yillik kirish</string>
     <string name="yearly_billed_desc">Yiliga to‘langanda $1.66 / oy</string>
     <string name="lifetime_sadaqah">Umrbod sadaqai joriya</string>
-    <string name="lifetime_perpetual_desc">Bir martalik to‘lov bilan doimiy a\'zolik</string>
+    <string name="lifetime_perpetual_desc">Bir martalik to‘lov bilan doimiy a\ zolik</string>
+
+    <string name="splash_disclaimer">Ushbu ilova reklamalar o z ichiga olishi mumkin.</string>
+    <string name="fajr">Bomdod</string>
+    <string name="dhuhr">Peshin</string>
+    <string name="asr">Asr</string>
+    <string name="maghrib">Shom</string>
+    <string name="isha">Xufton</string>
+    <string name="hanafi">Hanafiy</string>
+    <string name="shafi_i_maliki_hanbali">Shofei, Molikiy, Hanbaliy</string>
+    <string name="notification_mode">Bildirishnoma rejimi</string>
+    <string name="madhab_method">Mazhab / Usul</string>
+    <string name="calculation_source">Hisoblash manbai</string>
+    <string name="method_format">Usul: %1$s</string>
+    <string name="madhab_format">Mazhab: %1$s</string>
+    <string name="hanafi_asr_desc">Asr soya ob\ ektning ikki baravar uzunligiga yetganda boshlanadi</string>
+    <string name="karachi_method_desc">Ishlatiladi: Pokiston, Bangladesh, Hindiston, Afgʻoniston</string>
+    <string name="used_in_format">Ishlatiladi: %1$s</string>
+    <string name="masjid_al_haram_24_7">Masjid al-Haram • 24/7</string>
+    <string name="al_masjid_an_nabawi_24_7">Masjid an-Nabaviy • 24/7</string>
+    <string name="ends_time_format">%1$s da tugaydi</string>
+    <string name="started_time_format">%1$s da boshlandi</string>
+    <string name="starts_time_format">%1$s da boshlanadi</string>
+    <string name="aladhan_api_source">%1$s • Aladhan API</string>
+    <string name="watch_on_youtube">YouTube\ da ko\ ring</string>
+    <string name="full_hd_official_channel">Full HD • Rasmiy kanal</string>
+    <string name="streaming_live_from_format">%1$s dan jonli efir</string>
+    <string name="starts_caps">BOSHLANADI</string>
+    <string name="ends_caps">TUGAYDI</string>
+    <string name="sunnah_guidance">Sunnat ko\ rsatmasi</string>
+    <string name="bearing_from_north_format">Yo\ nalish: Shimoldan %1$d°</string>
+    <string name="rotate_phone_format">Telefonni %1$s burting (%2$d° moslashish uchun)</string>
+    <string name="choose_compass_style">Kompas uslubini tanlang</string>
+    <string name="turn_left">Chap</string>
+    <string name="turn_right">O\ ng</string>
+    <string name="kaaba_caps">KA\ BA</string>
+    <string name="qibla_caps">QIBLA</string>
+    <string name="compass_classic_gold">Klassik oltin</string>
+    <string name="compass_emerald_modern">Zamonaviy zangori yashil</string>
+    <string name="compass_astrolabe">Islomiy astrolyabiya</string>
+    <string name="compass_kaaba_arrow">Ka\ ba burgut o\ qi</string>
+    <string name="compass_night_celestial">Yarim tun samoviy</string>
+    <string name="tasbeeh_mode_plus">+ TASBIH REJIMI</string>
+    <string name="quick_dhikr_switcher_plus">+ Tezkor zikr almashtiruvchi</string>
+    <string name="quick_dhikr_caps">TEZKOR ZIKR</string>
+    <string name="tasbeeh_lap_target_format">Aylana %1$d • Maqsad %2$d</string>
+    <string name="tasbeeh_target_completed_format">MashaAlloh! %1$d maqsad bajarildi! %2$d aylana boshlanadi</string>
+    <string name="presets_count_format">%1$d oldindan sozlash</string>
+    <string name="counts_format">%1$d hisob</string>
+    <string name="tap_bead_caps">DONANI BOSING</string>
+    <string name="zikr_list">Zikr ro\ yxati</string>
+    <string name="select_dhikr_to_count">Hisoblanadigan zikrni tanlang</string>
+    <string name="tap_center_balloon">MARKAZIY SHARGA BOSING</string>
+    <string name="total_sessions_done_format">Jami seanlar: %1$d</string>
+    <string name="tap_center_to_pop_next">Keyingisi uchun markazga bosing</string>
+    <string name="floating_balloons">UCHUVCHI SHARLAR</string>
+    <string name="count_target_completed_format">%1$d / %2$d bajarildi</string>
+    <string name="count_caps">HISOB</string>
+    <string name="of_target_format">%1$d DAN</string>
+    <string name="style_seeds_title">Zaytun Donali Tasbeh</string>
+    <string name="style_hand_title">Qo\'l Hisoblagich</string>
+    <string name="style_balloons_title">Uchuvchi Sharlar</string>
+    <string name="style_minimal_title">Minimal Hisoblagich</string>
+    <string name="style_circular_title">Doira Tasbeh</string>
+    <string name="style_premium_title">Premium Qoramtir</string>
+    <string name="dhikr_trans_subhanallah">Alloh pok va ulugʻdir</string>
+    <string name="dhikr_trans_alhamdulillah">Barcha maqtovlar Allohga</string>
+    <string name="dhikr_trans_allahuakbar">Alloh eng ulugʻdir</string>
+    <string name="dhikr_trans_lailahaillallah">Allohdan boshqa ibodatga loyiq iloh yoʻq</string>
+    <string name="dhikr_trans_astaghfirullah">Men Allohdan maghfirat soʻrayman</string>
+    <string name="dhikr_trans_subhanallah_bihamdihi">Alloh pokdir va barcha hamd Unga tegishlidir</string>
+    <string name="dhikr_trans_hawqala">Allohdan boshqa kuch va quvvat yoʻq</string>
+    <string name="dhikr_trans_salawat">Ey Alloh, Muhammadga salavot yoʻllang</string>
+    <string name="dhikr_trans_subhanallahiladheem">Ulugʻ Alloh pokdir</string>
+    <string name="dhikr_trans_hasbunallah">Alloh bizga yetarli, U eng yaxshi Himoyachi</string>
+    <string name="dua_count_single">1 Dua</string>
+    <string name="duas_count_format">%1$d Dua</string>
+    <string name="dua_cat_morning_evening">Ertalab &amp; Kechqurun</string>
+    <string name="dua_cat_desc_morning_evening">Ilohiy himoya, ruhiy nur va tong hamda shom uchun shukr.</string>
+    <string name="dua_cat_prayer">Namoz &amp; Salohdan keyin</string>
+    <string name="dua_cat_desc_prayer">Sajda, ruku, tashahhud va farz namozlaridan keyin sunnat zikrlar.</string>
+    <string name="dua_cat_protection">Himoya &amp; Panoh</string>
+    <string name="dua_cat_desc_protection">Koʻz tegishi, hasad, shaytondan va koʻrinmas zarardan panoh.</string>
+    <string name="dua_cat_forgiveness">Magʻfirat &amp; Tavba</string>
+    <string name="dua_cat_desc_forgiveness">Sayyid al-Istiğfor va ilohiy rahmat tilanishi.</string>
+    <string name="dua_cat_anxiety">Tashvish &amp; Qiyinchilik</string>
+    <string name="dua_cat_desc_anxiety">Ruhiy tinchlik va qayg\ u, iztirob va qarzga qarshi chidam.</string>
+    <string name="dua_cat_sleep">Uyqu &amp; Kecha</string>
+    <string name="dua_cat_desc_sleep">Hamdu sano bilan uyg\ onish, tinch uxlash va kecha himoyasi.</string>
+    <string name="dua_cat_travel">Safar &amp; Yo\ l</string>
+    <string name="dua_cat_desc_travel">Yo\ ldagi baraka va sog\ -omon qaytish.</string>
+    <string name="dua_cat_daily_life">Kundalik Hayot &amp; Taom</string>
+    <string name="dua_cat_desc_daily_life">Uyga kirishda, ovqat oldin va keyin va kundalik odatlar.</string>
+    <string name="dua_cat_quranic">Qur\ oniy Rabbana Duolar</string>
+    <string name="dua_cat_desc_quranic">Alloh Muborak Qur\ onda nozil qilgan abadiy duolar.</string>
+    <string name="dua_cat_health">Sogʻliq &amp; Kasal</string>
+    <string name="dua_cat_desc_health">Haqiqiy Payg\ ambar Ruqyasi, kasalliklardan shifo va bemorlarni ziyorat.</string>
+    <string name="dua_cat_family">Ota-ona &amp; Oila</string>
+    <string name="dua_cat_desc_family">Ota-onaga mehr, solih turmush oʻrtog\ i va barakali zurriyot uchun duolar.</string>
+    <string name="dua_cat_guidance">Hidoyat &amp; Istikhora</string>
+    <string name="dua_cat_desc_guidance">Muhim qarorlar uchun ilohiy maslahat va imonning mustahkamligi.</string>
+    <string name="listen_learn_reflect">Eshiting • O\ rganing • Fikr yuring</string>
+    <string name="play_start_listening">Ijro eting va eshiting</string>
+    <string name="spiritual_significance">MA\ NAVIY AHAMIYATI</string>
+    <string name="name_number_format">ISM #%1$d</string>
+    <string name="search_by_name_or_meaning">Ism yoki ma\ nosi bilan qidiring...</string>
+    <string name="search_results_format">QIDIRUV NATIJALARI (%1$d)</string>
+    <string name="selected">Tanlandi</string>
+    <string name="city_country_gmt_format">%1$s • GMT %2$s</string>
+    <string name="search_duas_hint">Duolar yoki toifalarni qidiring...</string>
+    <string name="benefit_format">Faydasi: %1$s</string>
+    <string name="category_morning_evening">Ertalab &amp; Kechqurun</string>
+    <string name="category_morning_evening_desc">Mo\ minning kundalik ertalab va kechqurun qal\ asi</string>
+    <string name="deen_premium">DIN PREMIUM</string>
+    <string name="elevate_your">Kundalik</string>
+    <string name="daily_worship">Ibodatingizni yuksaltiring</string>
+    <string name="premium_hero_subtitle">Uzluksiz namoz vaqtlari va aniq qibla</string>
+    <string name="feature_ad_free_exp">Reklamasiz tajriba</string>
+    <string name="feature_ad_free_short">Reklamasiz</string>
+    <string name="feature_fast_access">Chaqmoq tezlikdagi kirish</string>
+    <string name="feature_fast_access_short">Tez kirish</string>
+    <string name="feature_no_ads_forever">Abadiy reklama yoʻq 💎</string>
+    <string name="feature_instant_load_times">Tezkor yuklash\n(doim)</string>
+    <string name="feature_faster_load_times">Tezroq yuklash</string>
+    <string name="feature_early_access">Ilk kirish\nimkoniyatlarga</string>
+    <string name="feature_multi_device_sync">Ko\ p qurilma sinxronizatsiyasi</string>
+    <string name="one_month_payment">Oylik toʻlov</string>
+    <string name="one_time_payment_caps">Bir martalik toʻlov</string>
+    <string name="lifetime_plan_title">Umrbod reja</string>
+    <string name="per_once">/ bir marta</string>
+    <string name="recommended">TAVSIYA ETILADI</string>
+    <string name="premium_disclaimer_monthly">Har oyda toʻlov olinadi. Obuna avtomatik yangilanadi. Istagan vaqtda bekor qiling.</string>
+    <string name="premium_disclaimer_renew">Bir marta toʻlov olinadi. Obuna avtomatik yangilanadi. Istagan vaqtda bekor qiling.</string>
+    <string name="btn_select_yearly">YILLIK TANLANG</string>
+    <string name="btn_go_lifetime">UMRBOD TANLANG</string>
+    <string name="onboarding_title_1_tag">ANIQ VA MOSLASHGAN</string>
+    <string name="onboarding_title_1">Namoz vaqtlarini bilib oling</string>
+    <string name="onboarding_desc_1">Joylashuvingiz, quyosh holati va fiqh afzalliklaringiz asosida aniq hisoblangan kundalik namoz jadvali.</string>
+    <string name="error_no_browser">Qurilmada brauzer yoʻq</string>
+    <string name="rate_dialog_title">Ilovamizni baholang</string>
+    <string name="rate_dialog_subtitle">Google Play\ da bizni baholash uchun yulduzlarga bosing. Sizning fikringiz rivojlanishimizga yordam beradi!</string>
+    <string name="rate_dialog_btn_rate">Baholash</string>    <string name="style_active">✓ Faol</string>
+    <string name="tap_style_to_preview">Oldindan ko\ rish uchun yuqoridagi uslubni bosing, so\ ng Qo\ llash tugmasini bosing</string>
+    <string name="notif_mode_sound">Signal / Ovoz</string>
+    <string name="notif_mode_vibrate">Tebranish</string>
+    <string name="notif_mode_silent">Jim</string>
+    <string name="notif_mode_off">O\ chiq</string>
+    <string name="tasbeeh_click_ring">Qo\ ng\ iroq</string>
+    <string name="madhab_hanafi_sub">Soya ob\ ekt uzunligining ikki barobariga yetadi</string>
+    <string name="madhab_hanafi_desc">Asr vaqti jism soyasi tushki soya bilan birga uning uzunligidan ikki baravar katta bo\ lganda kechroq boshlanadi.</string>
+    <string name="madhab_shafi_sub">Standart soya ob\ ekt uzunligiga tenglashadi</string>
+    <string name="madhab_shafi_desc">Asr vaqti jism soyasi tushki soya bilan birga uning uzunligiga teng bo\ lganda ertaroq boshlanadi.</string>
+    <string name="calc_karachi_name">Islom fanlari universiteti, Karachi</string>
+    <string name="calc_karachi_short">Karachi</string>
+    <string name="calc_karachi_region">Pokiston, Hindiston, Bangladesh, Afg\ oniston</string>
+    <string name="calc_umm_al_qura_name">Umm al-Qura universiteti, Makka</string>
+    <string name="calc_umm_al_qura_short">Umm al-Qura</string>
+    <string name="calc_umm_al_qura_region">Saudiya Arabistoni, Arabiston yarim oroli</string>
+    <string name="calc_mwl_name">Butunjahon Islom Ligasi</string>
+    <string name="calc_mwl_short">MWL</string>
+    <string name="calc_mwl_region">Yevropa, Uzoq Sharq, AQSH qismlari</string>
+    <string name="calc_egypt_name">Misr bosh geodeziya boshqarmasi</string>
+    <string name="calc_egypt_short">Misr geodeziyasi</string>
+    <string name="calc_egypt_region">Misr, Afrika, Suriya, Livan</string>
+    <string name="calc_isna_name">Shimoliy Amerika Islom Jamiyati</string>
+    <string name="calc_isna_short">ISNA</string>
+    <string name="calc_isna_region">Shimoliy Amerika (AQSH &amp; Kanada)</string>
+    <string name="calc_dubai_name">Ko\ rfaz / Dubay Vaqfi</string>
+    <string name="calc_dubai_short">Dubay Vaqfi</string>
+    <string name="calc_dubai_region">BAA, Ko\ rfaz davlatlari</string>
+    <string name="notif_prayer_time_title">%1$s namoz vaqti (%2$s)</string>
+    <string name="notif_prayer_time_body">Hozir %2$s shahrida %1$s namozi vaqti bo\ ldi.</string>
+    <string name="onboarding_title_2">Allohni zikr qilish / Tasbeh</string>
+    <string name="onboarding_desc_2">Haqiqiy zikrlar, tasbeh donalari va maqsadlarni kuzatish imkoniyatiga ega raqamli tasbeh hisoblagichi bilan kunlik zikringizni bajaring.</string>
+    <string name="onboarding_title_2_tag">RAQAMLI TASBEH VA ZIKR</string>
+    <string name="onboarding_title_3">Qibla va Hidoyat</string>
+    <string name="onboarding_desc_3">Aniq kompas yordamida Muqaddas Ka\ baning aniq yo\ nalishini toping, shuningdek kunlik duolar va islomiy taqvim.</string>
+    <string name="onboarding_title_3_tag">QIBLA KOMPASI VA DUOLAR</string>
+    <string name="continuing_with_plan_format">%1$s bilan davom etilmoqda...</string>
+    <string name="terms_toast_message">Shartlar va qoidalar: Reklamasiz sof islomiy hamroh.</string>
+    <string name="privacy_toast_message">Maxfiylik siyosati: Biz sizning maxfiyligingizni hurmat qilamiz. Shaxsiy ma\ lumotlar sotilmaydi.</string>
+    <string name="added_to_favorites">Sevimlilarga qo\ shildi</string>
+    <string name="removed_from_favorites">Sevimlilardan olib tashlandi</string>
+    <string name="reference_prefix">Manba: </string>
+    <string name="share_supplication">Duoni ulashish</string>
+
+    <!-- Dua Items Localized Strings -->
+
+    <!-- Morning: dua_morning_praise -->
+    <string name="dua_morning_praise_title">Ertalabki hamd va Allohning saltanati</string>
+    <string name="dua_morning_praise_trans">Biz ertalabga kirib oldik, saltanat esa Allohga tegishlidir, barcha hamd Allohgadir. Allohdan o zga ibodatga loyiq iloh yo q, U yagona va sherigisizdir. Saltanat ham, hamd ham Unga tegishlidir va U hamma narsaga qodirdir. Ey Rabbim, men Sendan bu kunning yaxshiligini va undan keyingi narsalarning yaxshiligini so rayman, bu kunning yomonligidan va undan keyingi narsalarning yomonligidan Senga panoh tilayman. Ey Rabbim, Sen orqali dangasalikdan va qarilik mashaqqatlaridan panoh tilayman. Ey Rabbim, men Senga Do zdagi azobdan va qabrdagi azobdan panoh tilayman.</string>
+    <string name="dua_morning_praise_benefit">Tongning otishida yuraknı shukrona, ilohiy saltanat va to liq ma naviy panohda mustahkam qiladi.</string>
+
+    <!-- Morning: dua_morning_bika_asbahna -->
+    <string name="dua_morning_bika_asbahna_title">Hayot va tirilishni tasdiqlovchi duo</string>
+    <string name="dua_morning_bika_asbahna_trans">Ey Alloh, Sen bilan ertalabga kirdik va Sen bilan kechga kiramiz, Sen bilan yashaymiz va Sen bilan o lamiz, qaytib borish ham Senga qaradir.</string>
+    <string name="dua_morning_bika_asbahna_benefit">Mavjudlik, rizq va tirilishning to liq Allohga bog liqligini anglash niyatini yangilash uchun har ertalab o qiladi.</string>
+
+    <!-- Morning: dua_morning_afiyah_protection -->
+    <string name="dua_morning_afiyah_protection_title">Barcha tomondan sog -salomatlik va himoya so rash duosi</string>
+    <string name="dua_morning_afiyah_protection_trans">Ey Alloh, men Sendan bu dunyoda ham, oxiratda ham afv va sog -salomatlik so rayman. Ey Alloh, dinimda, dunyoviy ishlarimda, oilamda va mol-mulkimda afv va sog -salomatlik so rayman. Ey Alloh, ayiblarimni yashir va qo rquvlarimni tinchlantir. Ey Alloh, oldimdan, orqamdan, o ngimdan, chapimdan va yuqorimdan meni himoya qil; pastdan yutilishdan Seninng Buyukligingga panoh tilayman.</string>
+    <string name="dua_morning_afiyah_protection_benefit">Allohning Rasuli (s.a.v.) oltita tomonni qamrab olgan bu keng himoyani har ertalab va kechqurun hech qachon tark etmagan.</string>
+
+    <!-- Morning: dua_morning_contentment -->
+    <string name="dua_morning_contentment_title">Alloh, islom va Payg ambar bilan qanoat</string>
+    <string name="dua_morning_contentment_trans">Men Robbim sifatida Allohdan, dinim sifatida islomdan va Payg ambarim sifatida Muhammaddan (sollallohu alayhi vasallam) rozi bo ldim.</string>
+    <string name="dua_morning_contentment_benefit">Har ertalab va kechqurun buni uch marta aytgan kishini Qiyomat kuni Alloh xursand qilishi haqq bo ladi.</string>
+
+    <!-- Morning: dua_morning_ya_hayyu -->
+    <string name="dua_morning_ya_hayyu_title">Hayyu va Qayyumga to liq hidoyat uchun iltijo</string>
+    <string name="dua_morning_ya_hayyu_trans">Ey Hayyu, ey Qayyum, Seninng rahmatinng bilan madad so rayman. Barcha ishlarimni menga tuzatib ber va meni ko z yumib-ochguncha ham o zimga topshirma.</string>
+    <string name="dua_morning_ya_hayyu_benefit">Ojizlikni bartaraf etadi va insoning ruhiy va ma naviy holatini ilohiy himoyaga beradi.</string>
+
+    <!-- Morning: dua_morning_hasbiyallah -->
+    <string name="dua_morning_hasbiyallah_title">Allohning kifoyaligi (Hasbiyallohu)</string>
+    <string name="dua_morning_hasbiyallah_trans">Menga Alloh yetarlidir; Undan boshqa ibodatga loyiq iloh yo q. Unga tavakkal qildim va U ulug  Arshning Robidir.</string>
+    <string name="dua_morning_hasbiyallah_benefit">Buni ertalab va kechqurun etti marta aytgan kishiga Alloh barcha tashvishlarida yetarli bo ladi.</string>
+
+    <!-- Morning: dua_morning_bismillahil_ladhi -->
+    <string name="dua_morning_bismillahil_ladhi_title">Ofatlardan mutlaq himoya qalqoni</string>
+    <string name="dua_morning_bismillahil_ladhi_trans">Allohning ismi bilan — Uning ismi bilan na yerda, na osmonda biron narsa zarar yetkazolmaydi; U eshituvchi va biluvchidir.</string>
+    <string name="dua_morning_bismillahil_ladhi_benefit">Ertalab va kechqurun uch marta o qiladi; bandaga hech qanday kutilmagan balo yoki zaharli zarar tegmaydi.</string>
+
+    <!-- Morning: dua_morning_sayyid_istighfar_entry -->
+    <string name="dua_morning_sayyid_istighfar_entry_title">Ertalabki Sayyidul Istig for</string>
+    <string name="dua_morning_sayyid_istighfar_entry_trans">Ey Alloh, Sen mening Robbimsan, Sendan boshqa ibodatga loyiq iloh yo q. Sen meni yaratding va men Seninng banданgman, va men imkonim boricha Seninng ahdingga va va dangga sadoqatli bo laman. Qilgan ishlarimning yomonligidan Senga panoh tilayman. Sendan bo lgan ne matni tan olaman va gunohimni tan olaman, meni kechir, chunki Sendan boshqa hech kim gunohlarni kechirmaydi.</string>
+    <string name="dua_morning_sayyid_istighfar_entry_benefit">Buni ertalab ishonch bilan o qib, o sha kuni vafot etsa, jannatga kiradi.</string>
+
+    <!-- Prayer: dua_prayer_istiftah -->
+    <string name="dua_prayer_istiftah_title">Namozning ochilish duosi (Du oi Istiftoh)</string>
+    <string name="dua_prayer_istiftah_trans">Ey Alloh, Sening hamdingni aytib Seni ulug layman. Isming muborakdir, ulug lig ing yuksak, Sendan o zga ibodatga loyiq hech kim yo q.</string>
+    <string name="dua_prayer_istiftah_benefit">Farz va nafl namozlarda ochilish takbiridan keyin, Fotiha surasini o qishdan oldin aytiladi.</string>
+
+    <!-- Prayer: dua_prayer_ruku -->
+    <string name="dua_prayer_ruku_title">Ruku da (egilishda) o qiladigan duo</string>
+    <string name="dua_prayer_ruku_trans">Robbim Azimga hamd bo lsin.</string>
+    <string name="dua_prayer_ruku_benefit">Allohning Buyukligiga chuqur ta zim ko rsatib ruku da uch marta (yoki ko proq) aytiladi.</string>
+
+    <!-- Prayer: dua_prayer_rising_ruku -->
+    <string name="dua_prayer_rising_ruku_title">Ruku dan turgandagi hamd</string>
+    <string name="dua_prayer_rising_ruku_trans">Robbimiz, hamd Senga — mo l, go zal va muborak hamd.</string>
+    <string name="dua_prayer_rising_ruku_benefit">Payg ambar (s.a.v.) bu ulug vor hamdni birinchi bo lib yozib olishga o ttizdan ortiq farishta shoshilganini ko rdi.</string>
+
+    <!-- Prayer: dua_prayer_sujood -->
+    <string name="dua_prayer_sujood_title">Sajdada o qiladigan duo</string>
+    <string name="dua_prayer_sujood_trans">Rabbim A loga hamd bo lsin.</string>
+    <string name="dua_prayer_sujood_benefit">Sajdada uch marta (yoki ko proq) aytiladi — banda O z Yaratuvchisiga eng yaqin bo lgan holat.</string>
+
+    <!-- Prayer: dua_prayer_sujood_forgiveness -->
+    <string name="dua_prayer_sujood_forgiveness_title">Sajdada to liq mag firat so rash duosi</string>
+    <string name="dua_prayer_sujood_forgiveness_trans">Ey Alloh, barcha gunohlarimni kechir — kichigini ham, kabirasini ham, avvalgilarini ham, oxirgilarini ham, oshkorasini ham, yashirinini ham.</string>
+    <string name="dua_prayer_sujood_forgiveness_benefit">Sajdada o qiladigan har turdagi xatoni tozalovchi keng qamrovli Nabaviy duo.</string>
+
+    <!-- Prayer: dua_prayer_between_sujood -->
+    <string name="dua_prayer_between_sujood_title">Ikki sajda orasidagi duo (Jalsa)</string>
+    <string name="dua_prayer_between_sujood_trans">Robbim meni kechir, Robbim meni kechir. Ey Alloh, meni kechir, rahm qil, sog -salomatlik ber, hidoyat qil va rizq nasib et.</string>
+    <string name="dua_prayer_between_sujood_benefit">Ma naviy kechirim, jismoniy sog lik, ilohiy hidoyat va halol rizqni o z ichiga oladi.</string>
+
+    <!-- Prayer: dua_prayer_before_tasleem -->
+    <string name="dua_prayer_before_tasleem_title">Taslimdan oldin to rt yomonlikdan himoya</string>
+    <string name="dua_prayer_before_tasleem_trans">Ey Alloh, Do zax azobidan, qabr azobidan, hayot va o lim fitnasidin, va Yolg on Masih (Dajjol) yovuz fitnasidin Senga panoh tilayman.</string>
+    <string name="dua_prayer_before_tasleem_benefit">Payg ambar (s.a.v.) bu duoni namozni yakunlashdan oldin oxirgi tashahhuddan keyin o qishni qattiq tavsiya etgan.</string>
+
+    <!-- Prayer: dua_prayer_after_tasleem -->
+    <string name="dua_prayer_after_tasleem_title">Taslimdan so ng darhol o qiladigan duo</string>
+    <string name="dua_prayer_after_tasleem_trans">Allohdan mag firat so rayman (uch marta). Ey Alloh, Sen Salom (tinchlik)san va tinchlik Sendan keladi. Ey Jalol va Ikrom Sohibi, Sen muboraksan.</string>
+    <string name="dua_prayer_after_tasleem_benefit">Har farz namozdan keyin aytilgan dastlabki sunnat zikr.</string>
+
+    <!-- Prayer: dua_prayer_muadh_dhikr -->
+    <string name="dua_prayer_muadh_dhikr_title">Ibodatda yordam so rash duosi (Muoz)</string>
+    <string name="dua_prayer_muadh_dhikr_trans">Ey Alloh, Seni zikr qilishda, Senga shukr qilishda va Senga eng yaxshi ibodatda menga madadkor bo l.</string>
+    <string name="dua_prayer_muadh_dhikr_benefit">Payg ambar (s.a.v.) Muoz ibn Jabalning qo lini muhabbat bilan ushlab, buni har namozdan keyin tark etmaslikni vasiyat qildi.</string>
+
+    <!-- Protection: dua_protection_ayat_kursi -->
+    <string name="dua_protection_ayat_kursi_title">Oyatul Kursiy (Taxt oyati)</string>
+    <string name="dua_protection_ayat_kursi_trans">Alloh! Undan boshqa haqli ma bud yo q; U tirik va barqimdir. Uni na mudroq, na uyqu bosadi. Osmondagi va yerdagi hamma narsa Unikidor. Uning izni bo lmasa, kim ham Uning oldida shafaat qila oladi?! U ularning oldingisini ham, keyingisini ham biladi; ular esa Uning ilmidan faqat O zi xohlagan narsanigina bilishadi. Uning Kursisi osmonlar va yerni qamrab olgan, ularni saqlab-asrash Uni qiynamaydi. U eng baland va buyuk zotdir.</string>
+    <string name="dua_protection_ayat_kursi_benefit">Qur ondagi eng buyuk oyat. Har namozdan keyin o qigan kishiga jannat bilan o rtasida faqat o lim qoladi.</string>
+
+    <!-- Protection: dua_protection_evil_eye_children -->
+    <string name="dua_protection_evil_eye_children_title">Ko z tegishi va shaytonlardan panoh tilash</string>
+    <string name="dua_protection_evil_eye_children_trans">Har bir shayton va zaharli hayvondan va har bir hasadchi, zararli ko zdan Allohning to liq so zlariga panoh tilayman.</string>
+    <string name="dua_protection_evil_eye_children_benefit">Payg ambar Ibrohim bu duoni Ishoq va Ismoilga, Payg ambar Muhammad (s.a.v.) esa Hasan va Husayn ustiga o qigan.</string>
+
+    <!-- Protection: dua_protection_three_times -->
+    <string name="dua_protection_three_times_title">Allohning ismi bilan himoya</string>
+    <string name="dua_protection_three_times_trans">Allohning ismi bilan — Uning ismi bilan na yerda, na osmonda biron narsa zarar yetkazolmaydi; U eshituvchi va biluvchidir.</string>
+    <string name="dua_protection_three_times_benefit">Uch marta o qilganda mo minnni zarar, zaharlar va kutilmagan balodan to liq himoya qiladi.</string>
+
+    <!-- Protection: dua_protection_words_of_allah -->
+    <string name="dua_protection_words_of_allah_title">Allohning mukammal so zlariga panoh tilash</string>
+    <string name="dua_protection_words_of_allah_trans">Allohning yaratgan narsalarining yomonligidan Uning mukammal so zlariga panoh tilayman.</string>
+    <string name="dua_protection_words_of_allah_benefit">Qaysi manzilga to xtab buni o qisa, o sha joydan ketguncha hech narsa unga zarar yetkazolmaydi.</string>
+
+    <!-- Protection: dua_protection_leaving_home -->
+    <string name="dua_protection_leaving_home_title">Uydan chiqishdagi duo</string>
+    <string name="dua_protection_leaving_home_trans">Allohning ismi bilan, Allohga tavakkal qildim; Allohdan o zga kuch va quvvat yo q.</string>
+    <string name="dua_protection_leaving_home_benefit">Farishtalar mo minga: «Sen hidoyat qilindingiz, himoya qilindingiz va asraldingiz» derlar va shayton yo lidan chekinadi.</string>
+
+    <!-- Protection: dua_protection_evil_companions -->
+    <string name="dua_protection_evil_companions_title">Yovuz qo shnilar va xoin do stlardan himoya</string>
+    <string name="dua_protection_evil_companions_trans">Ey Alloh, yomon qo shnilikdan, menni qarilikdan oldin oqartiradigan yo ldoshdan, ustimdan ega bo ladigan farzanddan, azob bo ladigan boylikdan va ko zlari meni kuzatib, qalbi meni kuzatib turadigan makkorli do stdan panoh tilayman: yaxshilik ko rsa yashiradi, yomonlik ko rsa oshkor qiladi.</string>
+    <string name="dua_protection_evil_companions_benefit">Zararli ijtimoiy munosabatlar, tuhmat, uy azoblari va xoin tanishlardan himoya qiladi.</string>
+
+    <!-- Forgiveness: dua_sayyid_istighfar -->
+    <string name="dua_sayyid_istighfar_title">Sayyidul Istig for (Istig forning sayyidi)</string>
+    <string name="dua_sayyid_istighfar_trans">Ey Alloh, Sen mening Robbimsan, Sendan boshqa ibodatga loyiq iloh yo q. Sen meni yaratding va men Seninng bandangman, va men imkonim boricha Seninng ahdingga va va dangga sadoqatli bo laman. Qilgan ishlarimning yomonligidan Senga panoh tilayman. Sendan bo lgan ne matni tan olaman va gunohimni tan olaman, meni kechir, chunki Sendan boshqa hech kim gunohlarni kechirmaydi.</string>
+    <string name="dua_sayyid_istighfar_benefit">Tavbaning eng yuksak formulasi. Chin ishonch bilan o qigan kishiga jannat kafolatlanadi.</string>
+
+    <!-- Forgiveness: dua_forgiveness_yunus -->
+    <string name="dua_forgiveness_yunus_title">Payg ambar Yunus (Zunnun) alayhi salomning kitdagi duosi</string>
+    <string name="dua_forgiveness_yunus_trans">Sendan o zga ibodatga loyiq iloh yo q, Sen poksan! Darhaqiqat, men zolimlardan bo ldim.</string>
+    <string name="dua_forgiveness_yunus_benefit">Hech bir mo min hech qanday qiyinchilik yoki balo paytida bu duo bilan Allohga iltijo qilmaydiki, Alloh uni yengillashtirmasin.</string>
+
+    <!-- Forgiveness: dua_forgiveness_adam_hawwa -->
+    <string name="dua_forgiveness_adam_hawwa_title">Odam va Havvoning samimiy tavba duosi</string>
+    <string name="dua_forgiveness_adam_hawwa_trans">Robbimiz! Biz o zimizga zulm qildik. Agar bizni kechirmasang va rahm qilmasang, albatta ziyonkorlardan bo lamiz.</string>
+    <string name="dua_forgiveness_adam_hawwa_benefit">Alloh Odam va Havvoga mag firat so raganda o rgatgan dastlabki pushaymonlik so zlari.</string>
+
+    <!-- Forgiveness: dua_forgiveness_abu_bakr -->
+    <string name="dua_forgiveness_abu_bakr_title">Abu Bakr as-Siddiqqa o rgatilgan duo</string>
+    <string name="dua_forgiveness_abu_bakr_trans">Ey Alloh, men nafsimga ko p zulm qildim, gunohlarni esa faqat Sen kechirasan. Sen tomoningdan menga mag firat ber va menga rahm qil; albatta Sen kechiruvchi va mehribonsan.</string>
+    <string name="dua_forgiveness_abu_bakr_benefit">Allohning Rasuli (s.a.v.) namozda o qishi uchun to g ridan-to g ri Abu Bakrga o rgatgan.</string>
+
+    <!-- Forgiveness: dua_forgiveness_general_cleansing -->
+    <string name="dua_forgiveness_general_cleansing_title">O tgan gunohlarni to liq o chirish uchun istig for</string>
+    <string name="dua_forgiveness_general_cleansing_trans">O zidan boshqa iloh yo q bo lgan Buyuk Allohdan, Tirik va Barqim Allohdan mag firat so rayman va Unga tavba qilaman.</string>
+    <string name="dua_forgiveness_general_cleansing_benefit">Buni o qigan kishining gunohlari kechirilar — hatto u qo shindan qochib ketgan bo lsa ham.</string>
+
+    <!-- Forgiveness: dua_forgiveness_kaffaratul_majlis -->
+    <string name="dua_forgiveness_kaffaratul_majlis_title">Majlislar gunohini kaffora qilish (Kafforatul majlis)</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_trans">Ey Alloh, Sening hamdingni aytib Seni ulug layman. Sendan o zga ibodatga loyiq iloh yo qligiga guvohlik beraman. Sendan mag firat so rayman va Senga tavba qilaman.</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_benefit">Har qanday yig inda yoki suhbatda bo lgan bekor so z, e tiborsizlik yoki bo lar-bo lmas gapni kaffora qiladi.</string>
+
+    <!-- Anxiety: dua_anxiety_relief -->
+    <string name="dua_anxiety_relief_title">Qayg u, dangasalik va qarzdan xalos bo lish duosi</string>
+    <string name="dua_anxiety_relief_trans">Ey Alloh, g am-qayg udan va kulfatdan, ojizlikdan va dangasalikdan, qo rqoqlikdan va baxillikdan, qarz yukidan va odamlarning ta siridan Senga panoh tilayman.</string>
+    <string name="dua_anxiety_relief_benefit">Hissiy tinchlik, samaradorlik, moliyaviy erkinlik va sha n uchun keng qamrovli iltijo.</string>
+
+    <!-- Anxiety: dua_anxiety_karb -->
+    <string name="dua_anxiety_karb_title">Og ir balo paytidagi duo (Du oul karb)</string>
+    <string name="dua_anxiety_karb_trans">Allohdan o zga ibodatga loyiq iloh yo q — Buyuk va Halim. Allohdan o zga ibodatga loyiq iloh yo q — Ulug  Arshning Robbi. Allohdan o zga ibodatga loyiq iloh yo q — osmonlar Robbi, yer Robbi va Mukarram Arshning Robbi.</string>
+    <string name="dua_anxiety_karb_benefit">Payg ambar (s.a.v.) kuchli ruhiy iztirob yoki inqiroz chog ida buni o qir edi.</string>
+
+    <!-- Anxiety: dua_anxiety_making_hard_easy -->
+    <string name="dua_anxiety_making_hard_easy_title">Biror narsa qiyinlashganda o qiladigan duo</string>
+    <string name="dua_anxiety_making_hard_easy_trans">Ey Alloh, Sen osonlashtirsang oson bo ladi; qiyinni ham agar xohlasang oson qilasen.</string>
+    <string name="dua_anxiety_making_hard_easy_benefit">Murakkab imtihonlar, og ir vazifalar, mushkul suhbatlar va qiyin to siqlar oldidan o qiladi.</string>
+
+    <!-- Anxiety: dua_anxiety_debt_settlement -->
+    <string name="dua_anxiety_debt_settlement_title">Qarzdan xalos bo lish duosi</string>
+    <string name="dua_anxiety_debt_settlement_trans">Ey Alloh, harom narsalar o rniga halovatlisini menga yetarli qil va Sendan o zgaga muhtoj qolmasin uchun fazling bilan meni boy qil.</string>
+    <string name="dua_anxiety_debt_settlement_benefit">Ali (roziyallohu anhu) dedi: «Qarzing Seer tog i kabi bo lsa ham, Alloh uni sening nomingga to laydi».</string>
+
+    <!-- Anxiety: dua_anxiety_rahmataka_arju -->
+    <string name="dua_anxiety_rahmataka_arju_title">Barcha ishda ilohiy rahmat so rash iltijosi</string>
+    <string name="dua_anxiety_rahmataka_arju_trans">Ey Alloh, Seninng rahmatinggdan umid qilaman, meni ko z yumib ochguncha ham o zimga qoldirma. Barcha ishlarimni tuzatib ber; Sendan o zga ibodatga loyiq iloh yo q.</string>
+    <string name="dua_anxiety_rahmataka_arju_benefit">Qayg ulining duosi; yurakning ojizlik, umidsizlik va depressiyadan himoyasi.</string>
+
+    <!-- Anxiety: dua_anxiety_in_affliction -->
+    <string name="dua_anxiety_in_affliction_title">Xavotirli xabar yoki yo qotish vaqtidagi duo</string>
+    <string name="dua_anxiety_in_affliction_trans">Darhaqiqat, biz Allohga tegishlimiz va darhaqiqat Unga qaytamiz. Ey Alloh, musibatimda meni mukofotla va uning o rniga menga yaxshirog ini ber.</string>
+    <string name="dua_anxiety_in_affliction_benefit">Ummu Salama Abu Salamaning vafotida buni aytdi va Alloh unga Payg ambar Muhammad (s.a.v.)ni turmush o rtog i qilib berdi.</string>
+
+    <!-- Sleep: dua_sleep_dua -->
+    <string name="dua_sleep_dua_title">Uxlash vaqtidagi duo</string>
+    <string name="dua_sleep_dua_trans">Seninng isming bilan, ey Alloh, o laman va yashaman.</string>
+    <string name="dua_sleep_dua_benefit">Kichik o lim bo lgan uyquga ketishdan oldin ruhni Allohga topshiradi.</string>
+
+    <!-- Sleep: dua_sleep_side_dusting -->
+    <string name="dua_sleep_side_dusting_title">O ng yonboshga yotish duosi</string>
+    <string name="dua_sleep_side_dusting_trans">Seninng isming bilan, Robbim, yonboshimni qo yaman va Seninng isming bilan ko taraman. Agar ruhimni olsang, unga rahm qil; agar qaytarsang, solih bandalaringgni qo rig andek qo riga.</string>
+    <string name="dua_sleep_side_dusting_benefit">O ng yonboshga yotishdan oldin to shagini uch marta qoqib o qiladigan sunnat duo.</string>
+
+    <!-- Sleep: dua_sleep_fitrah_surrender -->
+    <string name="dua_sleep_fitrah_surrender_title">Ruhning to liq taslim bo lishi (Fitra duosi)</string>
+    <string name="dua_sleep_fitrah_surrender_trans">Ey Alloh, ruhimni Senga topshirdim, ishlarimni Senga havola qildim, yuzimni Senga qaratdim va Senga intilish va qo rquv tufayli belimni Senga tayadim. Sendan faqat Senga qarab qochib qutulish yo q. Ey Alloh, Sen nozil qilgan Kitobingga va yuborgan Payg ambaringga iymon keltirdim.</string>
+    <string name="dua_sleep_fitrah_surrender_benefit">Payg ambar (s.a.v.) bularni uxlashdan oldin eng so nggi so z qilishni buyurdi; o sha kechasi vafot etsa, toza imon ustida vafot etadi.</string>
+
+    <!-- Sleep: dua_sleep_waking_up -->
+    <string name="dua_sleep_waking_up_title">Uyg ongandagi duo</string>
+    <string name="dua_sleep_waking_up_trans">Bizni o ldirgandan keyin tiriltirgan Allohga hamd bo lsin va qaytib borish Uningadir.</string>
+    <string name="dua_sleep_waking_up_benefit">Yaxshi ishlar qilish imkoni bo lgan yangi hayot kunini kutib oladigan birinchi ong shukronasi.</string>
+
+    <!-- Sleep: dua_sleep_turning_restless -->
+    <string name="dua_sleep_turning_restless_title">Bezovta uyg onganda yoki ag darilganda o qiladigan duo</string>
+    <string name="dua_sleep_turning_restless_trans">Allohdan o zga ibodatga loyiq iloh yo q — Yagona, Qahhor, osmonlar va yer va ikkalasi orasidagi narsalarning Robbi, Aziz, G affor.</string>
+    <string name="dua_sleep_turning_restless_benefit">Payg ambar (s.a.v.) kechasi uyg onib ag darilganida buni o qir edi.</string>
+
+    <!-- Travel: dua_travel_dua -->
+    <string name="dua_travel_dua_title">Safarga chiqishdagi duo (transport minishdagi)</string>
+    <string name="dua_travel_dua_trans">Buni biz uchun bo ysundirgan Zotga hamd bo lsin, biz esa buni qo lga kirita olmasdik; va albatta Robbimizga qaytamiz.</string>
+    <string name="dua_travel_dua_benefit">Safar uchun har qanday transport — mashina, samolyot, poyezd yoki kemaga minishda o qiladi.</string>
+
+    <!-- Travel: dua_travel_complete_journey -->
+    <string name="dua_travel_complete_journey_title">Himoya uchun to liq safar duosi</string>
+    <string name="dua_travel_complete_journey_trans">Ey Alloh, bu safarimizda Sendan yaxshilik, taqvo va Sen rozi bo ladigan amallarni tilaymiz. Ey Alloh, bu safarni osonlashtir va masofasini qisqartir. Ey Alloh, Sen safarning hamrohisan va oilaning qo riqchisisan. Ey Alloh, safar mashaqqatlaridan, g amli manzaralardan va mol-mulk va oilaga yomon qaytishdan Senga panoh tilayman.</string>
+    <string name="dua_travel_complete_journey_benefit">Musofir, ulov, yuklar va uyda qolgan sevganlarni ilohiy himoyaga oladi.</string>
+
+    <!-- Travel: dua_travel_entrusting_resident -->
+    <string name="dua_travel_entrusting_resident_title">Musofirning qoluvchilarni topshirish duosi</string>
+    <string name="dua_travel_entrusting_resident_trans">Seni Allohga topshirdim, Uning omonatlari hech qachon yo qolmaydi.</string>
+    <string name="dua_travel_entrusting_resident_benefit">Qodir Allohning himoyasiga topshirilgan narsa yo q bo lishdan va zarardan saqlanadi.</string>
+
+    <!-- Travel: dua_travel_return_home -->
+    <string name="dua_travel_return_home_title">Safardan sog -omon qaytishdagi duo</string>
+    <string name="dua_travel_return_home_trans">Robbimizga ibodat qiluvchi, hamd aytuvchi va tavba qiluvchi holda qaytamiz.</string>
+    <string name="dua_travel_return_home_benefit">Safardan keyin o z shahri yoki uyiga sog -omon yetib kelganda o qiladi.</string>
+
+    <!-- Travel: dua_travel_entering_town -->
+    <string name="dua_travel_entering_town_title">Yangi shaharga yoki manzilga kirishdagi duo</string>
+    <string name="dua_travel_entering_town_trans">Ey Alloh, yetti osmonning va ular qoplab olgan narsalarning Robbi, yetti yerning va ular ko targan narsalarning Robbi, shaytonlarning va ular adashtirgan narsalarning Robbi, shamollarning va ular tarqatgan narsalarning Robbi: Sendan bu shaharning yaxshiligini, uning aholisining yaxshiligini va unda bor narsalarning yaxshiligini so rayman; uning yomonligidan, uning aholisining yomonligidan va unda bor narsalarning yomonligidan Senga panoh tilayman.</string>
+    <string name="dua_travel_entering_town_benefit">Musofirni chet el kasalliklari, noto g ri aholi va yangi manzildagi baxtsizliklardan himoya qiladi.</string>
+
+    <!-- Food: dua_food_before_eating -->
+    <string name="dua_food_before_eating_title">Ovqat va ichimlik oldidan o qiladigan duo</string>
+    <string name="dua_food_before_eating_trans">Allohning ismi bilan. Ey Alloh, bizga ato etgan narsangni muborak qil va bizni Do zax azobidan saqla.</string>
+    <string name="dua_food_before_eating_benefit">Ovqatga baraka kiritadi, tanani oziqlantirsadi va shaytonning ovqatga sherik bo lishini oldini oladi.</string>
+
+    <!-- Food: dua_food_forgot_bismillah -->
+    <string name="dua_food_forgot_bismillah_title">Ovqat boshida Bismillohni unutib qo ysa</string>
+    <string name="dua_food_forgot_bismillah_trans">Allohning ismi bilan — boshida ham, oxirida ham.</string>
+    <string name="dua_food_forgot_bismillah_benefit">Ovqatning yarmida eslangan bo lsa ham, ilohiy barakasini qayta tiklaydi.</string>
+
+    <!-- Food: dua_food_after_eating -->
+    <string name="dua_food_after_eating_title">Ovqatdan keyin o qiladigan duo (o tgan gunohlar kechirilar)</string>
+    <string name="dua_food_after_eating_trans">Meni bilan oziqlantirib va tomonidan hech kuch va quvvatsiz menga rizq bergan Allohga hamd bo lsin.</string>
+    <string name="dua_food_after_eating_benefit">Payg ambar (s.a.v.) aytdi: kim buni ovqatdan keyin o qisa, uning o tgan kichik gunohlari kechirilar.</string>
+
+    <!-- Daily: dua_daily_washroom_enter -->
+    <string name="dua_daily_washroom_enter_title">Hojatxonaga kirish oldidan o qiladigan duo</string>
+    <string name="dua_daily_washroom_enter_trans">Allohning ismi bilan. Ey Alloh, erkak va urg ochi nopok jinlardan Senga panoh tilayman.</string>
+    <string name="dua_daily_washroom_enter_benefit">Insoniy hayo va ko rinmas jinlarning nigohи o rtasida ma naviy to siq o rnatadi.</string>
+
+    <!-- Daily: dua_daily_washroom_exit -->
+    <string name="dua_daily_washroom_exit_title">Hojatxonadan chiqqandagi duo</string>
+    <string name="dua_daily_washroom_exit_trans">Seningdan mag firat so rayman. Zararli narsani mendan olib, rahatliqni va sog likni in om etgan Allohga hamd bo lsin.</string>
+    <string name="dua_daily_washroom_exit_benefit">Hazm qilish va jismoniy sog lik mo jizasiga chuqur shukrona bildiradi.</string>
+
+    <!-- Daily: dua_daily_enter_home -->
+    <string name="dua_daily_enter_home_title">Uyga kirishdagi duo</string>
+    <string name="dua_daily_enter_home_trans">Allohning ismi bilan kiramiz, Allohning ismi bilan chiqamiz va Robbimizga tayanamiz.</string>
+    <string name="dua_daily_enter_home_benefit">Shaytonning uyga kirib, oila bilan kechani o tkazishini oldini oladi.</string>
+
+    <!-- Daily: dua_daily_wearing_clothes -->
+    <string name="dua_daily_wearing_clothes_title">Yangi kiyim kiyishdagi duo</string>
+    <string name="dua_daily_wearing_clothes_trans">Meni bu kiyim bilan kiyintirgan va hech kuch va quvvatsiz menga bergan Allohga hamd bo lsin.</string>
+    <string name="dua_daily_wearing_clothes_benefit">Kamtarlik, uyat uchun shukrona va o tgan kamchiliklarni kaffora qilishni tarbiyalaydi.</string>
+
+    <!-- Quranic: dua_quranic_rabbana_atina -->
+    <string name="dua_quranic_rabbana_atina_title">Ikki dunyo saodati (Robbana atina)</string>
+    <string name="dua_quranic_rabbana_atina_trans">Robbimiz, bizga bu dunyoda ham, oxiratda ham yaxshilik ber va bizni Do zax azobidan asra.</string>
+    <string name="dua_quranic_rabbana_atina_benefit">Payg ambar Muhammad (s.a.v.)ning bu dunyo va oxirat barcha yaxshiliklarini birlashtirgan eng ko p o qigan duosi.</string>
+
+    <!-- Quranic: dua_quranic_la_tuzigh -->
+    <string name="dua_quranic_la_tuzigh_title">Yurakning to g ri yo ldan og masligiga mustahkamlik</string>
+    <string name="dua_quranic_la_tuzigh_trans">Robbimiz! Sen bizni hidoyat qilgandan keyin yuraklarimizni to g ri yo ldan og dirma va bizga Seninng tomoningdan rahmat ato et; albatta Sen ko p ato qiluvchisan.</string>
+    <string name="dua_quranic_la_tuzigh_benefit">Yuraknı shak-shubha, munofiqlik, chalkashlik va ma naviy pasayishdan saqlab qoladi.</string>
+
+    <!-- Quranic: dua_quranic_zidni_ilma -->
+    <string name="dua_quranic_zidni_ilma_title">Ilm ziyodasi uchun duo</string>
+    <string name="dua_quranic_zidni_ilma_trans">Robbim! Foydali ilmimni oshir.</string>
+    <string name="dua_quranic_zidni_ilma_benefit">Alloh Payg ambarini (s.a.v.) ko proq so rashga to g ridan-to g ri buyurgan yagona dunyoviy narsa.</string>
+
+    <!-- Quranic: dua_quranic_patience_firmness -->
+    <string name="dua_quranic_patience_firmness_title">Qiyinchiliklarga sabr va g alaba</string>
+    <string name="dua_quranic_patience_firmness_trans">Robbimiz! Ustimizga sabr yog dir, oyoqlarimizni mahkam qil va kofir qavmga qarshi bizga g alaba ber.</string>
+    <string name="dua_quranic_patience_firmness_benefit">Tolut qo shini Joliutga qarshi buni o qidi; jasorat va temir imonni ilhomlantiradi.</string>
+
+    <!-- Quranic: dua_quranic_perfect_light -->
+    <string name="dua_quranic_perfect_light_title">Qiyomat kunida nurni to ldirish</string>
+    <string name="dua_quranic_perfect_light_trans">Robbimiz, nurimizni bizga to ldiring va bizni kechiring; albatta Sen hamma narsaga qodirsan.</string>
+    <string name="dua_quranic_perfect_light_benefit">Sirotdan o tayotgan mo minlarning iltijosi — munofiqlarning nuri o chirilganda.</string>
+
+    <!-- Quranic: dua_quranic_musa_speech -->
+    <string name="dua_quranic_musa_speech_title">Ishlarda osonlik va nutqda ravonlik (Payg ambar Muso)</string>
+    <string name="dua_quranic_musa_speech_trans">Robbim! Ko ksimni kengaytir, ishimni osonlashtir va tilimning tugunini yech, toki gapimni tushunsinlar.</string>
+    <string name="dua_quranic_musa_speech_benefit">Prezentatsiyalar, nutqlar, imtihonlar va og ir mas uliyatlardan oldingi xavotirni bartaraf etadi.</string>
+
+    <!-- Health: dua_health_ayyoob_healing -->
+    <string name="dua_health_ayyoob_healing_title">Payg ambar Ayyub alayhi salomning shifo duosi</string>
+    <string name="dua_health_ayyoob_healing_trans">Darhaqiqat, menga balo yetdi va Sen eng mehribonlarning mehiboniisan.</string>
+    <string name="dua_health_ayyoob_healing_benefit">Alloh Payg ambar Ayyubni yillar davom etgan og ir kasallikdan shu kamtar iltijo orqali shifo bergan.</string>
+
+    <!-- Health: dua_health_prophetic_ruqyah -->
+    <string name="dua_health_prophetic_ruqyah_title">Kasallikka nabaviy Ruqiya (Adhibil ba s)</string>
+    <string name="dua_health_prophetic_ruqyah_trans">Ey Alloh, odamlarning Robbi, baloни olib tashla va shifо ber; Sen Shofisan, Seninng shifoyingdan boshqa shifo yo q — kasallik qoldirmaydigan shifo.</string>
+    <string name="dua_health_prophetic_ruqyah_benefit">Allohning Rasuli (s.a.v.) buni o ng qo li bilan bemorni sekin silab o qir edi.</string>
+
+    <!-- Health: dua_health_hand_on_pain -->
+    <string name="dua_health_hand_on_pain_title">Jismoniy og riq joyiga qo l qo yish</string>
+    <string name="dua_health_hand_on_pain_trans">Allohning ismi bilan (uch marta). His qilayotgan va qo rqayotgan narsalarning yomonligidan Allohga va Uning Qudratiga panoh tilayman (etti marta).</string>
+    <string name="dua_health_hand_on_pain_benefit">Payg ambar (s.a.v.) Usmon ibn Abil-Osga kuchli jismoniy og riq uchun o rgatdi; u darhol shifo topdi.</string>
+
+    <!-- Health: dua_health_visiting_sick -->
+    <string name="dua_health_visiting_sick_title">Bemorni ziyorat qilishdagi duo</string>
+    <string name="dua_health_visiting_sick_trans">Zarar yo q, inshoollo poklanish bo lur. Uni shifo bering, deb Buyuk Allohga, Ulug  Arshning Robbiga iltijo qilaman.</string>
+    <string name="dua_health_visiting_sick_benefit">Bemorni ziyorat qilib buni etti marta o qigan kishiga — agar ajali yetmagan bo lsa — Alloh unga shifo beradi.</string>
+
+    <!-- Health: dua_health_seeing_afflicted -->
+    <string name="dua_health_seeing_afflicted_title">Balo yetgan odamni ko rgandagi duo</string>
+    <string name="dua_health_seeing_afflicted_trans">Meni seni sinab ko rgan narsadan saqlab qo ygan va yaratganlarining ko plaridan ustun qilgan Allohga hamd bo lsin.</string>
+    <string name="dua_health_seeing_afflicted_benefit">Balo yetgan odamni ko rib, buni o z ichida jim aytgan kishi umrbod o sha baladan himoya qilinadi.</string>
+
+    <!-- Family: dua_family_parents_mercy -->
+    <string name="dua_family_parents_mercy_title">Ota-onaga rahmat so rash duosi</string>
+    <string name="dua_family_parents_mercy_trans">Robbim! Ularni menга kichikligimda tarbiya qilganlari kabi rahm qil.</string>
+    <string name="dua_family_parents_mercy_benefit">Tirik va vafot etgan ota-onalar uchun farzandlik vazifalari va uzluksiz sadaqaga bo lgan ilohiy Qur on amri.</string>
+
+    <!-- Family: dua_family_parents_forgiveness -->
+    <string name="dua_family_parents_forgiveness_title">Ota-ona va barcha mo minlarni kechirish duosi</string>
+    <string name="dua_family_parents_forgiveness_trans">Robbimiz! Hisob ko rilgan kuni meni va ota-onamni va mo minlarni kechir.</string>
+    <string name="dua_family_parents_forgiveness_benefit">Payg ambar Ibrohimning butun oilani abadiy kechirimda birlashtirgan samimiy iltijosi.</string>
+
+    <!-- Family: dua_family_righteous_offspring -->
+    <string name="dua_family_righteous_offspring_title">Solih avlod uchun duo (Payg ambar Zakariyyo)</string>
+    <string name="dua_family_righteous_offspring_trans">Robbim! Menga Seninng tomoningdan yaxshi avlod ato et; albatta Sen duolarni eshituvchisan.</string>
+    <string name="dua_family_righteous_offspring_benefit">Payg ambar Yahyoning mo jizaviy tug ilishi bilan ijobat topdi; taqvodor va sharafli avlod keltiradi.</string>
+
+    <!-- Family: dua_family_comfort_of_eyes -->
+    <string name="dua_family_comfort_of_eyes_title">Turmush o rtog i va farzandlar ko z quvonchi sifatida</string>
+    <string name="dua_family_comfort_of_eyes_trans">Robbimiz! Bizga juftlarimizdan va zurriyotlarimizdan ko z quvonchi ato et va bizni taqvodorlarга imam qil.</string>
+    <string name="dua_family_comfort_of_eyes_benefit">Rohmonning haqiqiy bandalarining (Ibadurahmon) ko zga ko ringan belgisi.</string>
+
+    <!-- Family: dua_family_gratitude_parents -->
+    <string name="dua_family_gratitude_parents_title">Ota-ona uchun shukrona va solih avlodlar duosi</string>
+    <string name="dua_family_gratitude_parents_trans">Robbim, menga va ota-onamga in om etgan ne mating uchun shukr qilishimga va Sen rozi bo ladigan solih amal qilishimga ilhom ber va zurriyotimni to g ri qil. Albatta men Senga tavba bilan qaytdim va men musulmonlardanman.</string>
+    <string name="dua_family_gratitude_parents_benefit">Avlodlar bo ylab chuqur tinchlik va baraka hamda umr bo yi amallarning ilohiy qabuli keladi.</string>
+
+    <!-- Guidance: dua_guidance_istikharah_complete -->
+    <string name="dua_guidance_istikharah_complete_title">Istiхора duosi (Qarorlarda hidoyat izlash)</string>
+    <string name="dua_guidance_istikharah_complete_trans">Ey Alloh, men Seninng ilminng orqali Sendan maslahat so rayman va Seninng Qudrating bilan qodir bo lishni tilayman va Seninng Buyuk Fazlinngdan so rayman. Chunki Sen qodirsan, men esa qodir emasman, Sen bilasan, men esa bilmayman va Sen g aybni bilguvchisan. Ey Alloh, agar bu ish mening dinim, hayotim va ishlarimning oxiri uchun yaxshi ekanini bilsang, uni menga taqdir qil, osonlashtir va unda menga baraka ber. Agar bu ish dini, hayotim va ishlarimning oxiri uchun yomon ekanini bilsang, undan meni ham, uni ham mendan yiroq qil va menga qaerda bo lmasin yaxshilikni taqdir qil va meni undan rozi qil.</string>
+    <string name="dua_guidance_istikharah_complete_benefit">Payg ambar (s.a.v.) bu duoni sahobaga Qur ondan sura o rgatgani kabi o rgatdi — barcha qarorlar uchun.</string>
+
+    <!-- Guidance: dua_guidance_piety_chastity -->
+    <string name="dua_guidance_piety_chastity_title">Hidoyat, taqvo va o z-o ziga kifoyalik duosi</string>
+    <string name="dua_guidance_piety_chastity_trans">Ey Alloh, Sendan hidoyat, taqvo, iffat va o z-o ziga kifoyalikni so rayman.</string>
+    <string name="dua_guidance_piety_chastity_benefit">Ma naviy yuksalish, xulq tuzatish va odamlarga muhtoj bo lmaslikning asosiy ustunlarini birlashtiradi.</string>
+
+    <!-- Guidance: dua_guidance_turner_of_hearts -->
+    <string name="dua_guidance_turner_of_hearts_title">Yurakning mustahkamligi (Yo Muqallibal qulub)</string>
+    <string name="dua_guidance_turner_of_hearts_trans">Ey Qalblarni ag daruvchi, qalbimni Seninng dinings ustida mustahkam qil.</string>
+    <string name="dua_guidance_turner_of_hearts_benefit">Payg ambar (s.a.v.) hayoti davomida eng ko p o qigan duosi.</string>
+
+    <!-- Guidance: dua_guidance_director_of_hearts -->
+    <string name="dua_guidance_director_of_hearts_title">Yuraklarni ilohiy itoatga yo naltirish</string>
+    <string name="dua_guidance_director_of_hearts_trans">Ey Alloh, qalblarni boshqaruvchi, qalblerimizni Seninng itoatingga yo nalt.</string>
+    <string name="dua_guidance_director_of_hearts_benefit">Payg ambar (s.a.v.) tushuntirdi: barcha qalblar Rahmonning ikki barmog i orasidadur va U ularni xohlagan tarafga buradi.</string>
+
+    <!-- Guidance: dua_guidance_straight_path -->
+    <string name="dua_guidance_straight_path_title">To g rilik va mustaqimlik uchun duo</string>
+    <string name="dua_guidance_straight_path_trans">Ey Alloh, meni hidoyat qil va to g ri tut.</string>
+    <string name="dua_guidance_straight_path_benefit">Payg ambar (s.a.v.) Ali ibn Abi Tolibga o rgatdi, u dedi: «De: Ey Alloh, meni hidoyat qil va to g ri tut; hidoyatdan to g ri yo lga ergashishni, to g rilikdan esa o q to g riliganini anglashing kerak».</string>
+
+
+    <!-- Allah's 99 Names - Meanings and Explanations -->
+    <string name="name_meaning_1">Eng Mehribon</string>
+    <string name="name_exp_1">Bu dunyoda barcha mavjudotlarga mo\'l rahmat egasi.</string>
+    <string name="name_meaning_2">Alohida Rahmdil</string>
+    <string name="name_exp_2">Mo\'minlarga beqiyos va uzluksiz rahmat baxsh etuvchi.</string>
+    <string name="name_meaning_3">Podshoh</string>
+    <string name="name_exp_3">Barcha yaratilmishlar va mulkning mutlaq egasi va hukmdori.</string>
+    <string name="name_meaning_4">Muqaddas</string>
+    <string name="name_exp_4">Har qanday nuqson va kamchilikdan butunlay pokdirgan Zot.</string>
+    <string name="name_meaning_5">Tinchlik Manbai</string>
+    <string name="name_exp_5">Har qanday ayibdan pok bo\'lgan, tinchlik va xavfsizlik baxsh etuvchi.</string>
+    <string name="name_meaning_6">Iymon Ilhom Etuvchi</string>
+    <string name="name_exp_6">Mo\'minlarga barcha va\'dalarini bajaruvchi xavfsizlik kafili.</string>
+    <string name="name_meaning_7">Qo\'riqchi</string>
+    <string name="name_exp_7">Barcha narsani kuzatuvchi va muhofaza qiluvchi Nazoratchi.</string>
+    <string name="name_meaning_8">Qudratli</string>
+    <string name="name_exp_8">Qudrat va kuchi yengib bo\'lmaydigan Zot.</string>
+    <string name="name_meaning_9">Zorlovchi</string>
+    <string name="name_exp_9">Singanlarni tuzatuvchi va mutlaq irodasini amalga oshiruvchi.</string>
+    <string name="name_meaning_10">Ulug\'</string>
+    <string name="name_exp_10">Barcha yaratilmishlardan haqiqatan buyuk va oliy bo\'lgan Zot.</string>
+    <string name="name_meaning_11">Yaratuvchi</string>
+    <string name="name_exp_11">Hamma narsani yo\'qlikdan vujudga keltirgan Zot.</string>
+    <string name="name_meaning_12">Ibtidochi</string>
+    <string name="name_exp_12">Oldingi namuna bo\'lmay turib, mukammal nisbatda yaratuvchi.</string>
+    <string name="name_meaning_13">Shakl Beruvchi</string>
+    <string name="name_exp_13">Har bir yaralgan mavjudotga alohida shakl va go\'zallik baxsh etuvchi Musavvir.</string>
+    <string name="name_meaning_14">Kechiruvchi</string>
+    <string name="name_exp_14">Doimiy ravishda gunohlarni kechirib, nuqsonlarni yashiruvchi.</string>
+    <string name="name_meaning_15">Hokimiyatli</string>
+    <string name="name_exp_15">Barcha yaratilmishlar ustidan to\'liq hukmronlikka ega Zot.</string>
+    <string name="name_meaning_16">In\'om Etuvchi</string>
+    <string name="name_exp_16">Hech narsa kutmay doimiy ravishda sovg\'a berib turuvchi.</string>
+    <string name="name_meaning_17">Rizq Beruvchi</string>
+    <string name="name_exp_17">Aql, jism va ruhga rizq yetkazib beruvchi.</string>
+    <string name="name_meaning_18">Ochuvchi</string>
+    <string name="name_exp_18">Rahmat, g\'alaba va ilm eshiklarini ochuvchi.</string>
+    <string name="name_meaning_19">Hamma Narsani Biluvchi</string>
+    <string name="name_exp_19">Ilmi oshkora va yashirin narsalarni qamrab oluvchi Zot.</string>
+    <string name="name_meaning_20">Qisuvchi</string>
+    <string name="name_exp_20">Ilohiy hikmat bilan rizqni chekluvchi Zot.</string>
+    <string name="name_meaning_21">Kengaytiruvchi</string>
+    <string name="name_exp_21">Yurak va rizqni saxiylik bilan kengaytiruvchi Zot.</string>
+    <string name="name_meaning_22">Pastga Tushiruvchi</string>
+    <string name="name_exp_22">Zolimlarni xor qilib, O\'zi xohlagan kishini pastga tushiruvchi.</string>
+    <string name="name_meaning_23">Ko\'taruvchi</string>
+    <string name="name_exp_23">Mo\'minlarni martaba, iymon va maqomda yuksaltiruvchi.</string>
+    <string name="name_meaning_24">Sharaf Baxsh Etuvchi</string>
+    <string name="name_exp_24">Haqqa ergashganlarga sharaf va hurmat baxsh etuvchi.</string>
+    <string name="name_meaning_25">Xor Qiluvchi</string>
+    <string name="name_exp_25">Kibr va tajovuzni xorlikka duchor qiluvchi Zot.</string>
+    <string name="name_meaning_26">Eshituvchi</string>
+    <string name="name_exp_26">Har bir ovoz, duo va ichki nidoni eshituvchi Zot.</string>
+    <string name="name_meaning_27">Ko\'ruvchi</string>
+    <string name="name_exp_27">Har bir yashirin harakat va sir amalni ko\'ruvchi Zot.</string>
+    <string name="name_meaning_28">Adolatli Hukmdor</string>
+    <string name="name_exp_28">Hukmi bekor qilib bo\'lmaydigan Oliy Hakam.</string>
+    <string name="name_meaning_29">Mutlaq Adolatli</string>
+    <string name="name_exp_29">Hech kimga zulm qilmaydigan mutlaq adolat timsoli.</string>
+    <string name="name_meaning_30">Nozik va Mehribon</string>
+    <string name="name_exp_30">Yashirin chuqurliklarni biluvchi, ko\'rinmas yo\'llar bilan lutf ko\'rsatuvchi.</string>
+    <string name="name_meaning_31">Xabardor</string>
+    <string name="name_exp_31">Hamma narsaning ichki haqiqati va sirlarini biluvchi Zot.</string>
+    <string name="name_meaning_32">Sabr-toqatli</string>
+    <string name="name_exp_32">Jazo berishga shoshilmay, tavba qilish uchun fursat beruvchi.</string>
+    <string name="name_meaning_33">Ulug\'vor</string>
+    <string name="name_exp_33">Buyukligi inson idrokidan ustun bo\'lgan Zot.</string>
+    <string name="name_meaning_34">Gunohlarni Yopuvchi</string>
+    <string name="name_exp_34">Mo\'minlarning eng katta gunohlarini yopadigan Zot.</string>
+    <string name="name_meaning_35">Qadrbiluvchi</string>
+    <string name="name_exp_35">Eng kichik yaxshi amal uchun ham mo\'l mukofot beruvchi.</string>
+    <string name="name_meaning_36">Oliy</string>
+    <string name="name_exp_36">Martaba, hokimiyat va maqomda barcha yaratilmishlardan ustun.</string>
+    <string name="name_meaning_37">Buyuk</string>
+    <string name="name_exp_37">Buyukligi har qanday tasavvurdan oshib ketadigan Zot.</string>
+    <string name="name_meaning_38">Muhofizchi</string>
+    <string name="name_exp_38">Koinotni himoya qilib, barcha amallarni qaydga oluvchi Qo\'riqchi.</string>
+    <string name="name_meaning_39">Boqimli</string>
+    <string name="name_exp_39">Barcha tirik mavjudotlarga oziq va kuch yetkazib beruvchi.</string>
+    <string name="name_meaning_40">Hisob Oluvchi</string>
+    <string name="name_exp_40">O\'ziga tayanadigan barchaga yetarli bo\'lib, to\'liq hisob oluvchi.</string>
+    <string name="name_meaning_41">Jalolatlangan</string>
+    <string name="name_exp_41">Muhtasham ulug\'vorlik, balandlik va mukammallikka ega Zot.</string>
+    <string name="name_meaning_42">Saxiy</string>
+    <string name="name_exp_42">So\'ralmasdan cheksiz ne\'matlar in\'om etuvchi Karim.</string>
+    <string name="name_meaning_43">Kuzatuvchi</string>
+    <string name="name_exp_43">Osmon va yerdagi hech narsa Undan yashirin bo\'lmagan Nazoratchi.</string>
+    <string name="name_meaning_44">Ijobat Etuvchi</string>
+    <string name="name_exp_44">Muhtojlarning iltijosi va duolariga javob beruvchi Zot.</string>
+    <string name="name_meaning_45">Qamrovli</string>
+    <string name="name_exp_45">Rahmat, ilm va hukmronligi cheksiz bo\'lgan Zot.</string>
+    <string name="name_meaning_46">Donishmand</string>
+    <string name="name_exp_46">Har bir hukm va yaratilishdagi oliy hikmot egasi.</string>
+    <string name="name_meaning_47">Sevuvchi</string>
+    <string name="name_exp_47">Solihlarni sevuvchi va butun sadoqatga loyiq bo\'lgan Zot.</string>
+    <string name="name_meaning_48">Sharafli</string>
+    <string name="name_exp_48">Zoti va amallari karam va ulug\'vorlikka to\'la bo\'lgan Zot.</string>
+    <string name="name_meaning_49">Tiriltirguvchi</string>
+    <string name="name_exp_49">O\'liklarni qiyomat kuni hayotga qaytaradigan Zot.</string>
+    <string name="name_meaning_50">Guvoh</string>
+    <string name="name_exp_50">Barcha voqealar va insonlar amallariga guvoh bo\'luvchi Oliy Shahid.</string>
+    <string name="name_meaning_51">Haqiqat</string>
+    <string name="name_exp_51">Borligi inkor etib bo\'lmaydigan, abadiy va o\'zgarmas Mutlaq Haqiqat.</string>
+    <string name="name_meaning_52">Vakil</string>
+    <string name="name_exp_52">Barcha yaratilmish to\'liq ishonch qo\'ya oladigan Ishonchli Himoyachi.</string>
+    <string name="name_meaning_53">Kuchli</string>
+    <string name="name_exp_53">Hech qachon zaiflashmaydigan va so\'nmaydigan tugamas kuch egasi.</string>
+    <string name="name_meaning_54">Mustahkam</string>
+    <string name="name_exp_54">Qudrati yengib bo\'lmaydigan va butunlay silkinmasdan turuvchi Zot.</string>
+    <string name="name_meaning_55">Homiy Do\'st</string>
+    <string name="name_exp_55">Mo\'minlarni qo\'riqlaydigan, yordam beradigan va hidoyat qiladigan Qo\'llab-quvvatlovchi.</string>
+    <string name="name_meaning_56">Maqtovga Loyiq</string>
+    <string name="name_exp_56">Har bir mavjudotdan barcha hurmat, shukr va maqtovga sazovor Zot.</string>
+    <string name="name_meaning_57">Hisobchi</string>
+    <string name="name_exp_57">Borliqda har bir tafsilot va amalni sanab, qaydga oluvchi.</string>
+    <string name="name_meaning_58">Yaratilishning Boshlang\'ichi</string>
+    <string name="name_exp_58">Olamshumul koinotni misli ko\'rilmagan tarzda yo\'qlikdan yaratgan.</string>
+    <string name="name_meaning_59">Qayta Tiklovchi</string>
+    <string name="name_exp_59">O\'limdan so\'ng barcha yaratilmishni hayotga qaytaruvchi Zot.</string>
+    <string name="name_meaning_60">Hayot Beruvchi</string>
+    <string name="name_exp_60">Mavjudotlarga hayot, ong va ruh baxsh etuvchi Yaratuvchi.</string>
+    <string name="name_meaning_61">O\'ldiruvchi</string>
+    <string name="name_exp_61">Har bir tirik jonning belgilangan oxirini tayinlaydigan O\'lim Yaratuvchisi.</string>
+    <string name="name_meaning_62">Abadiy Tirik</string>
+    <string name="name_exp_62">Dam olishga muhtoj bo\'lmay, hech qachon yo\'q bo\'lmaydigan Abadiy Tirik.</string>
+    <string name="name_meaning_63">O\'z-o\'ziga Tayangan</string>
+    <string name="name_exp_63">Hamma narsaning mavjudligini saqlab turuvchi va qo\'llab-quvvatlovchi.</string>
+    <string name="name_meaning_64">Topuvchi</string>
+    <string name="name_exp_64">O\'zi xohlagan narsani osongina topib, egallab oladigan Zot.</string>
+    <string name="name_meaning_65">Muhtasham</string>
+    <string name="name_exp_65">Saxovati va yorqinligi cheksiz bo\'lgan Sharafli va Ulug\'vor.</string>
+    <string name="name_meaning_66">Yagona</string>
+    <string name="name_exp_66">Sifatlarida sherik, teng yoki o\'xshashi bo\'lmagan Noyob Zot.</string>
+    <string name="name_meaning_67">Bo\'linmas</string>
+    <string name="name_exp_67">Qism, ibtido va intihosi bo\'lmagan yagona Haqiqat.</string>
+    <string name="name_meaning_68">Abadiy Panoh</string>
+    <string name="name_exp_68">Barcha yaratilmish har bir ehtiyoji uchun murojaat qiladigan O\'z-o\'ziga Yetarli.</string>
+    <string name="name_meaning_69">Qodir</string>
+    <string name="name_exp_69">O\'z irodasiga ko\'ra hamma narsani bajarishga qodir bo\'lgan Zot.</string>
+    <string name="name_meaning_70">Hukmron</string>
+    <string name="name_exp_70">Oliy hokimiyat va qudrati har bir hukm ustidan hukmronlik qiladigan Zot.</string>
+    <string name="name_meaning_71">Olg\'a Suraruvchi</string>
+    <string name="name_exp_71">Ilohiy hikmat va vaqtinchalik O\'zi xohlagan narsani oldinga chiqaruvchi.</string>
+    <string name="name_meaning_72">Kechiktiruvchi</string>
+    <string name="name_exp_72">O\'zi xohlagan narsani adolat bilan kechiktirib yoki ushlab turuvchi.</string>
+    <string name="name_meaning_73">Birinchi</string>
+    <string name="name_exp_73">Mavjudligi barcha yaratilmishdan oldin bo\'lgan va boshlanishi yo\'q Abadiy.</string>
+    <string name="name_meaning_74">Oxirgi</string>
+    <string name="name_exp_74">Barcha yaratilmish tugagandan so\'ng ham mavjudligi davom etadigan Abadiy.</string>
+    <string name="name_meaning_75">Zohir</string>
+    <string name="name_exp_75">Belgilari va qudrati butun koinotda yaqqol ko\'rinadigan Oshkora.</string>
+    <string name="name_meaning_76">Botir</string>
+    <string name="name_exp_76">Inson ko\'zidan yashirin, ammo eng chuqur sirlarni biladigan Yashirin.</string>
+    <string name="name_meaning_77">Boshqaruvchi</string>
+    <string name="name_exp_77">Barcha yaratilmishni boshqarib va yo\'naltiruvchi Suverenlar Hukmdori.</string>
+    <string name="name_meaning_78">Oliy Zot</string>
+    <string name="name_exp_78">Har qanday insoniy tasavvur va kamchilikdan uzoq ko\'tarilgan Ulug\'.</string>
+    <string name="name_meaning_79">Yaxshilik Manbai</string>
+    <string name="name_exp_79">Ezguligi va mo\'l saxovati barchani qamrab oluvchi Yaxshilik Egasi.</string>
+    <string name="name_meaning_80">Tavbani Qabul Qiluvchi</string>
+    <string name="name_exp_80">Qaytuvchi bandalarning samimiy tavbasini doimiy ravishda qabul qiluvchi.</string>
+    <string name="name_meaning_81">Qasos Oluvchi</string>
+    <string name="name_exp_81">Tavba qilmagan zolim va bosqinchilarni adolat bilan jazolaydi.</string>
+    <string name="name_meaning_82">Afv Etuvchi</string>
+    <string name="name_exp_82">Gunohlarni butunlay o\'chiruvchi va ayblarni kechirib yubora oladigan Zot.</string>
+    <string name="name_meaning_83">Rahmdil</string>
+    <string name="name_exp_83">Nozik rahmati va shafqati qiynalgan yuraklarni tasallilaydigan Zot.</string>
+    <string name="name_meaning_84">Mulk Egasi</string>
+    <string name="name_exp_84">Barcha suverenitet, shohliklar va hukmronliklarning Abadiy Egasi.</string>
+    <string name="name_meaning_85">Ulug\'lik va Sharaf Egasi</string>
+    <string name="name_exp_85">Muhtasham hayrat, oliy hurmat va saxiy sharaf sohibi.</string>
+    <string name="name_meaning_86">Adolatli</string>
+    <string name="name_exp_86">Mukammal tenglik va muvozanat o\'rnatuvchi Befarq Hukmdor.</string>
+    <string name="name_meaning_87">Yig\'uvchi</string>
+    <string name="name_exp_87">Qiyomat kunida barcha insoniyatni to\'plovchi Jalovchi.</string>
+    <string name="name_meaning_88">O\'ziga Yetarli</string>
+    <string name="name_exp_88">Hech narsaga muhtoj bo\'lmagan, osmon va yerdagi barcha esa Unga muhtoj bo\'lgan.</string>
+    <string name="name_meaning_89">Boylik Beruvchi</string>
+    <string name="name_exp_89">O\'zi xohlagan kishiga boylik, qanoat va rizo in\'om etuvchi.</string>
+    <string name="name_meaning_90">Zararni To\'suvchi</string>
+    <string name="name_exp_90">Zarardan himoya qiluvchi va ilohiy hikmat bilan to\'suvchi Himoyachi.</string>
+    <string name="name_meaning_91">Qiyinchilik Yetkazuvchi</string>
+    <string name="name_exp_91">Hikmati mo\'minlarni poklovchi qiyinchilik va musibatlarga ruxsat beruvchi.</string>
+    <string name="name_meaning_92">Foyda Beruvchi</string>
+    <string name="name_exp_92">Borliqda har qanday ezgulik, foyda va barakatning Yaratuvchisi.</string>
+    <string name="name_meaning_93">Nur</string>
+    <string name="name_exp_93">Koinotni yorituvchi va yuraklarga yorug\'lik olib keluvchi Yo\'lchi.</string>
+    <string name="name_meaning_94">Hidoyat Beruvchi</string>
+    <string name="name_exp_94">Izlovchilarni haq yo\'liga yo\'llaydigan Hidoyat Beruvchi.</string>
+    <string name="name_meaning_95">Misli Ko\'rilmagan Yaratuvchi</string>
+    <string name="name_exp_95">Ajoyib, misli ko\'rilmagan yaratilishlar va universal uyg\'unlikning Yaratuvchisi.</string>
+    <string name="name_meaning_96">Abadiy</string>
+    <string name="name_exp_96">Barcha yaratilmish yo\'q bo\'lgandan so\'ng ham mavjudligi davom etadigan Abadiy.</string>
+    <string name="name_meaning_97">Oliy Merosxo\'r</string>
+    <string name="name_exp_97">Hayot tugaganda barcha shohliklar qaytib keladigan Oliy Voris.</string>
+    <string name="name_meaning_98">To\'g\'ri Yo\'lga Yo\'llovchi</string>
+    <string name="name_exp_98">Barcha ishlarni yanglishmas hikmat bilan yo\'naltiruvchi Oliy Hidoyatchi.</string>
+    <string name="name_meaning_99">Sabr-toqatli</string>
+    <string name="name_exp_99">Shoshilmay, mukammal ilohiy sabr bilan ish ko\'radigan Zot.</string>
+
+    <string name="_100_ads_free_prayer_times_qibla_amp_tasbeeh">100% reklamasiz namoz vaqtlari, Qibla va Tasbeh</string>
+    <string name="upgrade">Yangilash</string>
+    <string name="warship">Ibodat</string>
+    <string name="without_distractions">Chalg\'itishlarsiz</string>
+    <string name="enjoy_a_peaceful_100_ads_free_experience">100% reklamasiz tinch tajribadan bahramand bo\'ling</string>
+    <string name="smoother_amp_faster"><![CDATA[Silliqroq va tezroq]]></string>
+
 
 </resources>

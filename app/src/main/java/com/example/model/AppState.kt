@@ -25,16 +25,26 @@ enum class Screen {
   PREMIUM
 }
 
-enum class ThemeMode(val label: String) {
-  SYSTEM("System Default"),
-  LIGHT("Light"),
-  DARK("Dark")
+enum class ThemeMode(
+  val label: String,
+  @androidx.annotation.StringRes val labelRes: Int
+) {
+  SYSTEM("System Default", com.example.R.string.system_default),
+  LIGHT("Light", com.example.R.string.light_mode),
+  DARK("Dark", com.example.R.string.dark_mode);
+
+  fun getLabel(context: android.content.Context): String = context.getString(labelRes)
 }
 
-enum class TasbeehClickMode(val label: String) {
-  RING("Ring"),
-  VIBRATE("Vibrate"),
-  SILENT("Silent")
+enum class TasbeehClickMode(
+  val label: String,
+  @androidx.annotation.StringRes val labelRes: Int
+) {
+  RING("Ring", com.example.R.string.tasbeeh_click_ring),
+  VIBRATE("Vibrate", com.example.R.string.notif_mode_vibrate),
+  SILENT("Silent", com.example.R.string.notif_mode_silent);
+
+  fun getLabel(context: android.content.Context): String = context.getString(labelRes)
 }
 
 data class SakinahUiState(

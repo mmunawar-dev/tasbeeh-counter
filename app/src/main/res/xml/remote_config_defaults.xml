@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Firebase Remote Config default values.
+    These are used when Remote Config has not yet been fetched or is unavailable.
+    The adkit module reads keys built from placement keys automatically.
+-->
+<defaultsMap>
+
+    <!-- ── Shared / fallback ad-unit ids ───────────────────────────────── -->
+    <entry><key>admob_banner_id</key><value></value></entry>
+    <entry><key>admob_native_id</key><value></value></entry>
+    <entry><key>admob_interstitial_id</key><value></value></entry>
+    <entry><key>admob_app_open_id</key><value></value></entry>
+
+    <!-- ── Onboarding banner ──────────────────────────────────────────── -->
+    <entry><key>onboarding_banner_banner_id</key><value>ca-app-pub-9241582313367481/1695458020</value></entry>
+    <entry><key>onboarding_banner_format</key><value>3</value></entry>
+    <entry><key>onboarding_banner_ad_type</key><value>1</value></entry>
+
+    <!-- ── Language banner ────────────────────────────────────────────── -->
+    <entry><key>language_banner_banner_id</key><value>ca-app-pub-9241582313367481/1565651420</value></entry>
+    <entry><key>language_banner_format</key><value>3</value></entry>
+    <entry><key>language_banner_ad_type</key><value>1</value></entry>
+
+    <!-- ── Dashboard banner ───────────────────────────────────────────── -->
+    <entry><key>dashboard_banner_banner_id</key><value>ca-app-pub-9241582313367481/7859597038</value></entry>
+    <entry><key>dashboard_banner_format</key><value>3</value></entry>
+    <entry><key>dashboard_banner_ad_type</key><value>1</value></entry>
+
+    <!-- ── Prayer times banner ────────────────────────────────────────── -->
+    <entry><key>prayer_times_banner_banner_id</key><value>ca-app-pub-9241582313367481/8258218130</value></entry>
+    <entry><key>prayer_times_banner_format</key><value>3</value></entry>
+    <entry><key>prayer_times_banner_ad_type</key><value>1</value></entry>
+
+    <!-- ── Qibla direction banner ─────────────────────────────────────── -->
+    <entry><key>qibla_direction_banner_banner_id</key><value>ca-app-pub-9241582313367481/1493499234</value></entry>
+    <entry><key>qibla_direction_banner_format</key><value>3</value></entry>
+    <entry><key>qibla_direction_banner_ad_type</key><value>1</value></entry>
+
+    <!-- ── Dua banner ─────────────────────────────────────────────────── -->
+    <entry><key>dua_banner_banner_id</key><value>ca-app-pub-9241582313367481/6950994999</value></entry>
+    <entry><key>dua_banner_format</key><value>3</value></entry>
+    <entry><key>dua_banner_ad_type</key><value>1</value></entry>
+
+    <!-- ── Dashboard native ───────────────────────────────────────────── -->
+    <entry><key>dashboard_native_native_id</key><value>ca-app-pub-9241582313367481/3345636952</value></entry>
+    <entry><key>dashboard_native_format</key><value>8</value></entry>
+    <entry><key>dashboard_native_ad_type</key><value>2</value></entry>
+
+    <!-- ── Splash native ──────────────────────────────────────────────── -->
+    <entry><key>splash_native_native_id</key><value>ca-app-pub-9241582313367481/8330370326</value></entry>
+    <entry><key>splash_native_format</key><value>8</value></entry>
+    <entry><key>splash_native_ad_type</key><value>2</value></entry>
+
+    <!-- ── Onboarding native ──────────────────────────────────────────── -->
+    <entry><key>onboarding_native_native_id</key><value>ca-app-pub-9241582313367481/9034232850</value></entry>
+    <entry><key>onboarding_native_format</key><value>8</value></entry>
+    <entry><key>onboarding_native_ad_type</key><value>2</value></entry>
+
+    <!-- ── Splash interstitial ────────────────────────────────────────── -->
+    <entry><key>splash_inter_id</key><value>ca-app-pub-9241582313367481/5121753057</value></entry>
+    <entry><key>splash_inter_enabled</key><value>true</value></entry>
+    <entry><key>splash_inter_interval</key><value>0</value></entry>
+
+    <!-- ── Main interstitial ──────────────────────────────────────────── -->
+    <entry><key>main_inter_id</key><value>ca-app-pub-9241582313367481/2996931406</value></entry>
+    <entry><key>main_inter_enabled</key><value>true</value></entry>
+    <entry><key>main_inter_interval</key><value>3</value></entry>
+
+    <!-- ── Splash app-open ────────────────────────────────────────────── -->
+    <entry><key>splash_app_open_id</key><value>ca-app-pub-9241582313367481/6791212898</value></entry>
+    <entry><key>splash_app_open_enabled</key><value>true</value></entry>
+    <entry><key>splash_app_open_cooldown_seconds</key><value>30</value></entry>
+
+    <!-- ── Splash ad-type toggle ──────────────────────────────────────── -->
+    <!-- false = app-open loads; true = interstitial loads -->
+    <entry><key>is_splash_inter</key><value>false</value></entry>
+
+    <!-- ── Global interstitial controls ───────────────────────────────── -->
+    <entry><key>inter_click_counter</key><value>3</value></entry>
+    <entry><key>inter_time_interval</key><value>30</value></entry>
+
+    <!-- ── Global enable flag ─────────────────────────────────────────── -->
+    <entry><key>is_inter_enable</key><value>true</value></entry>
+
+</defaultsMap>

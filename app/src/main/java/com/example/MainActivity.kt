@@ -5,12 +5,16 @@ import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.View
 import androidx.activity.OnBackPressedCallback
+import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.ui.platform.ComposeView
 import androidx.core.content.ContextCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updatePadding
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
 import com.example.databinding.ActivityMainBinding
@@ -31,17 +35,6 @@ class MainActivity : AppCompatActivity() {
 
   private var prayerDetailDialog: BottomSheetDialog? = null
 
-  private val locationPermissionLauncher = registerForActivityResult(
-    ActivityResultContracts.RequestMultiplePermissions()
-  ) { permissions ->
-    val coarseGranted = permissions[Manifest.permission.ACCESS_COARSE_LOCATION] == true
-    val fineGranted = permissions[Manifest.permission.ACCESS_FINE_LOCATION] == true
-    if (coarseGranted || fineGranted) {
-      viewModel.detectLocation(this)
-      com.example.service.PrayerNotificationScheduler.scheduleAll(this)
-    }
-  }
-
   private val notificationPermissionLauncher = registerForActivityResult(
     ActivityResultContracts.RequestPermission()
   ) { _ ->
@@ -51,8 +44,19 @@ class MainActivity : AppCompatActivity() {
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     binding = ActivityMainBinding.inflate(layoutInflater)
+    enableEdgeToEdge()
     setContentView(binding.root)
 
+    ViewCompat.setOnApplyWindowInsetsListener(binding.root) { view, insets ->
+      val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+      view.updatePadding(
+        left = systemBars.left,
+        top = systemBars.top,
+        right = systemBars.right,
+        bottom = systemBars.bottom
+      )
+      insets
+    }
     setupBackPressHandling()
     observeViewModel()
     checkLocationPermission()

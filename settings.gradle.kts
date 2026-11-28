@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "Sakinah"
 
 include(":app")
+include(":adkit")

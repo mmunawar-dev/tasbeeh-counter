@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Sakinah</string>
+    <string name="app_name">Waktu Shalat &amp; Tasbih</string>
     <string name="sakinah_plus">Sakinah Plus</string>
 
     <!-- General / Navigation -->
@@ -41,7 +41,7 @@
     <string name="tasbeeh">Tasbih Digital</string>
     <string name="tasbeeh_subtitle">Dzikir &amp; Penghitung</string>
     <string name="qibla_direction">Arah Kiblat</string>
-    <string name="qibla_subtitle">Kompas ke Ka\'bah</string>
+    <string name="qibla_subtitle">Kompas ke Ka\ bah</string>
     <string name="daily_duas">Doa Harian</string>
     <string name="daily_duas_subtitle">Kumpulan Doa Shahih</string>
     <string name="live_makkah">Makkah Langsung</string>
@@ -90,16 +90,12 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Kalibrasi: Gerakkan ponsel membentuk angka 8 jauh dari magnet</string>
-    <string name="qibla_aligned">SEJAJAR DENGAN KA\'BAH SUCI</string>
+    <string name="qibla_aligned">SEJAJAR DENGAN KA\ BAH SUCI</string>
     <string name="tasbeeh_mode">MODE TASBIH</string>
     <string name="tap_to_increment">Ketuk butiran, tombol, atau layar untuk menambah dzikir</string>
 
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 
     <!-- Settings Screen Additional -->
-    <string name="sakinah_plus_vip">Sakinah Plus VIP</string>
-    <string name="sakinah_plus_vip_subtitle">Tanpa iklan, audio adzan &amp; widget</string>
-    <string name="go_premium_arrow">Beralih ke Premium →</string>
     <string name="fiqh_val_default">Hanafi • Karachi</string>
     <string name="prayer_notif_subtitle">Audio adzan, getaran &amp; penyesuaian waktu</string>
     <string name="share_subtitle">Sebarkan ketenangan kepada keluarga &amp; sahabat</string>
@@ -123,9 +119,9 @@
 
     <!-- Qibla Screen -->
     <string name="qibla_compass_themes">TEMA KOMPAS &amp; PANAH</string>
-    <string name="qibla_subtitle_full">🕌 Arah ke Ka\'bah Suci</string>
+    <string name="qibla_subtitle_full">🕌 Arah ke Ka\ bah Suci</string>
     <string name="change_location">Ubah Lokasi &gt;</string>
-    <string name="qibla_aligned_full">SEJAJAR DENGAN KA\'BAH (🕋 الكعبة)</string>
+    <string name="qibla_aligned_full">SEJAJAR DENGAN KA\ BAH (🕋 الكعبة)</string>
 
     <!-- Tasbeeh Screen -->
     <string name="digital_tasbeeh">Tasbih Digital</string>
@@ -181,9 +177,15 @@
     <string name="official_broadcast">Siaran Resmi HD 24/7</string>
     <string name="live_badge_24_7">LIVE 24/7</string>
     <string name="watching_count">48,2 rb menonton</string>
-    <string name="masjid_al_haram">Masjidil Haram, Makkah</string>
+    <!-- Live Stream -->
+    <string name="live_makkah_arabic_title">بث مباشر من المسجد الحرام بمكة المكرمة</string>
+    <string name="live_madinah_arabic_title">بث مباشر من المسجد النبوي الشريف</string>
+    <string name="masjid_al_haram">Masjid al-Haram, Makkah</string>
     <string name="saudi_quran_tv">Saudi Quran TV (قناة القرآن الكريم)</string>
-    <string name="makkah_stream_desc">Siaran langsung 24/7 shalat, thawaf, dan tilawah Al-Qur\'an dari Ka\'bah suci.</string>
+    <string name="makkah_stream_desc">Siaran langsung 24/7 shalat, tawaf, dan tilawah Al-Quran dari Kabah yang Suci.</string>
+    <string name="masjid_nabawi">Al-Masjid an-Nabawi, Madinah</string>
+    <string name="saudi_sunnah_tv">Saudi Sunnah TV (قناة السنة النبوية)</string>
+    <string name="madinah_stream_desc">Siaran langsung 24/7 shalat, ziarah Rawdah Sharif, dan tilawah penuh kedamaian dari Masjid Nabawi.</string>
     <string name="watch_stream_youtube">Tonton Siaran Full HD di YouTube ↗</string>
 
     <!-- Premium Screen Extra -->
@@ -216,5 +218,765 @@
     <string name="yearly_billed_desc">$1.66 / bln ditagih tahunan</string>
     <string name="lifetime_sadaqah">Sedekah Jariyah Seumur Hidup</string>
     <string name="lifetime_perpetual_desc">Keanggotaan permanen sekali bayar</string>
+
+    <string name="splash_disclaimer">Aplikasi ini mungkin berisi iklan.</string>
+    <string name="fajr">Subuh</string>
+    <string name="dhuhr">Zuhur</string>
+    <string name="asr">Asar</string>
+    <string name="maghrib">Magrib</string>
+    <string name="isha">Isya</string>
+    <string name="hanafi">Hanafi</string>
+    <string name="shafi_i_maliki_hanbali">Syafi&#8217;i, Maliki, Hanbali</string>
+    <string name="notification_mode">Mode Notifikasi</string>
+    <string name="madhab_method">Mazhab / Metode</string>
+    <string name="calculation_source">Sumber Perhitungan</string>
+    <string name="method_format">Metode: %1$s</string>
+    <string name="madhab_format">Mazhab: %1$s</string>
+    <string name="hanafi_asr_desc">Asar dimulai ketika bayangan dua kali panjang benda</string>
+    <string name="karachi_method_desc">Digunakan di: Pakistan, Bangladesh, India, Afghanistan</string>
+    <string name="used_in_format">Digunakan di: %1$s</string>
+    <string name="masjid_al_haram_24_7">Masjidil Haram • 24/7</string>
+    <string name="al_masjid_an_nabawi_24_7">Masjid Nabawi • 24/7</string>
+    <string name="ends_time_format">Berakhir %1$s</string>
+    <string name="started_time_format">Dimulai %1$s</string>
+    <string name="starts_time_format">Dimulai %1$s</string>
+    <string name="aladhan_api_source">%1$s • API Aladhan</string>
+    <string name="watch_on_youtube">Tonton di YouTube</string>
+    <string name="full_hd_official_channel">Full HD • Saluran Resmi</string>
+    <string name="streaming_live_from_format">Siaran langsung dari %1$s</string>
+    <string name="starts_caps">MULAI</string>
+    <string name="ends_caps">BERAKHIR</string>
+    <string name="sunnah_guidance">Panduan Sunnah</string>
+    <string name="bearing_from_north_format">Arah: %1$d° dari Utara</string>
+    <string name="rotate_phone_format">Putar ponsel %1$s (%2$d° untuk menyelaraskan)</string>
+    <string name="choose_compass_style">Pilih Gaya Kompas</string>
+    <string name="turn_left">Kiri</string>
+    <string name="turn_right">Kanan</string>
+    <string name="kaaba_caps">KABAH</string>
+    <string name="qibla_caps">KIBLAT</string>
+    <string name="compass_classic_gold">Emas Klasik</string>
+    <string name="compass_emerald_modern">Zamrud Modern</string>
+    <string name="compass_astrolabe">Astrolabe Islam</string>
+    <string name="compass_kaaba_arrow">Panah Elang Kabah</string>
+    <string name="compass_night_celestial">Surgawi Tengah Malam</string>
+    <string name="tasbeeh_mode_plus">+ MODE TASBIH</string>
+    <string name="quick_dhikr_switcher_plus">+ Pemindah Zikir Cepat</string>
+    <string name="quick_dhikr_caps">ZIKIR CEPAT</string>
+    <string name="tasbeeh_lap_target_format">Putaran %1$d • Target %2$d</string>
+    <string name="tasbeeh_target_completed_format">MasyaAllah! Target %1$d selesai! Putaran %2$d dimulai</string>
+    <string name="presets_count_format">%1$d Preset</string>
+    <string name="counts_format">%1$d Hitungan</string>
+    <string name="tap_bead_caps">KETUK MANIK</string>
+    <string name="zikr_list">Daftar Zikir</string>
+    <string name="select_dhikr_to_count">Pilih Zikir untuk dihitung</string>
+    <string name="tap_center_balloon">KETUK BALON TENGAH</string>
+    <string name="total_sessions_done_format">Total Sesi: %1$d</string>
+    <string name="tap_center_to_pop_next">Ketuk tengah untuk selanjutnya</string>
+    <string name="floating_balloons">BALON MENGAMBANG</string>
+    <string name="count_target_completed_format">%1$d / %2$d selesai</string>
+    <string name="count_caps">HITUNGAN</string>
+    <string name="of_target_format">DARI %1$d</string>
+    <string name="style_seeds_title">Tasbih Kayu Zaitun</string>
+    <string name="style_hand_title">Penghitung Genggam</string>
+    <string name="style_balloons_title">Balon Melayang</string>
+    <string name="style_minimal_title">Penghitung Minimal</string>
+    <string name="style_circular_title">Cincin Melingkar</string>
+    <string name="style_premium_title">Premium Gelap</string>
+    <string name="dhikr_trans_subhanallah">Maha Suci Allah</string>
+    <string name="dhikr_trans_alhamdulillah">Segala puji bagi Allah</string>
+    <string name="dhikr_trans_allahuakbar">Allah Maha Besar</string>
+    <string name="dhikr_trans_lailahaillallah">Tidak ada tuhan selain Allah</string>
+    <string name="dhikr_trans_astaghfirullah">Aku memohon ampun kepada Allah</string>
+    <string name="dhikr_trans_subhanallah_bihamdihi">Maha Suci Allah dan segala puji bagi-Nya</string>
+    <string name="dhikr_trans_hawqala">Tiada daya dan kekuatan kecuali dari Allah</string>
+    <string name="dhikr_trans_salawat">Ya Allah, limpahkan shalawat atas Muhammad</string>
+    <string name="dhikr_trans_subhanallahiladheem">Maha Suci Allah Yang Maha Agung</string>
+    <string name="dhikr_trans_hasbunallah">Cukuplah Allah bagi kami, Dia sebaik-baik Penjaga</string>
+    <string name="dua_count_single">1 Doa</string>
+    <string name="duas_count_format">%1$d Doa</string>
+    <string name="dua_cat_morning_evening">Pagi &amp; Petang</string>
+    <string name="dua_cat_desc_morning_evening">Perlindungan ilahi, cahaya spiritual, dan syukur di pagi dan sore hari.</string>
+    <string name="dua_cat_prayer">Sholat &amp; Setelah Salah</string>
+    <string name="dua_cat_desc_prayer">Doa dalam Sujud, Ruku, Tasyahhud dan Zikir Sunnah setelah Fardhu.</string>
+    <string name="dua_cat_protection">Perlindungan &amp; Perlindungan</string>
+    <string name="dua_cat_desc_protection">Perlindungan dari mata jahat, hasad, setan, dan bahaya tak kasat mata.</string>
+    <string name="dua_cat_forgiveness">Pengampunan &amp; Taubat</string>
+    <string name="dua_cat_desc_forgiveness">Sayyid al-Istighfar dan permohonan ampunan ilahi.</string>
+    <string name="dua_cat_anxiety">Kecemasan &amp; Kesulitan</string>
+    <string name="dua_cat_desc_anxiety">Ketenangan jiwa dan ketahanan terhadap kesedihan, tekanan, dan utang.</string>
+    <string name="dua_cat_sleep">Tidur &amp; Malam</string>
+    <string name="dua_cat_desc_sleep">Bangun dengan pujian, tidur dalam damai, dan perlindungan malam.</string>
+    <string name="dua_cat_travel">Perjalanan</string>
+    <string name="dua_cat_desc_travel">Berkah di perjalanan dan kembali dengan selamat.</string>
+    <string name="dua_cat_daily_life">Kehidupan Sehari-hari &amp; Makanan</string>
+    <string name="dua_cat_desc_daily_life">Masuk rumah, sebelum dan sesudah makan, dan kebiasaan sehari-hari.</string>
+    <string name="dua_cat_quranic">Doa Rabbana Qurani</string>
+    <string name="dua_cat_desc_quranic">Doa abadi yang diwahyukan Allah dalam Al-Quran Mulia.</string>
+    <string name="dua_cat_health">Kesehatan &amp; Penyakit</string>
+    <string name="dua_cat_desc_health">Ruqyah Nabi yang autentik, penyembuhan penyakit, dan menjenguk orang sakit.</string>
+    <string name="dua_cat_family">Orang Tua &amp; Keluarga</string>
+    <string name="dua_cat_desc_family">Kasih sayang untuk orang tua, pasangan saleh, dan keturunan yang diberkahi.</string>
+    <string name="dua_cat_guidance">Petunjuk &amp; Istikharah</string>
+    <string name="dua_cat_desc_guidance">Konsultasi ilahi untuk keputusan penting dan keteguhan iman.</string>
+    <string name="listen_learn_reflect">Dengarkan • Pelajari • Renungkan</string>
+    <string name="play_start_listening">Putar &amp; Mulai Mendengarkan</string>
+    <string name="spiritual_significance">SIGNIFIKANSI SPIRITUAL</string>
+    <string name="name_number_format">NAMA #%1$d</string>
+    <string name="search_by_name_or_meaning">Cari nama atau makna...</string>
+    <string name="search_results_format">HASIL PENCARIAN (%1$d)</string>
+    <string name="selected">Dipilih</string>
+    <string name="city_country_gmt_format">%1$s • GMT %2$s</string>
+    <string name="search_duas_hint">Cari doa atau kategori...</string>
+    <string name="benefit_format">Manfaat: %1$s</string>
+    <string name="category_morning_evening">Pagi &amp; Petang</string>
+    <string name="category_morning_evening_desc">Benteng harian pagi dan petang orang beriman</string>
+    <string name="deen_premium">DEEN PREMIUM</string>
+    <string name="elevate_your">Tingkatkan</string>
+    <string name="daily_worship">Ibadah Harian Anda</string>
+    <string name="premium_hero_subtitle">Waktu sholat tanpa gangguan dan arah kiblat yang akurat</string>
+    <string name="feature_ad_free_exp">Pengalaman Bebas Iklan</string>
+    <string name="feature_ad_free_short">Bebas Iklan</string>
+    <string name="feature_fast_access">Akses Kilat</string>
+    <string name="feature_fast_access_short">Akses Cepat</string>
+    <string name="feature_no_ads_forever">Tidak ada iklan selamanya 💎</string>
+    <string name="feature_instant_load_times">Waktu muat instan\n(selalu)</string>
+    <string name="feature_faster_load_times">Waktu muat lebih cepat</string>
+    <string name="feature_early_access">Akses awal\nfitur baru</string>
+    <string name="feature_multi_device_sync">Sinkronisasi multi-perangkat</string>
+    <string name="one_month_payment">Pembayaran satu bulan</string>
+    <string name="one_time_payment_caps">Bayar sekali</string>
+    <string name="lifetime_plan_title">Paket Seumur Hidup</string>
+    <string name="per_once">/ sekali</string>
+    <string name="recommended">DIREKOMENDASIKAN</string>
+    <string name="premium_disclaimer_monthly">Anda akan ditagih setiap bulan. Langganan diperpanjang otomatis. Batalkan kapan saja.</string>
+    <string name="premium_disclaimer_renew">Anda akan ditagih sekali. Langganan diperpanjang otomatis. Batalkan kapan saja.</string>
+    <string name="btn_select_yearly">PILIH TAHUNAN</string>
+    <string name="btn_go_lifetime">PILIH SEUMUR HIDUP</string>
+    <string name="onboarding_title_1_tag">AKURAT &amp; TERLOKALISASI</string>
+    <string name="onboarding_title_1">Ketahui Waktu Sholat</string>
+    <string name="onboarding_desc_1">Jadwal sholat harian yang akurat dihitung tepat untuk lokasi, posisi matahari, dan preferensi fiqih Anda.</string>
+    <string name="error_no_browser">Perangkat tidak memiliki browser</string>
+    <string name="rate_dialog_title">Nilai Aplikasi Kami</string>
+    <string name="rate_dialog_subtitle">Ketuk bintang untuk menilai kami di Google Play. Masukan Anda membantu kami berkembang!</string>
+    <string name="rate_dialog_btn_rate">Nilai</string>    <string name="style_active">✓ Aktif</string>
+    <string name="tap_style_to_preview">Ketuk gaya di atas untuk pratinjau, lalu ketuk Terapkan</string>
+    <string name="notif_mode_sound">Alarm / Suara</string>
+    <string name="notif_mode_vibrate">Getar</string>
+    <string name="notif_mode_silent">Senyap</string>
+    <string name="notif_mode_off">Mati</string>
+    <string name="tasbeeh_click_ring">Dering</string>
+    <string name="madhab_hanafi_sub">Bayangan mencapai dua kali panjang benda</string>
+    <string name="madhab_hanafi_desc">Asar dimulai lebih lambat saat bayangan benda menjadi dua kali panjangnya ditambah bayangan tengah hari.</string>
+    <string name="madhab_shafi_sub">Bayangan standar sama dengan panjang benda</string>
+    <string name="madhab_shafi_desc">Asar dimulai lebih awal saat bayangan benda sama dengan panjangnya ditambah bayangan tengah hari.</string>
+    <string name="calc_karachi_name">Universitas Ilmu Islam, Karachi</string>
+    <string name="calc_karachi_short">Karachi</string>
+    <string name="calc_karachi_region">Pakistan, India, Bangladesh, Afghanistan</string>
+    <string name="calc_umm_al_qura_name">Universitas Umm al-Qura, Makkah</string>
+    <string name="calc_umm_al_qura_short">Umm al-Qura</string>
+    <string name="calc_umm_al_qura_region">Arab Saudi, Jazirah Arab</string>
+    <string name="calc_mwl_name">Liga Muslim Dunia</string>
+    <string name="calc_mwl_short">MWL</string>
+    <string name="calc_mwl_region">Eropa, Timur Jauh, sebagian AS</string>
+    <string name="calc_egypt_name">Otoritas Survei Umum Mesir</string>
+    <string name="calc_egypt_short">Survei Mesir</string>
+    <string name="calc_egypt_region">Mesir, Afrika, Suriah, Lebanon</string>
+    <string name="calc_isna_name">Masyarakat Islam Amerika Utara</string>
+    <string name="calc_isna_short">ISNA</string>
+    <string name="calc_isna_region">Amerika Utara (AS &amp; Kanada)</string>
+    <string name="calc_dubai_name">Teluk / Wakaf Dubai</string>
+    <string name="calc_dubai_short">Wakaf Dubai</string>
+    <string name="calc_dubai_region">UEA, Negara-negara Teluk</string>
+    <string name="notif_prayer_time_title">Waktu Sholat %1$s (%2$s)</string>
+    <string name="notif_prayer_time_body">Sekarang waktunya sholat %1$s di %2$s.</string>
+    <string name="onboarding_title_2">Mengingat Allah / Tasbih</string>
+    <string name="onboarding_desc_2">Lakukan zikir harian Anda dengan penghitung Tasbih digital yang dilengkapi preset autentik dan pelacakan target.</string>
+    <string name="onboarding_title_2_tag">TASBIH DIGITAL &amp; ZIKIR</string>
+    <string name="onboarding_title_3">Kiblat &amp; Panduan</string>
+    <string name="onboarding_desc_3">Temukan arah pasti Kakbah Suci dengan kompas akurat, ditambah doa harian dan kalender Islam.</string>
+    <string name="onboarding_title_3_tag">KOMPAS KIBLAT &amp; DOA</string>
+    <string name="continuing_with_plan_format">Melanjutkan dengan %1$s...</string>
+    <string name="terms_toast_message">Syarat &amp; Ketentuan: Pendamping Islami murni bebas iklan.</string>
+    <string name="privacy_toast_message">Kebijakan Privasi: Kami menghormati privasi Anda. Tidak ada data pribadi yang dijual.</string>
+    <string name="added_to_favorites">Ditambahkan ke Favorit</string>
+    <string name="removed_from_favorites">Dihapus dari Favorit</string>
+    <string name="reference_prefix">Referensi: </string>
+    <string name="share_supplication">Bagikan Doa</string>
+
+    <!-- Dua Items Localized Strings -->
+
+    <!-- Morning Praise -->
+    <string name="dua_morning_praise_title">Pujian Pagi &amp; Kekuasaan Ilahi</string>
+    <string name="dua_morning_praise_trans">Kami telah memasuki pagi hari dan kekuasaan hanyalah milik Allah, segala puji hanya bagi Allah. Tidak ada yang berhak disembah kecuali Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan segala pujian, dan Dia Maha Kuasa atas segala sesuatu. Ya Rabbku, aku memohon kepada-Mu kebaikan hari ini dan hari sesudahnya, dan aku berlindung kepada-Mu dari keburukan hari ini dan hari sesudahnya. Ya Rabbku, aku berlindung kepada-Mu dari kemalasan dan kepikunan di masa tua. Ya Rabbku, aku berlindung kepada-Mu dari azab neraka dan azab kubur.</string>
+    <string name="dua_morning_praise_benefit">Menancapkan rasa syukur, pengakuan atas kekuasaan ilahi, dan perlindungan spiritual yang menyeluruh di awal fajar.</string>
+
+    <!-- Morning Bika Asbahna -->
+    <string name="dua_morning_bika_asbahna_title">Pengakuan Hidup dan Kebangkitan</string>
+    <string name="dua_morning_bika_asbahna_trans">Ya Allah, dengan-Mu kami memasuki pagi, dan dengan-Mu kami memasuki petang, dengan-Mu kami hidup, dan dengan-Mu kami mati, dan hanya kepada-Mu tempat kembali.</string>
+    <string name="dua_morning_bika_asbahna_benefit">Dibaca setiap pagi untuk memperbarui kesadaran bahwa keberadaan, rezeki, dan kebangkitan sepenuhnya bergantung kepada Allah.</string>
+
+    <!-- Morning Afiyah Protection -->
+    <string name="dua_morning_afiyah_protection_title">Doa Memohon Afiat dan Perlindungan dari Semua Arah</string>
+    <string name="dua_morning_afiyah_protection_trans">Ya Allah, aku memohon kepada-Mu maaf dan afiat di dunia dan akhirat. Ya Allah, aku memohon kepada-Mu maaf dan afiat dalam agamaku, urusan duniaku, keluargaku, dan hartaku. Ya Allah, tutupilah auratku dan tenangkanlah rasa takutku. Ya Allah, jagalah aku dari depanku, dari belakangku, dari kananku, dari kiriku, dan dari atasku; dan aku berlindung dengan keagungan-Mu dari ditelan dari bawahku.</string>
+    <string name="dua_morning_afiyah_protection_benefit">Rasulullah shallallahu \ alaihi wa sallam tidak pernah meninggalkan perisai enam arah yang menyeluruh ini setiap pagi dan petang.</string>
+
+    <!-- Morning Contentment -->
+    <string name="dua_morning_contentment_title">Ridha dengan Allah, Islam, dan Nabi</string>
+    <string name="dua_morning_contentment_trans">Aku ridha Allah sebagai Rabbku, Islam sebagai agamaku, dan Muhammad shallallahu \ alaihi wa sallam sebagai Nabiku.</string>
+    <string name="dua_morning_contentment_benefit">Barangsiapa membacanya tiga kali setiap pagi dan petang, maka Allah berkewajiban membuatnya ridha pada Hari Kiamat.</string>
+
+    <!-- Morning Ya Hayyu -->
+    <string name="dua_morning_ya_hayyu_title">Permohonan kepada Yang Maha Hidup untuk Bimbingan Total</string>
+    <string name="dua_morning_ya_hayyu_trans">Wahai Yang Maha Hidup, wahai Yang Maha Berdiri Sendiri, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah seluruh urusanku, dan janganlah Engkau serahkan diriku kepada diriku sendiri walau sekejap mata.</string>
+    <string name="dua_morning_ya_hayyu_benefit">Menghilangkan rasa tidak berdaya dan menjamin pengawasan ilahi atas kondisi jiwa dan ruhani seseorang.</string>
+
+    <!-- Morning Hasbiyallah -->
+    <string name="dua_morning_hasbiyallah_title">Cukuplah Allah (Hasbiyallahu)</string>
+    <string name="dua_morning_hasbiyallah_trans">Cukuplah Allah bagiku; tidak ada yang berhak disembah kecuali Dia. Kepada-Nya aku bertawakal, dan Dia adalah Rabb Arsy yang agung.</string>
+    <string name="dua_morning_hasbiyallah_benefit">Barangsiapa membacanya tujuh kali di pagi dan petang, maka Allah akan mencukupinya dari segala yang mengkhawatirkannya.</string>
+
+    <!-- Morning Bismillahil Ladhi -->
+    <string name="dua_morning_bismillahil_ladhi_title">Perisai Mutlak dari Bencana</string>
+    <string name="dua_morning_bismillahil_ladhi_trans">Dengan nama Allah yang dengan nama-Nya tidak ada sesuatu pun yang dapat membahayakan di bumi maupun di langit, dan Dia Maha Mendengar lagi Maha Mengetahui.</string>
+    <string name="dua_morning_bismillahil_ladhi_benefit">Dibaca tiga kali di pagi dan petang; tidak ada musibah mendadak maupun bahaya racun yang akan menimpa hamba tersebut.</string>
+
+    <!-- Morning Sayyid Istighfar Entry -->
+    <string name="dua_morning_sayyid_istighfar_entry_title">Sayyidul Istighfar di Pagi Hari</string>
+    <string name="dua_morning_sayyid_istighfar_entry_trans">Ya Allah, Engkau adalah Rabbku, tidak ada yang berhak disembah kecuali Engkau. Engkau telah menciptakanku dan aku adalah hamba-Mu, dan aku berada di atas perjanjian dan janji-Mu semampuku. Aku berlindung kepada-Mu dari kejahatan apa yang telah aku perbuat. Aku mengakui nikmat-Mu atasku, dan aku mengakui dosaku, maka ampunilah aku, karena tidak ada yang dapat mengampuni dosa kecuali Engkau.</string>
+    <string name="dua_morning_sayyid_istighfar_entry_benefit">Barangsiapa membacanya dengan penuh keyakinan di pagi hari lalu meninggal pada hari itu, maka ia masuk surga.</string>
+
+    <!-- Prayer Istiftah -->
+    <string name="dua_prayer_istiftah_title">Doa Pembuka Shalat (Doa Istiftah)</string>
+    <string name="dua_prayer_istiftah_trans">Maha Suci Engkau ya Allah dan segala puji bagi-Mu. Maha Berkah nama-Mu dan Maha Tinggi keagungan-Mu, dan tidak ada yang berhak disembah selain Engkau.</string>
+    <string name="dua_prayer_istiftah_benefit">Dibaca setelah takbiratul ihram dan sebelum membaca Surah Al-Fatihah dalam shalat wajib maupun sunnah.</string>
+
+    <!-- Prayer Ruku -->
+    <string name="dua_prayer_ruku_title">Doa dalam Rukuk</string>
+    <string name="dua_prayer_ruku_trans">Maha Suci Rabbku Yang Maha Agung.</string>
+    <string name="dua_prayer_ruku_benefit">Dibaca tiga kali atau lebih saat membungkuk dengan penuh penghormatan atas kebesaran Allah.</string>
+
+    <!-- Prayer Rising Ruku -->
+    <string name="dua_prayer_rising_ruku_title">Pujian Ketika Bangkit dari Rukuk</string>
+    <string name="dua_prayer_rising_ruku_trans">Ya Rabb kami, bagi-Mu segala pujian, pujian yang banyak, baik, dan penuh berkah.</string>
+    <string name="dua_prayer_rising_ruku_benefit">Nabi shallallahu \ alaihi wa sallam melihat lebih dari tiga puluh malaikat berlomba untuk menjadi yang pertama menuliskan pujian yang agung ini.</string>
+
+    <!-- Prayer Sujood -->
+    <string name="dua_prayer_sujood_title">Doa dalam Sujud</string>
+    <string name="dua_prayer_sujood_trans">Maha Suci Rabbku Yang Maha Tinggi.</string>
+    <string name="dua_prayer_sujood_benefit">Dibaca tiga kali atau lebih dalam sujud, posisi paling dekat seorang hamba dengan Penciptanya.</string>
+
+    <!-- Prayer Sujood Forgiveness -->
+    <string name="dua_prayer_sujood_forgiveness_title">Doa Memohon Ampunan Total dalam Sujud</string>
+    <string name="dua_prayer_sujood_forgiveness_trans">Ya Allah, ampunilah seluruh dosaku, yang kecil maupun yang besar, yang pertama maupun yang terakhir, yang terang-terangan maupun yang tersembunyi.</string>
+    <string name="dua_prayer_sujood_forgiveness_benefit">Doa Nabawi yang menyeluruh dalam sujud yang membersihkan setiap kategori pelanggaran.</string>
+
+    <!-- Prayer Between Sujood -->
+    <string name="dua_prayer_between_sujood_title">Doa di Antara Dua Sujud (Jalsah)</string>
+    <string name="dua_prayer_between_sujood_trans">Ya Rabbku, ampunilah aku. Ya Rabbku, ampunilah aku. Ya Allah, ampunilah aku, rahmatilah aku, berilah aku afiat, bimbinglah aku, dan berilah aku rezeki.</string>
+    <string name="dua_prayer_between_sujood_benefit">Mencakup ampunan ruhani, afiat jasmani, bimbingan ilahi, dan rezeki yang halal.</string>
+
+    <!-- Prayer Before Tasleem -->
+    <string name="dua_prayer_before_tasleem_title">Perlindungan dari Empat Kejahatan Sebelum Salam</string>
+    <string name="dua_prayer_before_tasleem_trans">Ya Allah, aku berlindung kepada-Mu dari azab neraka Jahannam, dari azab kubur, dari fitnah kehidupan dan kematian, dan dari kejahatan fitnah Al-Masih Ad-Dajjal.</string>
+    <string name="dua_prayer_before_tasleem_benefit">Nabi shallallahu \ alaihi wa sallam sangat menganjurkan membaca ini setelah tasyahhud akhir sebelum mengakhiri shalat.</string>
+
+    <!-- Prayer After Tasleem -->
+    <string name="dua_prayer_after_tasleem_title">Doa Langsung Setelah Salam</string>
+    <string name="dua_prayer_after_tasleem_trans">Aku memohon ampun kepada Allah (tiga kali). Ya Allah, Engkau adalah Maha Damai dan dari-Mu kedamaian. Maha Berkah Engkau wahai Pemilik Keagungan dan Kemuliaan.</string>
+    <string name="dua_prayer_after_tasleem_benefit">Dzikir sunnah pertama yang diucapkan setelah menyelesaikan setiap shalat fardhu.</string>
+
+    <!-- Prayer Muadh Dhikr -->
+    <string name="dua_prayer_muadh_dhikr_title">Doa Memohon Pertolongan dalam Ibadah (Mu\ adz)</string>
+    <string name="dua_prayer_muadh_dhikr_trans">Ya Allah, bantulah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan sebaik-baiknya.</string>
+    <string name="dua_prayer_muadh_dhikr_benefit">Nabi shallallahu \ alaihi wa sallam memegang tangan Mu\ adz ibn Jabal dengan penuh kasih sayang dan menasihatinya agar tidak pernah meninggalkan doa ini setelah setiap shalat.</string>
+
+    <!-- Protection Ayat Kursi -->
+    <string name="dua_protection_ayat_kursi_title">Ayat Al-Kursi (Ayat Singgasana)</string>
+    <string name="dua_protection_ayat_kursi_trans">Allah! Tidak ada yang berhak disembah kecuali Dia, Yang Maha Hidup lagi Maha Berdiri Sendiri. Tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan apa yang ada di bumi. Siapakah yang dapat memberi syafaat di sisi-Nya kecuali dengan izin-Nya? Dia mengetahui apa yang ada di hadapan mereka dan apa yang ada di belakang mereka, sedangkan mereka tidak mengetahui sedikit pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi, dan menjaga keduanya tidaklah memberatkan-Nya. Dan Dia Maha Tinggi lagi Maha Agung.</string>
+    <string name="dua_protection_ayat_kursi_benefit">Ayat terbesar dalam Al-Qur\ an. Barangsiapa membacanya setelah setiap shalat, tidak ada yang menghalanginya dari surga kecuali kematian.</string>
+
+    <!-- Protection Evil Eye Children -->
+    <string name="dua_protection_evil_eye_children_title">Berlindung dari Ain dan Setan</string>
+    <string name="dua_protection_evil_eye_children_trans">Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari setiap setan dan binatang berbisa, dan dari setiap mata yang jahat lagi berbahaya.</string>
+    <string name="dua_protection_evil_eye_children_benefit">Doa yang dibacakan Nabi Ibrahim atas Ishaq dan Ismail, dan Nabi Muhammad shallallahu \ alaihi wa sallam membacakannya atas Al-Hasan dan Al-Husain.</string>
+
+    <!-- Protection Three Times -->
+    <string name="dua_protection_three_times_title">Perlindungan dengan Nama Allah</string>
+    <string name="dua_protection_three_times_trans">Dengan nama Allah yang dengan nama-Nya tidak ada sesuatu pun yang dapat membahayakan di bumi maupun di langit, dan Dia Maha Mendengar lagi Maha Mengetahui.</string>
+    <string name="dua_protection_three_times_benefit">Melindungi orang beriman sepenuhnya dari bahaya, racun, dan bencana tak terduga bila dibaca tiga kali.</string>
+
+    <!-- Protection Words of Allah -->
+    <string name="dua_protection_words_of_allah_title">Berlindung dengan Kalimat-Kalimat Allah yang Sempurna</string>
+    <string name="dua_protection_words_of_allah_trans">Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan apa yang Dia ciptakan.</string>
+    <string name="dua_protection_words_of_allah_benefit">Barangsiapa berhenti di suatu tempat tinggal lalu membaca ini, tidak ada sesuatu pun yang akan mencelakakannya sampai ia pergi dari tempat itu.</string>
+
+    <!-- Protection Leaving Home -->
+    <string name="dua_protection_leaving_home_title">Doa Ketika Keluar dari Rumah</string>
+    <string name="dua_protection_leaving_home_trans">Dengan nama Allah, aku bertawakal kepada Allah; tidak ada daya dan kekuatan kecuali dari Allah.</string>
+    <string name="dua_protection_leaving_home_benefit">Para malaikat berkata kepada orang beriman: \ Engkau telah diberi petunjuk, dilindungi, dan dijaga,\  dan setan pun menjauh dari jalannya.</string>
+
+    <!-- Protection Evil Companions -->
+    <string name="dua_protection_evil_companions_title">Berlindung dari Tetangga Buruk dan Teman yang Berkhianat</string>
+    <string name="dua_protection_evil_companions_trans">Ya Allah, aku berlindung kepada-Mu dari tetangga yang jahat, dari teman yang membuatku beruban sebelum tua, dari anak yang menguasaiku, dari harta yang menjadi siksaan bagiku, dan dari teman pengkhianat yang matanya mengawasiku dan hatinya memperhatikanku: jika ia melihat kebaikan ia menyembunyikannya, dan jika ia melihat keburukan ia menyebarkannya.</string>
+    <string name="dua_protection_evil_companions_benefit">Melindungi dari hubungan sosial yang meracuni, fitnah, siksaan dalam rumah tangga, dan kenalan yang berkhianat.</string>
+
+    <!-- Sayyid Istighfar -->
+    <string name="dua_sayyid_istighfar_title">Sayyidul Istighfar (Penghulu Istighfar)</string>
+    <string name="dua_sayyid_istighfar_trans">Ya Allah, Engkau adalah Rabbku, tidak ada yang berhak disembah kecuali Engkau. Engkau telah menciptakanku dan aku adalah hamba-Mu, dan aku berada di atas perjanjian dan janji-Mu semampuku. Aku berlindung kepada-Mu dari kejahatan apa yang telah aku perbuat. Aku mengakui nikmat-Mu atasku, dan aku mengakui dosaku, maka ampunilah aku, karena tidak ada yang dapat mengampuni dosa kecuali Engkau.</string>
+    <string name="dua_sayyid_istighfar_benefit">Rumus taubat yang paling mulia. Menjamin surga bagi siapa pun yang membacanya dengan keyakinan yang tulus.</string>
+
+    <!-- Forgiveness Yunus -->
+    <string name="dua_forgiveness_yunus_title">Doa Nabi Yunus (Dzun Nun) di dalam Perut Ikan</string>
+    <string name="dua_forgiveness_yunus_trans">Tidak ada yang berhak disembah kecuali Engkau, Maha Suci Engkau! Sesungguhnya aku termasuk orang-orang yang zalim.</string>
+    <string name="dua_forgiveness_yunus_benefit">Tidaklah seorang mukmin berdoa kepada Allah dengan doa ini dalam kesulitan atau musibah apa pun melainkan Allah akan melapangkannya.</string>
+
+    <!-- Forgiveness Adam Hawwa -->
+    <string name="dua_forgiveness_adam_hawwa_title">Doa Adam &amp; Hawa untuk Taubat yang Tulus</string>
+    <string name="dua_forgiveness_adam_hawwa_trans">Ya Rabb kami! Kami telah menzalimi diri kami sendiri. Jika Engkau tidak mengampuni kami dan merahmati kami, niscaya kami termasuk orang-orang yang merugi.</string>
+    <string name="dua_forgiveness_adam_hawwa_benefit">Kalimat penyesalan utama yang diajarkan Allah kepada Adam dan Hawa ketika mereka memohon ampunan-Nya.</string>
+
+    <!-- Forgiveness Abu Bakr -->
+    <string name="dua_forgiveness_abu_bakr_title">Doa yang Diajarkan kepada Abu Bakar As-Shiddiq</string>
+    <string name="dua_forgiveness_abu_bakr_trans">Ya Allah, sesungguhnya aku telah banyak menzalimi diriku sendiri, dan tidak ada yang dapat mengampuni dosa kecuali Engkau. Maka ampunilah aku dengan ampunan dari sisi-Mu, dan rahmatilah aku; sesungguhnya Engkau Maha Pengampun lagi Maha Penyayang.</string>
+    <string name="dua_forgiveness_abu_bakr_benefit">Diajarkan langsung oleh Rasulullah shallallahu \ alaihi wa sallam kepada Abu Bakar (ra) untuk dibaca dalam shalatnya.</string>
+
+    <!-- Forgiveness General Cleansing -->
+    <string name="dua_forgiveness_general_cleansing_title">Istighfar untuk Penghapusan Dosa Masa Lalu Sepenuhnya</string>
+    <string name="dua_forgiveness_general_cleansing_trans">Aku memohon ampun kepada Allah Yang Maha Agung, yang tidak ada yang berhak disembah selain Dia, Yang Maha Hidup lagi Maha Berdiri Sendiri, dan aku bertaubat kepada-Nya.</string>
+    <string name="dua_forgiveness_general_cleansing_benefit">Barangsiapa membacanya, dosanya akan diampuni meskipun ia telah lari dari medan perang.</string>
+
+    <!-- Forgiveness Kaffaratul Majlis -->
+    <string name="dua_forgiveness_kaffaratul_majlis_title">Kaffaratul Majlis (Penebus Dosa Majelis)</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_trans">Maha Suci Engkau ya Allah dan segala puji bagi-Mu. Aku bersaksi bahwa tidak ada yang berhak disembah kecuali Engkau. Aku memohon ampunan-Mu dan bertaubat kepada-Mu.</string>
+    <string name="dua_forgiveness_kaffaratul_majlis_benefit">Menebus setiap perkataan sia-sia, kelalaian, atau obrolan kosong yang terjadi selama suatu pertemuan atau majelis.</string>
+
+    <!-- Anxiety Relief -->
+    <string name="dua_anxiety_relief_title">Doa Menghilangkan Kesedihan, Kemalasan, &amp; Hutang</string>
+    <string name="dua_anxiety_relief_trans">Ya Allah, aku berlindung kepada-Mu dari kecemasan dan kesedihan, dari ketidakmampuan dan kemalasan, dari sifat pengecut dan kikir, dari beban hutang, dan dari penguasaan orang-orang atasku.</string>
+    <string name="dua_anxiety_relief_benefit">Doa menyeluruh untuk ketenangan jiwa, produktivitas, kebebasan finansial, dan kehormatan diri.</string>
+
+    <!-- Anxiety Karb -->
+    <string name="dua_anxiety_karb_title">Doa Menghadapi Kesulitan Berat (Du\ a Al-Karb)</string>
+    <string name="dua_anxiety_karb_trans">Tidak ada yang berhak disembah kecuali Allah Yang Maha Agung lagi Maha Penyantun. Tidak ada yang berhak disembah kecuali Allah, Rabb Arsy yang agung. Tidak ada yang berhak disembah kecuali Allah, Rabb langit dan Rabb bumi, dan Rabb Arsy yang mulia.</string>
+    <string name="dua_anxiety_karb_benefit">Dibaca oleh Nabi shallallahu \ alaihi wa sallam setiap kali beliau menghadapi tekanan jiwa yang berat atau krisis.</string>
+
+    <!-- Anxiety Making Hard Easy -->
+    <string name="dua_anxiety_making_hard_easy_title">Doa Ketika Sesuatu Menjadi Sulit</string>
+    <string name="dua_anxiety_making_hard_easy_trans">Ya Allah, tidak ada yang mudah kecuali yang Engkau mudahkan, dan Engkau menjadikan kesulitan itu mudah jika Engkau menghendaki.</string>
+    <string name="dua_anxiety_making_hard_easy_benefit">Dibaca sebelum ujian yang menantang, tugas yang rumit, wawancara yang sulit, dan rintangan yang berat.</string>
+
+    <!-- Anxiety Debt Settlement -->
+    <string name="dua_anxiety_debt_settlement_title">Doa Membebaskan Diri dari Hutang</string>
+    <string name="dua_anxiety_debt_settlement_trans">Ya Allah, cukupkanlah aku dengan yang halal dari yang haram, dan kayakanlah aku dengan karunia-Mu dari membutuhkan selain Engkau.</string>
+    <string name="dua_anxiety_debt_settlement_benefit">Ali (ra) berkata: \ Meskipun hutangmu sebesar gunung Seer, Allah akan melunasinya untukmu.\ </string>
+
+    <!-- Anxiety Rahmataka Arju -->
+    <string name="dua_anxiety_rahmataka_arju_title">Permohonan Rahmat Ilahi dalam Segala Urusan</string>
+    <string name="dua_anxiety_rahmataka_arju_trans">Ya Allah, rahmat-Mu yang aku harapkan, maka janganlah Engkau serahkan diriku kepada diriku sendiri walau sekejap mata. Perbaikilah seluruh urusanku; tidak ada yang berhak disembah kecuali Engkau.</string>
+    <string name="dua_anxiety_rahmataka_arju_benefit">Doa orang yang sedang susah; melindungi hati dari rasa tak berdaya, putus asa, dan depresi.</string>
+
+    <!-- Anxiety In Affliction -->
+    <string name="dua_anxiety_in_affliction_title">Doa Ketika Mendengar Berita Buruk atau Kehilangan</string>
+    <string name="dua_anxiety_in_affliction_trans">Sesungguhnya kami milik Allah dan sesungguhnya kami akan kembali kepada-Nya. Ya Allah, berilah aku pahala dalam musibahku ini dan gantilah bagiku dengan yang lebih baik darinya.</string>
+    <string name="dua_anxiety_in_affliction_benefit">Ummu Salamah membaca ini ketika Abu Salamah (ra) meninggal, dan Allah menggantinya dengan dinikahi oleh Nabi Muhammad shallallahu \ alaihi wa sallam.</string>
+
+    <!-- Sleep Dua -->
+    <string name="dua_sleep_dua_title">Doa Ketika Hendak Tidur</string>
+    <string name="dua_sleep_dua_trans">Dengan nama-Mu ya Allah, aku mati dan aku hidup.</string>
+    <string name="dua_sleep_dua_benefit">Menyerahkan ruh kepada Allah sebelum terlelap dalam tidur yang merupakan kematian kecil.</string>
+
+    <!-- Sleep Side Dusting -->
+    <string name="dua_sleep_side_dusting_title">Doa Berbaring di Sisi Kanan</string>
+    <string name="dua_sleep_side_dusting_trans">Dengan nama-Mu ya Rabbku, aku meletakkan lambungku dan dengan nama-Mu aku mengangkatnya. Jika Engkau menahan ruhku maka rahmatilah ia, dan jika Engkau melepaskannya maka jagalah ia sebagaimana Engkau menjaga hamba-hamba-Mu yang saleh.</string>
+    <string name="dua_sleep_side_dusting_benefit">Doa sunnah ketika mengibaskan kasur tiga kali sebelum tidur dengan berbaring di sisi kanan.</string>
+
+    <!-- Sleep Fitrah Surrender -->
+    <string name="dua_sleep_fitrah_surrender_title">Penyerahan Diri Sepenuhnya (Doa Fitrah)</string>
+    <string name="dua_sleep_fitrah_surrender_trans">Ya Allah, aku menyerahkan diriku kepada-Mu, aku mempercayakan urusanku kepada-Mu, aku menghadapkan wajahku kepada-Mu, dan aku menyandarkan punggungku kepada-Mu karena rindu dan takut kepada-Mu. Tidak ada tempat berlindung dan melarikan diri dari-Mu kecuali kepada-Mu. Aku beriman kepada Kitab-Mu yang Engkau turunkan, dan kepada Nabi-Mu yang Engkau utus.</string>
+    <string name="dua_sleep_fitrah_surrender_benefit">Nabi shallallahu \ alaihi wa sallam memerintahkan agar ini menjadi kalimat terakhir sebelum tidur; barangsiapa meninggal malam itu maka ia meninggal di atas fitrah.</string>
+
+    <!-- Sleep Waking Up -->
+    <string name="dua_sleep_waking_up_title">Doa Ketika Bangun Tidur</string>
+    <string name="dua_sleep_waking_up_trans">Segala puji bagi Allah yang telah menghidupkan kami setelah mematikan kami, dan hanya kepada-Nya tempat kembali.</string>
+    <string name="dua_sleep_waking_up_benefit">Napas pertama penuh rasa syukur menyambut hari baru dan kesempatan untuk beramal kebaikan.</string>
+
+    <!-- Sleep Turning Restless -->
+    <string name="dua_sleep_turning_restless_title">Doa Ketika Berbalik atau Terbangun di Malam Hari</string>
+    <string name="dua_sleep_turning_restless_trans">Tidak ada yang berhak disembah kecuali Allah, Yang Maha Esa, Yang Maha Perkasa, Rabb langit dan bumi serta segala yang ada di antara keduanya, Yang Maha Mulia, Yang Maha Pengampun.</string>
+    <string name="dua_sleep_turning_restless_benefit">Dibaca oleh Nabi shallallahu \ alaihi wa sallam setiap kali beliau terbangun dan berbalik di malam hari.</string>
+
+    <!-- Travel Dua -->
+    <string name="dua_travel_dua_title">Doa Ketika Memulai Perjalanan (Menaiki Kendaraan)</string>
+    <string name="dua_travel_dua_trans">Maha Suci Dzat yang telah menundukkan ini untuk kami padahal kami sebelumnya tidak mampu menguasainya, dan sesungguhnya kepada Rabb kami kami akan kembali.</string>
+    <string name="dua_travel_dua_benefit">Dibaca ketika menaiki kendaraan apa pun, mobil, pesawat, kereta, atau kapal untuk suatu perjalanan.</string>
+
+    <!-- Travel Complete Journey -->
+    <string name="dua_travel_complete_journey_title">Doa Perjalanan Lengkap untuk Perlindungan</string>
+    <string name="dua_travel_complete_journey_trans">Ya Allah, kami memohon kepada-Mu dalam perjalanan ini kebaikan, ketakwaan, dan amal yang Engkau ridhai. Ya Allah, mudahkanlah perjalanan ini bagi kami dan dekatkanlah jaraknya. Ya Allah, Engkau adalah Teman dalam perjalanan dan Penjaga keluarga. Ya Allah, aku berlindung kepada-Mu dari kesulitan perjalanan, pemandangan yang menyedihkan, dan kembali yang buruk dalam harta dan keluarga.</string>
+    <string name="dua_travel_complete_journey_benefit">Meliputi perlindungan ilahi bagi musafir, kendaraan, barang bawaan, dan orang-orang yang ditinggalkan di rumah.</string>
+
+    <!-- Travel Entrusting Resident -->
+    <string name="dua_travel_entrusting_resident_title">Doa Musafir Menitipkan Orang yang Tinggal</string>
+    <string name="dua_travel_entrusting_resident_trans">Aku menitipkanmu kepada Allah yang titipan-titipan-Nya tidak pernah hilang.</string>
+    <string name="dua_travel_entrusting_resident_benefit">Apa pun yang dititipkan kepada penjagaan Yang Maha Kuasa niscaya terpelihara dari kehancuran dan bahaya.</string>
+
+    <!-- Travel Return Home -->
+    <string name="dua_travel_return_home_title">Doa Ketika Kembali dengan Selamat dari Perjalanan</string>
+    <string name="dua_travel_return_home_trans">Kami kembali dalam keadaan bertaubat, beribadah, dan memuji Rabb kami.</string>
+    <string name="dua_travel_return_home_benefit">Dibaca ketika tiba kembali dengan selamat di kota atau tempat tinggal setelah bepergian.</string>
+
+    <!-- Travel Entering Town -->
+    <string name="dua_travel_entering_town_title">Doa Ketika Memasuki Kota atau Tujuan Baru</string>
+    <string name="dua_travel_entering_town_trans">Ya Allah, Rabb tujuh langit dan apa yang dinaunginya, Rabb tujuh bumi dan apa yang dikandungnya, Rabb para setan dan apa yang mereka sesatkan, dan Rabb angin dan apa yang mereka sebarkan: aku memohon kepada-Mu kebaikan kota ini, kebaikan penduduknya, dan kebaikan apa yang ada di dalamnya; dan aku berlindung kepada-Mu dari keburukannya, keburukan penduduknya, dan keburukan apa yang ada di dalamnya.</string>
+    <string name="dua_travel_entering_town_benefit">Melindungi musafir dari penyakit asing, penduduk yang tidak jujur, dan kemalangan di tempat tujuan baru.</string>
+
+    <!-- Food Before Eating -->
+    <string name="dua_food_before_eating_title">Doa Sebelum Makan &amp; Minum</string>
+    <string name="dua_food_before_eating_trans">Dengan nama Allah. Ya Allah, berkahilah bagi kami apa yang telah Engkau rezekikan kepada kami, dan selamatkan kami dari azab neraka.</string>
+    <string name="dua_food_before_eating_benefit">Mendatangkan barakah dalam makanan, menutrisi tubuh, dan mengusir setan dari ikut serta dalam makan.</string>
+
+    <!-- Food Forgot Bismillah -->
+    <string name="dua_food_forgot_bismillah_title">Jika Lupa Membaca Bismillah di Awal Makan</string>
+    <string name="dua_food_forgot_bismillah_trans">Dengan nama Allah, pada awalnya dan pada akhirnya.</string>
+    <string name="dua_food_forgot_bismillah_benefit">Memulihkan keberkahan ilahi dalam makanan meskipun baru teringat di tengah-tengah makan.</string>
+
+    <!-- Food After Eating -->
+    <string name="dua_food_after_eating_title">Doa Setelah Selesai Makan (Dosa-Dosa Masa Lalu Diampuni)</string>
+    <string name="dua_food_after_eating_trans">Segala puji bagi Allah yang telah memberi makan ini kepadaku dan merezekikannya kepadaku tanpa daya dan kekuatan dariku.</string>
+    <string name="dua_food_after_eating_benefit">Nabi shallallahu \ alaihi wa sallam bersabda bahwa barangsiapa membaca ini setelah makan, dosa-dosa kecilnya yang telah lalu diampuni.</string>
+
+    <!-- Daily Washroom Enter -->
+    <string name="dua_daily_washroom_enter_title">Doa Sebelum Masuk Kamar Mandi</string>
+    <string name="dua_daily_washroom_enter_trans">Dengan nama Allah. Ya Allah, aku berlindung kepada-Mu dari setan laki-laki maupun setan perempuan.</string>
+    <string name="dua_daily_washroom_enter_benefit">Mendirikan tirai spiritual antara aurat manusia dan pandangan jin-jin yang tak kasat mata.</string>
+
+    <!-- Daily Washroom Exit -->
+    <string name="dua_daily_washroom_exit_title">Doa Setelah Keluar dari Kamar Mandi</string>
+    <string name="dua_daily_washroom_exit_trans">Aku memohon ampunan-Mu. Segala puji bagi Allah yang telah mengeluarkan kotoran yang berbahaya dariku dan memberiku kesehatan dan afiat.</string>
+    <string name="dua_daily_washroom_exit_benefit">Mengungkapkan rasa syukur yang mendalam atas mukjizat proses pencernaan dan kesehatan jasmani.</string>
+
+    <!-- Daily Enter Home -->
+    <string name="dua_daily_enter_home_title">Doa Ketika Masuk Rumah</string>
+    <string name="dua_daily_enter_home_trans">Dengan nama Allah kami masuk, dan dengan nama Allah kami keluar, dan hanya kepada Rabb kami kami bertawakal.</string>
+    <string name="dua_daily_enter_home_benefit">Mencegah setan masuk ke dalam rumah atau bermalam bersama keluarga.</string>
+
+    <!-- Daily Wearing Clothes -->
+    <string name="dua_daily_wearing_clothes_title">Doa Ketika Memakai Pakaian Baru</string>
+    <string name="dua_daily_wearing_clothes_trans">Segala puji bagi Allah yang telah memakaikan pakaian ini kepadaku dan merezekikannya kepadaku tanpa daya dan kekuatan dariku.</string>
+    <string name="dua_daily_wearing_clothes_benefit">Menumbuhkan kerendahan hati, rasa syukur atas penutup aurat, dan menghapus kekurangan masa lalu.</string>
+
+    <!-- Quranic Rabbana Atina -->
+    <string name="dua_quranic_rabbana_atina_title">Kebaikan di Dua Dunia (Rabbana Atina)</string>
+    <string name="dua_quranic_rabbana_atina_trans">Ya Rabb kami, berikanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, dan selamatkanlah kami dari azab neraka.</string>
+    <string name="dua_quranic_rabbana_atina_benefit">Doa yang paling sering dipanjatkan oleh Nabi Muhammad shallallahu \ alaihi wa sallam, yang menyatukan seluruh kebaikan dunia dan akhirat.</string>
+
+    <!-- Quranic La Tuzigh -->
+    <string name="dua_quranic_la_tuzigh_title">Keteguhan Hati dari Penyimpangan</string>
+    <string name="dua_quranic_la_tuzigh_trans">Ya Rabb kami! Janganlah Engkau palingkan hati kami setelah Engkau beri petunjuk kepada kami, dan karuniakanlah kepada kami rahmat dari sisi-Mu; sesungguhnya Engkau Maha Pemberi.</string>
+    <string name="dua_quranic_la_tuzigh_benefit">Menjaga hati dari keraguan, kemunafikan, kebingungan, dan kemerosotan spiritual.</string>
+
+    <!-- Quranic Zidni Ilma -->
+    <string name="dua_quranic_zidni_ilma_title">Doa Memohon Tambahan Ilmu</string>
+    <string name="dua_quranic_zidni_ilma_trans">Ya Rabbku! Tambahkanlah ilmu yang bermanfaat kepadaku.</string>
+    <string name="dua_quranic_zidni_ilma_benefit">Satu-satunya hal duniawi di mana Allah secara langsung memerintahkan Nabi-Nya shallallahu \ alaihi wa sallam untuk berdoa memohon tambahan.</string>
+
+    <!-- Quranic Patience Firmness -->
+    <string name="dua_quranic_patience_firmness_title">Kesabaran dan Kemenangan atas Kesulitan</string>
+    <string name="dua_quranic_patience_firmness_trans">Ya Rabb kami! Limpahkanlah kesabaran kepada kami, teguhkanlah langkah-langkah kami, dan tolonglah kami atas kaum yang kafir.</string>
+    <string name="dua_quranic_patience_firmness_benefit">Dipanjatkan oleh pasukan yang saleh dari Thalut melawan Jalut; membangkitkan keberanian dan iman yang teguh.</string>
+
+    <!-- Quranic Perfect Light -->
+    <string name="dua_quranic_perfect_light_title">Penyempurnaan Cahaya di Hari Kiamat</string>
+    <string name="dua_quranic_perfect_light_trans">Ya Rabb kami, sempurnakanlah cahaya kami dan ampunilah kami; sesungguhnya Engkau Maha Kuasa atas segala sesuatu.</string>
+    <string name="dua_quranic_perfect_light_benefit">Permohonan orang-orang beriman yang menyeberangi Sirat ketika cahaya orang-orang munafik padam.</string>
+
+    <!-- Quranic Musa Speech -->
+    <string name="dua_quranic_musa_speech_title">Kemudahan Urusan dan Kelancaran Berbicara (Nabi Musa)</string>
+    <string name="dua_quranic_musa_speech_trans">Ya Rabbku! Lapangkanlah dadaku, mudahkanlah urusanku, dan lepaskanlah kekakuan dari lidahku, agar mereka dapat memahami perkataanku.</string>
+    <string name="dua_quranic_musa_speech_benefit">Menghilangkan kecemasan sebelum presentasi, pidato, ujian, dan tanggung jawab yang berat.</string>
+
+    <!-- Health Ayyoob Healing -->
+    <string name="dua_health_ayyoob_healing_title">Doa Nabi Ayyub untuk Kesembuhan</string>
+    <string name="dua_health_ayyoob_healing_trans">Sesungguhnya aku telah ditimpa kesengsaraan, dan Engkau adalah Dzat Yang Maha Penyayang di antara semua yang penyayang.</string>
+    <string name="dua_health_ayyoob_healing_benefit">Doa yang penuh kerendahan hati yang dengannya Allah menyembuhkan Nabi Ayyub dari penyakit kronis parah selama bertahun-tahun.</string>
+
+    <!-- Health Prophetic Ruqyah -->
+    <string name="dua_health_prophetic_ruqyah_title">Ruqyah Nabi untuk Orang Sakit (Adzhibilba\ sa)</string>
+    <string name="dua_health_prophetic_ruqyah_trans">Ya Allah, Rabb manusia, hilangkanlah penyakit dan sembuhkanlah ia; Engkau adalah Maha Penyembuh, tidak ada kesembuhan kecuali kesembuhan-Mu, kesembuhan yang tidak menyisakan penyakit.</string>
+    <string name="dua_health_prophetic_ruqyah_benefit">Dibaca oleh Rasulullah shallallahu \ alaihi wa sallam sambil mengusap dengan tangan kanannya ke atas orang yang sakit.</string>
+
+    <!-- Health Hand On Pain -->
+    <string name="dua_health_hand_on_pain_title">Meletakkan Tangan di Area Nyeri Tubuh</string>
+    <string name="dua_health_hand_on_pain_trans">Dengan nama Allah (tiga kali). Aku berlindung kepada Allah dan kekuasaan-Nya dari kejahatan apa yang aku rasakan dan aku khawatirkan (tujuh kali).</string>
+    <string name="dua_health_hand_on_pain_benefit">Diajarkan Nabi shallallahu \ alaihi wa sallam kepada Utsman ibn Abi Al-\ Ash untuk rasa sakit fisik yang berat; ia pun sembuh seketika.</string>
+
+    <!-- Health Visiting Sick -->
+    <string name="dua_health_visiting_sick_title">Doa Ketika Menjenguk Orang Sakit</string>
+    <string name="dua_health_visiting_sick_trans">Tidak ada masalah, semoga ini menjadi penyucian insya Allah. Aku memohon kepada Allah Yang Maha Agung, Rabb Arsy yang agung, agar Dia menyembuhkanmu.</string>
+    <string name="dua_health_visiting_sick_benefit">Barangsiapa menjenguk orang sakit dan membaca ini tujuh kali, Allah akan menganugerahinya kesembuhan kecuali jika sudah tiba ajalnya.</string>
+
+    <!-- Health Seeing Afflicted -->
+    <string name="dua_health_seeing_afflicted_title">Doa Ketika Melihat Seseorang yang Ditimpa Cobaan</string>
+    <string name="dua_health_seeing_afflicted_trans">Segala puji bagi Allah yang menyelamatkan aku dari apa yang Dia timpakan kepadamu, dan yang melebihkan aku atas banyak di antara makhluk yang Dia ciptakan.</string>
+    <string name="dua_health_seeing_afflicted_benefit">Barangsiapa melihat orang yang ditimpa cobaan lalu membaca ini pelan-pelan untuk dirinya, ia akan dilindungi dari cobaan itu seumur hidupnya.</string>
+
+    <!-- Family Parents Mercy -->
+    <string name="dua_family_parents_mercy_title">Doa Memohon Rahmat bagi Orang Tua</string>
+    <string name="dua_family_parents_mercy_trans">Ya Rabbku! Sayangilah keduanya sebagaimana keduanya menyayangiku dan merawatku sewaktu aku kecil.</string>
+    <string name="dua_family_parents_mercy_benefit">Perintah ilahi dalam Al-Qur\ an tentang bakti kepada orang tua dan sedekah yang terus-menerus bagi orang tua yang masih hidup maupun yang telah wafat.</string>
+
+    <!-- Family Parents Forgiveness -->
+    <string name="dua_family_parents_forgiveness_title">Ampunan bagi Orang Tua dan Semua Orang Beriman</string>
+    <string name="dua_family_parents_forgiveness_trans">Ya Rabb kami! Ampunilah aku, kedua orang tuaku, dan orang-orang beriman pada hari ketika perhitungan amal ditetapkan.</string>
+    <string name="dua_family_parents_forgiveness_benefit">Doa penuh hati dari Nabi Ibrahim yang menyatukan seluruh keluarga dalam ampunan yang abadi.</string>
+
+    <!-- Family Righteous Offspring -->
+    <string name="dua_family_righteous_offspring_title">Doa untuk Anak Saleh (Nabi Zakariyya)</string>
+    <string name="dua_family_righteous_offspring_trans">Ya Rabbku! Karuniakanlah kepadaku dari sisi-Mu keturunan yang baik; sesungguhnya Engkau Maha Mendengar doa.</string>
+    <string name="dua_family_righteous_offspring_benefit">Dikabulkan dengan kelahiran mukjizat Nabi Yahya; mendatangkan keturunan yang saleh dan terhormat.</string>
+
+    <!-- Family Comfort of Eyes -->
+    <string name="dua_family_comfort_of_eyes_title">Pasangan dan Anak sebagai Penyejuk Mata</string>
+    <string name="dua_family_comfort_of_eyes_trans">Ya Rabb kami! Karuniakanlah kepada kami dari pasangan-pasangan kami dan keturunan kami sebagai penyejuk hati kami, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.</string>
+    <string name="dua_family_comfort_of_eyes_benefit">Ciri khas istimewa hamba-hamba Allah Yang Maha Penyayang (Ibadurrahman).</string>
+
+    <!-- Family Gratitude Parents -->
+    <string name="dua_family_gratitude_parents_title">Rasa Syukur atas Orang Tua dan Generasi yang Lurus</string>
+    <string name="dua_family_gratitude_parents_trans">Ya Rabbku, ilhamkanlah aku untuk selalu mensyukuri nikmat-Mu yang telah Engkau anugerahkan kepadaku dan kepada kedua orang tuaku, dan untuk mengerjakan amal saleh yang Engkau ridhai, serta jadikanlah keturunanku orang-orang yang saleh. Sesungguhnya aku bertaubat kepada-Mu, dan sesungguhnya aku termasuk orang-orang yang berserah diri (muslimin).</string>
+    <string name="dua_family_gratitude_parents_benefit">Mendatangkan ketenangan jiwa yang dalam, barakah lintas generasi, dan penerimaan Allah atas amal seumur hidup.</string>
+
+    <!-- Guidance Istikharah Complete -->
+    <string name="dua_guidance_istikharah_complete_title">Doa Istikharah Lengkap (Memohon Petunjuk dalam Pengambilan Keputusan)</string>
+    <string name="dua_guidance_istikharah_complete_trans">Ya Allah, aku memohon petunjuk kepada-Mu melalui ilmu-Mu, dan aku memohon kekuatan melalui kekuasaan-Mu, dan aku memohon dari karunia-Mu yang agung. Karena Engkau Maha Berkuasa sedang aku tidak berkuasa, Engkau Maha Mengetahui sedang aku tidak mengetahui, dan Engkau Maha Mengetahui segala yang gaib. Ya Allah, jika Engkau mengetahui bahwa urusan ini baik bagiku dalam agamaku, kehidupanku, dan akhir urusanku, maka takdirkanlah ia untukku, mudahkanlah ia bagiku, kemudian berkahilah aku di dalamnya. Dan jika Engkau mengetahui bahwa urusan ini buruk bagiku dalam agamaku, kehidupanku, dan akhir urusanku, maka palingkanlah ia dariku dan palingkanlah aku darinya, dan takdirkanlah kebaikan untukku di mana pun ia berada, dan jadikanlah aku ridha dengannya.</string>
+    <string name="dua_guidance_istikharah_complete_benefit">Nabi shallallahu \ alaihi wa sallam mengajarkan doa ini kepada para sahabat sebagaimana beliau mengajarkan sebuah surah dari Al-Qur\ an untuk semua keputusan.</string>
+
+    <!-- Guidance Piety Chastity -->
+    <string name="dua_guidance_piety_chastity_title">Doa Memohon Petunjuk, Ketakwaan, &amp; Iffah</string>
+    <string name="dua_guidance_piety_chastity_trans">Ya Allah, aku memohon kepada-Mu petunjuk, ketakwaan, kehormatan diri (iffah), dan kecukupan.</string>
+    <string name="dua_guidance_piety_chastity_benefit">Menggabungkan seluruh pilar utama ketinggian spiritual, akhlak mulia, dan kemandirian dari manusia.</string>
+
+    <!-- Guidance Turner of Hearts -->
+    <string name="dua_guidance_turner_of_hearts_title">Keteguhan Hati (Ya Muqallibal Qulub)</string>
+    <string name="dua_guidance_turner_of_hearts_trans">Wahai Pembolak-balik hati, teguhkanlah hatiku di atas agama-Mu.</string>
+    <string name="dua_guidance_turner_of_hearts_benefit">Doa yang paling sering dipanjatkan oleh Nabi shallallahu \ alaihi wa sallam sepanjang hidupnya.</string>
+
+    <!-- Guidance Director of Hearts -->
+    <string name="dua_guidance_director_of_hearts_title">Mengarahkan Hati kepada Ketaatan Ilahi</string>
+    <string name="dua_guidance_director_of_hearts_trans">Ya Allah, Pengarah hati-hati, arahkanlah hati-hati kami kepada ketaatan-Mu.</string>
+    <string name="dua_guidance_director_of_hearts_benefit">Nabi shallallahu \ alaihi wa sallam menjelaskan bahwa semua hati berada di antara dua jari Allah Yang Maha Pemurah, Dia membolak-balikkannya sesuai kehendak-Nya.</string>
+
+    <!-- Guidance Straight Path -->
+    <string name="dua_guidance_straight_path_title">Doa untuk Istiqamah dan Kejujuran</string>
+    <string name="dua_guidance_straight_path_trans">Ya Allah, bimbinglah aku dan luruskanlah aku.</string>
+    <string name="dua_guidance_straight_path_benefit">Diajarkan Nabi shallallahu \ alaihi wa sallam kepada Ali ibn Abi Thalib, yang berkata: \ Ucapkanlah: Ya Allah, bimbinglah aku dan luruskanlah aku; dan melalui hidayah ingatlah mengikuti jalan yang benar, dan melalui kelurusan ingatlah kelurusan sebuah anak panah.\ </string>
+
+
+    <!-- Allah's 99 Names - Meanings and Explanations -->
+    <string name="name_meaning_1">Yang Maha Pengasih</string>
+    <string name="name_exp_1">Yang memiliki rahmat yang melimpah bagi seluruh makhluk di dunia ini.</string>
+    <string name="name_meaning_2">Yang Maha Penyayang</string>
+    <string name="name_exp_2">Yang menganugerahkan rahmat yang berlimpah dan berkelanjutan kepada orang-orang beriman.</string>
+    <string name="name_meaning_3">Yang Maha Raja</string>
+    <string name="name_exp_3">Pemilik Kedaulatan dan Penguasa Mutlak atas seluruh ciptaan dan kekuasaan.</string>
+    <string name="name_meaning_4">Yang Maha Suci</string>
+    <string name="name_exp_4">Yang Maha Suci yang sepenuhnya terbebas dari segala kekurangan dan cacat.</string>
+    <string name="name_meaning_5">Yang Maha Memberi Kesejahteraan</string>
+    <string name="name_exp_5">Pemberi kedamaian dan keselamatan yang terbebas dari segala kecacatan.</string>
+    <string name="name_meaning_6">Yang Maha Memelihara Keamanan</string>
+    <string name="name_exp_6">Pemberi jaminan keamanan yang menepati semua janji kepada orang-orang beriman.</string>
+    <string name="name_meaning_7">Yang Maha Memelihara</string>
+    <string name="name_exp_7">Pengawas dan Pelindung yang menyaksikan serta memelihara segala sesuatu.</string>
+    <string name="name_meaning_8">Yang Maha Perkasa</string>
+    <string name="name_exp_8">Yang tak terkalahkan, yang keperkasaan dan kekuatan-Nya tidak dapat diatasi.</string>
+    <string name="name_meaning_9">Yang Maha Memaksa</string>
+    <string name="name_exp_9">Yang memperbaiki segala yang rusak dan melaksanakan kehendak-Nya yang mutlak.</string>
+    <string name="name_meaning_10">Yang Memiliki Kebesaran</string>
+    <string name="name_exp_10">Yang sungguh-sungguh Maha Agung dan Maha Tinggi di atas seluruh ciptaan.</string>
+    <string name="name_meaning_11">Yang Maha Pencipta</string>
+    <string name="name_exp_11">Yang membawa segala sesuatu dari ketiadaan ke dalam wujud.</string>
+    <string name="name_meaning_12">Yang Maha Mengadakan</string>
+    <string name="name_exp_12">Pencipta yang menciptakan dengan proporsi sempurna tanpa model sebelumnya.</string>
+    <string name="name_meaning_13">Yang Maha Membentuk Rupa</string>
+    <string name="name_exp_13">Sang Perancang yang memberikan bentuk dan keindahan tersendiri bagi setiap entitas yang diciptakan.</string>
+    <string name="name_meaning_14">Yang Maha Pengampun</string>
+    <string name="name_exp_14">Yang senantiasa mengampuni dosa dan menutupi kekurangan.</string>
+    <string name="name_meaning_15">Yang Maha Menaklukkan</string>
+    <string name="name_exp_15">Sang Penguasa yang memiliki dominasi penuh atas seluruh ciptaan.</string>
+    <string name="name_meaning_16">Yang Maha Pemberi</string>
+    <string name="name_exp_16">Pemberi yang terus-menerus menganugerahkan karunia tanpa mengharapkan imbalan apapun.</string>
+    <string name="name_meaning_17">Yang Maha Pemberi Rezeki</string>
+    <string name="name_exp_17">Yang menyediakan rezeki bagi pikiran, tubuh, dan jiwa.</string>
+    <string name="name_meaning_18">Yang Maha Pembuka</string>
+    <string name="name_exp_18">Pembuka pintu rahmat, kemenangan, dan ilmu pengetahuan.</string>
+    <string name="name_meaning_19">Yang Maha Mengetahui</string>
+    <string name="name_exp_19">Yang Maha Mengetahui segala sesuatu, ilmu-Nya meliputi yang tampak dan yang tersembunyi.</string>
+    <string name="name_meaning_20">Yang Maha Menyempitkan</string>
+    <string name="name_exp_20">Yang membatasi rezeki sesuai dengan hikmah ilahi.</string>
+    <string name="name_meaning_21">Yang Maha Melapangkan</string>
+    <string name="name_exp_21">Yang meluaskan dan melapangkan hati serta rezeki dengan penuh kemurahan.</string>
+    <string name="name_meaning_22">Yang Maha Merendahkan</string>
+    <string name="name_exp_22">Yang merendahkan orang-orang zalim dan menghinakan siapa pun yang dikehendaki-Nya.</string>
+    <string name="name_meaning_23">Yang Maha Meninggikan</string>
+    <string name="name_exp_23">Yang mengangkat derajat orang-orang beriman dalam kemuliaan, keimanan, dan kedudukan.</string>
+    <string name="name_meaning_24">Yang Maha Memuliakan</string>
+    <string name="name_exp_24">Pemberi kehormatan dan kemuliaan bagi mereka yang mengikuti kebenaran.</string>
+    <string name="name_meaning_25">Yang Maha Menghinakan</string>
+    <string name="name_exp_25">Yang mendatangkan kehinaan kepada kesombongan dan pelanggaran.</string>
+    <string name="name_meaning_26">Yang Maha Mendengar</string>
+    <string name="name_exp_26">Yang mendengar setiap suara, doa, dan bisikan hati.</string>
+    <string name="name_meaning_27">Yang Maha Melihat</string>
+    <string name="name_exp_27">Yang mengetahui setiap gerakan tersembunyi dan perbuatan rahasia.</string>
+    <string name="name_meaning_28">Yang Maha Adil dalam Memutuskan</string>
+    <string name="name_exp_28">Hakim Tertinggi yang ketetapan-Nya tidak dapat dibatalkan.</string>
+    <string name="name_meaning_29">Yang Maha Adil</string>
+    <string name="name_exp_29">Perwujudan keadilan mutlak yang tidak menzalimi siapapun.</string>
+    <string name="name_meaning_30">Yang Maha Halus lagi Maha Lembut</string>
+    <string name="name_exp_30">Yang Maha Mengetahui kedalaman yang halus dan menganugerahkan kelembutan dengan cara yang tak tampak.</string>
+    <string name="name_meaning_31">Yang Maha Waspada</string>
+    <string name="name_exp_31">Yang mengetahui hakikat batin dan rahasia segala sesuatu.</string>
+    <string name="name_meaning_32">Yang Maha Penyantun</string>
+    <string name="name_exp_32">Yang tidak tergesa-gesa dalam menghukum dan memberikan waktu untuk bertaubat.</string>
+    <string name="name_meaning_33">Yang Maha Agung</string>
+    <string name="name_exp_33">Yang Maha Tinggi keagungan-Nya melampaui pemahaman manusia.</string>
+    <string name="name_meaning_34">Yang Maha Pengampun</string>
+    <string name="name_exp_34">Yang pengampunan-Nya meliputi dosa-dosa terbesar orang-orang beriman.</string>
+    <string name="name_meaning_35">Yang Maha Mensyukuri</string>
+    <string name="name_exp_35">Yang membalas dengan melimpah bahkan amal kebaikan yang paling kecil sekalipun.</string>
+    <string name="name_meaning_36">Yang Maha Tinggi</string>
+    <string name="name_exp_36">Yang Maha Luhur di atas seluruh ciptaan dalam pangkat, kekuasaan, dan kedudukan.</string>
+    <string name="name_meaning_37">Yang Maha Besar</string>
+    <string name="name_exp_37">Yang Maha Besar secara tak terbatas, keagungan-Nya melampaui semua bayangan.</string>
+    <string name="name_meaning_38">Yang Maha Memelihara</string>
+    <string name="name_exp_38">Sang Penjaga yang melindungi alam semesta dan mencatat semua perbuatan.</string>
+    <string name="name_meaning_39">Yang Maha Pemberi Kecukupan</string>
+    <string name="name_exp_39">Yang menyediakan makanan dan kekuatan bagi seluruh kehidupan.</string>
+    <string name="name_meaning_40">Yang Maha Mencukupi</string>
+    <string name="name_exp_40">Yang mencukupi semua yang bertawakal kepada-Nya dan memperhitungkan segalanya.</string>
+    <string name="name_meaning_41">Yang Maha Luhur</string>
+    <string name="name_exp_41">Yang Maha Mulia, memiliki keagungan, keluhuran, dan kesempurnaan yang gemilang.</string>
+    <string name="name_meaning_42">Yang Maha Dermawan</string>
+    <string name="name_exp_42">Yang Maha Murah hati, menganugerahkan berkah yang tak terbatas tanpa diminta.</string>
+    <string name="name_meaning_43">Yang Maha Mengawasi</string>
+    <string name="name_exp_43">Penjaga Yang Maha Mengamati, tidak ada sesuatupun di langit maupun di bumi yang tersembunyi dari-Nya.</string>
+    <string name="name_meaning_44">Yang Maha Mengabulkan</string>
+    <string name="name_exp_44">Yang mendengar dan mengabulkan permohonan dan doa orang-orang yang membutuhkan.</string>
+    <string name="name_meaning_45">Yang Maha Luas</string>
+    <string name="name_exp_45">Yang Maha Tak Terbatas, rahmat, ilmu, dan kekuasaan-Nya tidak memiliki batas.</string>
+    <string name="name_meaning_46">Yang Maha Bijaksana</string>
+    <string name="name_exp_46">Yang memiliki hikmah tertinggi dalam setiap ketetapan dan ciptaan.</string>
+    <string name="name_meaning_47">Yang Maha Mencintai</string>
+    <string name="name_exp_47">Yang Maha Penyayang yang mencintai orang-orang saleh dan layak menerima segala pengabdian.</string>
+    <string name="name_meaning_48">Yang Maha Mulia</string>
+    <string name="name_exp_48">Yang Maha Terhormat, zat dan perbuatan-Nya penuh dengan kemuliaan dan keagungan.</string>
+    <string name="name_meaning_49">Yang Maha Membangkitkan</string>
+    <string name="name_exp_49">Yang membangkitkan orang-orang mati pada Hari Kebangkitan.</string>
+    <string name="name_meaning_50">Yang Maha Menyaksikan</string>
+    <string name="name_exp_50">Saksi Utama yang mengamati semua kejadian dan perbuatan manusia.</string>
+    <string name="name_meaning_51">Yang Maha Benar</string>
+    <string name="name_exp_51">Realitas Mutlak yang keberadaan-Nya tidak dapat disangkal, kekal, dan tidak berubah.</string>
+    <string name="name_meaning_52">Yang Maha Pemelihara</string>
+    <string name="name_exp_52">Penjaga Yang Maha Dapat Dipercaya, tempat seluruh ciptaan meletakkan kepercayaan sepenuhnya.</string>
+    <string name="name_meaning_53">Yang Maha Kuat</string>
+    <string name="name_exp_53">Yang memiliki kekuatan yang tak habis-habisnya, tidak pernah lemah atau pudar.</string>
+    <string name="name_meaning_54">Yang Maha Kokoh</string>
+    <string name="name_exp_54">Yang Maha Teguh, kekuasaan-Nya tak terkalahkan dan sepenuhnya tidak tergoyahkan.</string>
+    <string name="name_meaning_55">Yang Maha Melindungi</string>
+    <string name="name_exp_55">Sekutu Yang Maha Mendukung yang menjaga, menolong, dan membimbing orang-orang beriman.</string>
+    <string name="name_meaning_56">Yang Maha Terpuji</string>
+    <string name="name_exp_56">Yang layak menerima segala pengagungan, rasa syukur, dan pujian dari setiap makhluk.</string>
+    <string name="name_meaning_57">Yang Maha Menghitung</string>
+    <string name="name_exp_57">Yang Maha Mengetahui, menghitung dan mencatat setiap detail dan perbuatan yang ada.</string>
+    <string name="name_meaning_58">Yang Maha Memulai Penciptaan</string>
+    <string name="name_exp_58">Sang Pemrakarsa yang menciptakan alam semesta dari ketiadaan tanpa preseden.</string>
+    <string name="name_meaning_59">Yang Maha Mengembalikan</string>
+    <string name="name_exp_59">Yang mengembalikan seluruh ciptaan kepada kehidupan setelah kematiannya.</string>
+    <string name="name_meaning_60">Yang Maha Menghidupkan</string>
+    <string name="name_exp_60">Sang Pencipta yang menganugerahkan kehidupan, kesadaran, dan ruh kepada makhluk.</string>
+    <string name="name_meaning_61">Yang Maha Mematikan</string>
+    <string name="name_exp_61">Sang Pencipta kematian yang menentukan akhir yang telah ditetapkan bagi setiap jiwa yang hidup.</string>
+    <string name="name_meaning_62">Yang Maha Hidup</string>
+    <string name="name_exp_62">Yang Hidup Kekal yang tidak memerlukan istirahat dan tidak akan pernah binasa.</string>
+    <string name="name_meaning_63">Yang Maha Berdiri Sendiri</string>
+    <string name="name_exp_63">Yang Maha Memelihara yang mempertahankan dan menjaga keberadaan segala sesuatu.</string>
+    <string name="name_meaning_64">Yang Maha Mendapati</string>
+    <string name="name_exp_64">Yang dengan mudah mewujudkan dan memiliki apapun yang dikehendaki-Nya.</string>
+    <string name="name_meaning_65">Yang Maha Mulia</string>
+    <string name="name_exp_65">Yang Maha Luhur dan Mulia, kedermawanan dan kemuliaannya tidak terbatas.</string>
+    <string name="name_meaning_66">Yang Maha Esa</string>
+    <string name="name_exp_66">Yang Maha Unik, tidak memiliki sekutu, tandingan, atau mitra dalam sifat-sifat-Nya.</string>
+    <string name="name_meaning_67">Yang Maha Tunggal</string>
+    <string name="name_exp_67">Realitas Tunggal yang tak terbagi tanpa bagian, permulaan, atau akhir.</string>
+    <string name="name_meaning_68">Yang Menjadi Tempat Bergantung</string>
+    <string name="name_exp_68">Yang Maha Mencukupi diri-Nya sendiri, tempat seluruh ciptaan bergantung untuk setiap kebutuhan mereka.</string>
+    <string name="name_meaning_69">Yang Maha Berkuasa</string>
+    <string name="name_exp_69">Yang Maha Kuasa yang memiliki kemampuan untuk melaksanakan apapun sesuai kehendak-Nya.</string>
+    <string name="name_meaning_70">Yang Maha Menentukan</string>
+    <string name="name_exp_70">Yang Maha Kuasa, otoritas dan kekuasaan tertinggi-Nya mengatur setiap ketetapan.</string>
+    <string name="name_meaning_71">Yang Maha Mendahulukan</string>
+    <string name="name_exp_71">Yang memajukan apapun yang dikehendaki-Nya sesuai hikmah dan waktu ilahi.</string>
+    <string name="name_meaning_72">Yang Maha Mengakhirkan</string>
+    <string name="name_exp_72">Yang menangguhkan dan menahan apapun yang dikehendaki-Nya sesuai keadilan.</string>
+    <string name="name_meaning_73">Yang Maha Awal</string>
+    <string name="name_exp_73">Yang keberadaan-Nya mendahului seluruh ciptaan dan tidak memiliki permulaan.</string>
+    <string name="name_meaning_74">Yang Maha Akhir</string>
+    <string name="name_exp_74">Yang keberadaan-Nya berlanjut selamanya setelah seluruh ciptaan berakhir.</string>
+    <string name="name_meaning_75">Yang Maha Nyata</string>
+    <string name="name_exp_75">Yang Maha Nyata, tanda-tanda dan kekuasaan-Nya terlihat jelas di seluruh alam semesta.</string>
+    <string name="name_meaning_76">Yang Maha Tersembunyi</string>
+    <string name="name_exp_76">Yang Maha Gaib, tersembunyi dari penglihatan manusia namun mengetahui rahasia yang paling dalam.</string>
+    <string name="name_meaning_77">Yang Maha Mengatur</string>
+    <string name="name_exp_77">Penguasa Berdaulat yang mengelola dan mengarahkan keseluruhan ciptaan.</string>
+    <string name="name_meaning_78">Yang Maha Luhur</string>
+    <string name="name_exp_78">Yang Maha Tinggi, terangkat jauh di atas segala imajinasi manusia dan segala kekurangan.</string>
+    <string name="name_meaning_79">Yang Maha Dermawan</string>
+    <string name="name_exp_79">Yang Maha Berbuat Baik, kebaikan dan kelembutan-Nya yang berlimpah mencakup segalanya.</string>
+    <string name="name_meaning_80">Yang Maha Penerima Taubat</string>
+    <string name="name_exp_80">Yang senantiasa menerima pertobatan tulus dari hamba-hamba yang kembali.</string>
+    <string name="name_meaning_81">Yang Maha Pembalas</string>
+    <string name="name_exp_81">Yang membalas dengan adil para tiran dan penindas yang tidak bertaubat.</string>
+    <string name="name_meaning_82">Yang Maha Pemaaf</string>
+    <string name="name_exp_82">Yang menghapus dosa dan sepenuhnya melenyapkan kesalahan serta menghilangkan rasa bersalah.</string>
+    <string name="name_meaning_83">Yang Maha Lembut</string>
+    <string name="name_exp_83">Yang Maha Penyayang, kasih sayang dan belas kasih-Nya menghibur hati yang sedang berjuang.</string>
+    <string name="name_meaning_84">Pemilik Kerajaan</string>
+    <string name="name_exp_84">Pemilik Abadi atas segala kedaulatan, kerajaan, dan kekuasaan.</string>
+    <string name="name_meaning_85">Yang Memiliki Keagungan dan Kemuliaan</string>
+    <string name="name_exp_85">Yang memiliki kewibawaan yang agung, penghormatan tertinggi, dan kehormatan yang murah hati.</string>
+    <string name="name_meaning_86">Yang Maha Adil</string>
+    <string name="name_exp_86">Hakim Yang Tidak Memihak yang menegakkan kesetaraan dan keseimbangan sempurna.</string>
+    <string name="name_meaning_87">Yang Maha Mengumpulkan</string>
+    <string name="name_exp_87">Yang mengumpulkan seluruh umat manusia bersama-sama pada Hari Kiamat.</string>
+    <string name="name_meaning_88">Yang Maha Kaya</string>
+    <string name="name_exp_88">Yang Maha Kaya yang tidak membutuhkan apapun sementara semua yang ada di langit dan bumi membutuhkan-Nya.</string>
+    <string name="name_meaning_89">Yang Maha Memberi Kekayaan</string>
+    <string name="name_exp_89">Yang menganugerahkan kekayaan, ketenangan, dan kepuasan kepada siapa yang dikehendaki-Nya.</string>
+    <string name="name_meaning_90">Yang Maha Mencegah Mudharat</string>
+    <string name="name_exp_90">Yang Maha Melindungi dari bahaya dan menahan dengan hikmah ilahi.</string>
+    <string name="name_meaning_91">Yang Maha Mendatangkan Mudharat</string>
+    <string name="name_exp_91">Yang hikmah-Nya mengizinkan kesulitan dan cobaan untuk menyucikan orang-orang beriman.</string>
+    <string name="name_meaning_92">Yang Maha Mendatangkan Manfaat</string>
+    <string name="name_exp_92">Sang Pencipta segala kebaikan, manfaat, dan berkah yang ada.</string>
+    <string name="name_meaning_93">Yang Maha Bercahaya</string>
+    <string name="name_exp_93">Yang menerangi alam semesta dan Sang Pemberi petunjuk yang membawa cahaya ke dalam hati.</string>
+    <string name="name_meaning_94">Yang Maha Pemberi Petunjuk</string>
+    <string name="name_exp_94">Pemberi hidayah yang mengarahkan pencari ke jalan kebenaran.</string>
+    <string name="name_meaning_95">Yang Maha Pencipta yang Tiada Bandingnya</string>
+    <string name="name_exp_95">Sang Pencipta karya-karya menakjubkan yang belum pernah ada sebelumnya dan keselarasan universal.</string>
+    <string name="name_meaning_96">Yang Maha Kekal</string>
+    <string name="name_exp_96">Yang Abadi, keberadaan-Nya bertahan selamanya setelah seluruh ciptaan binasa.</string>
+    <string name="name_meaning_97">Yang Maha Mewarisi</string>
+    <string name="name_exp_97">Pewaris Tertinggi yang kepada-Nya semua kerajaan kembali ketika kehidupan berakhir.</string>
+    <string name="name_meaning_98">Yang Maha Pemberi Petunjuk ke Jalan yang Benar</string>
+    <string name="name_exp_98">Pemberi petunjuk tertinggi yang mengarahkan semua urusan dengan hikmah yang tepat sasaran.</string>
+    <string name="name_meaning_99">Yang Maha Sabar</string>
+    <string name="name_exp_99">Yang Maha Kekal, tidak tergesa-gesa dan bertindak dengan kesabaran ilahi yang sempurna.</string>
+
+    <string name="_100_ads_free_prayer_times_qibla_amp_tasbeeh">Waktu shalat, Kiblat, dan Tasbih 100% bebas iklan</string>
+    <string name="upgrade">Tingkatkan</string>
+    <string name="warship">Ibadah</string>
+    <string name="without_distractions">Tanpa Gangguan</string>
+    <string name="enjoy_a_peaceful_100_ads_free_experience">Nikmati pengalaman yang tenang, 100% bebas iklan</string>
+    <string name="smoother_amp_faster"><![CDATA[Lebih Lancar &amp; Cepat]]></string>
+
 
 </resources>

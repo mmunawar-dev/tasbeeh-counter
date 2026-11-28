@@ -43,7 +43,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
                 android:fontFamily="@font/montserrat_family"
-                android:text="Used in: Pakistan, Bangladesh, India, Afghanistan"
+                android:text="@string/karachi_method_desc"
                 android:textColor="@color/text_secondary"
                 android:textSize="11sp" />
         </LinearLayout>
