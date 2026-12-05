@@ -100,6 +100,54 @@ class InlineSlots internal constructor(private val kit: AdKitCore) {
         return binding
     }
 
+    /**
+     * Detaches [slot] and destroys any loaded or cached ad associated with it (even when its placement uses
+     * [ReloadPolicy.ReuseShownAd]).
+     */
+    fun destroy(slot: AdSlotView) {
+        val b = slot.binding
+        if (b != null) {
+            destroy(b)
+            return
+        }
+        val key = slot.lastEntryKey
+        slot.lastEntryKey = null
+        slot.collapse()
+        if (key != null) {
+            entries[key]?.let { entry ->
+                if (entry.bindings.isEmpty()) {
+                    clearEntry(entry)
+                    entry.emit(SlotState.Idle)
+                }
+            }
+        }
+    }
+
+    /**
+     * Detaches every slot bound to [placement] (and [instance]) and destroys its cached ads.
+     */
+    fun destroy(placement: AdPlacement.Inline, instance: String = "") {
+        val entry = entries[keyOf(placement, instance)] ?: return
+        entry.bindings.toList().forEach {
+            it.slot.lastEntryKey = null
+            it.end(changingConfigurations = false)
+            it.slot.collapse()
+        }
+        clearEntry(entry)
+        entry.emit(SlotState.Idle)
+    }
+
+    internal fun destroy(binding: SlotBinding) {
+        val entry = binding.entry
+        binding.slot.lastEntryKey = null
+        binding.end(changingConfigurations = false)
+        if (entry.bindings.isEmpty()) {
+            clearEntry(entry)
+            entry.emit(SlotState.Idle)
+        }
+        binding.slot.collapse()
+    }
+
     // ---- internals (main thread) ----
 
     /** Ad-free now: every cached ad is destroyed and every slot collapses. */
@@ -438,4 +486,7 @@ interface SlotHandle {
 
     /** Ends the binding early (it ends by itself with the owner). */
     fun detach()
+
+    /** Ends the binding and destroys any loaded or cached ad for this slot. */
+    fun destroy()
 }

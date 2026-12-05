@@ -34,7 +34,7 @@
 
     <!-- ── Qibla direction banner ─────────────────────────────────────── -->
     <entry><key>qibla_direction_banner_banner_id</key><value>ca-app-pub-9241582313367481/1493499234</value></entry>
-    <entry><key>qibla_direction_banner_format</key><value>3</value></entry>
+    <entry><key>qibla_direction_banner_format</key><value>5</value></entry>
     <entry><key>qibla_direction_banner_ad_type</key><value>1</value></entry>
 
     <!-- ── Dua banner ─────────────────────────────────────────────────── -->

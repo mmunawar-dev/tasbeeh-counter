@@ -8,6 +8,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import com.example.R
+import com.example.analytics.AppAnalytics
 import com.example.databinding.ActivityPremiumBinding
 import com.example.model.PremiumPlan
 
@@ -47,16 +48,19 @@ class PremiumActivity : AppCompatActivity() {
 
     // Monthly Plan card (mapped to card_plan_weekly ID for binding compatibility)
     binding.cardMonthly.setOnClickListener {
+      AppAnalytics.logClick(this, "monthly_plan")
       updatePlanSelection(PremiumPlan.WEEKLY)
     }
 
     // Lifetime Plan card (mapped to card_plan_yearly ID for binding compatibility)
     binding.cardPlanYearly.setOnClickListener {
+      AppAnalytics.logClick(this, "lifetime_plan")
       updatePlanSelection(PremiumPlan.LIFETIME)
     }
 
     // Continue CTA
     binding.btnPremiumContinue.setOnClickListener {
+      AppAnalytics.logClick(this, "premium_continue")
       val planName = selectedPlan.getTitle(this)
       Toast.makeText(
         this,
@@ -82,6 +86,11 @@ class PremiumActivity : AppCompatActivity() {
         Toast.LENGTH_SHORT
       ).show()
     }
+  }
+
+  override fun onResume() {
+    super.onResume()
+    AppAnalytics.logScreenResume(this, "premium")
   }
 
   private fun updatePlanSelection(plan: PremiumPlan) {

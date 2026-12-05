@@ -17,6 +17,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
+import com.example.analytics.AppAnalytics
 import com.example.databinding.ActivityMainBinding
 import com.example.model.Screen
 import com.example.model.ThemeMode
@@ -65,6 +66,11 @@ class MainActivity : AppCompatActivity() {
     com.example.service.PrayerNotificationManager.createNotificationChannels(this)
     com.example.service.PrayerNotificationScheduler.schedulePeriodicSync(this)
     com.example.service.PrayerNotificationScheduler.scheduleAll(this)
+  }
+
+  override fun onResume() {
+    super.onResume()
+    AppAnalytics.logScreenResume(this, "main")
   }
 
   private fun checkNotificationPermission() {

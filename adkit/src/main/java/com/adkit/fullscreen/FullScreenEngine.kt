@@ -210,7 +210,7 @@ internal class FullScreenEngine<A : Ad>(private val kit: AdKitCore, private val 
         unitId: String,
         timeoutMs: Long,
         loadingDialog: LoadingDialog,
-        onReward: ((RewardItem) -> Unit)?,
+        onReward: ((RewardItem) -> Unit)?, isShown:(()->Unit)?=null,
         afterDismiss: (() -> Unit)?,
         onDone: (Boolean) -> Unit,
     ) {
@@ -264,6 +264,7 @@ internal class FullScreenEngine<A : Ad>(private val kit: AdKitCore, private val 
                     done(false)
                     return@launch
                 }
+                isShown?.invoke()
                 handedToAd = true
                 show(activity, placement, ad, screen, onReward, afterDismiss, done)
             } finally {

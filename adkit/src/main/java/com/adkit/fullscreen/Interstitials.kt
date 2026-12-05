@@ -58,11 +58,11 @@ class Interstitials internal constructor(private val kit: AdKitCore) {
      * [onContinue] runs exactly once: at once when no ad shows (`false`), or after the ad is closed (`true`), so open
      * the next screen there. It doesn't run if [activity] is destroyed first.
      */
-    fun showOnAction(activity: Activity, placement: AdPlacement.Interstitial, onContinue: (wasShown: Boolean) -> Unit) {
+    fun showOnAction(activity: Activity, placement: AdPlacement.Interstitial,isShowing: () -> Unit, onContinue: (wasShown: Boolean) -> Unit) {
         val unitId = unitIdOrNull(placement) ?: return onContinue(false)
         if (!passIntervalGate(placement)) return onContinue(false)
 
-        launchShow(activity, placement, unitId) { shown ->
+        launchShow(activity, placement, unitId,{isShowing.invoke()}) { shown ->
             // Only a shown ad resets the gate: after a failure the next click tries again
             if (shown) skippedClicks[placement.key] = 0
             onContinue(shown)
@@ -73,9 +73,9 @@ class Interstitials internal constructor(private val kit: AdKitCore) {
      * Shows an interstitial now, without the interval gate (e.g. a splash interstitial). Same flags, consent,
      * timeout and background rules as [showOnAction]. A shown ad still starts the time interval.
      */
-    fun show(activity: Activity, placement: AdPlacement.Interstitial, onContinue: (wasShown: Boolean) -> Unit) {
+    fun show(activity: Activity, placement: AdPlacement.Interstitial,isShowing: () -> Unit, onContinue: (wasShown: Boolean) -> Unit) {
         val unitId = unitIdOrNull(placement) ?: return onContinue(false)
-        launchShow(activity, placement, unitId, onContinue)
+        launchShow(activity, placement, unitId,{isShowing.invoke()}, onContinue)
     }
 
     /**
@@ -154,7 +154,7 @@ class Interstitials internal constructor(private val kit: AdKitCore) {
     private fun launchShow(
         activity: Activity,
         placement: AdPlacement.Interstitial,
-        unitId: String,
+        unitId: String,isShowing :(()->Unit),
         onContinue: (Boolean) -> Unit,
     ) {
         engine.loadAndShow(
@@ -163,7 +163,7 @@ class Interstitials internal constructor(private val kit: AdKitCore) {
             unitId = unitId,
             timeoutMs = kit.config.loadTimeoutMs,
             loadingDialog = placement.loadingDialog,
-            onReward = null,
+            onReward = null,isShown = isShowing,
             afterDismiss = {
                 // The time interval starts when the ad is dismissed. Keep this: without it lastClosedAtMs stays 0
                 // and InterstitialInterval.Time lets every click through.

@@ -31,10 +31,10 @@ object Placements {
     val prayerTimesBanner = AdPlacement.Inline("prayer_times_banner")
 
     /** Qibla direction screen – collapsible banner at the bottom */
-    val qiblaDirectionBanner = AdPlacement.Inline("qibla_direction_banner")
+    val qiblaDirectionBanner = AdPlacement.Inline("qibla_direction_banner", reload = ReloadPolicy.ReuseShownAd)
 
     /** Dua screen – inline fixed banner after 2 items */
-    val duaBanner = AdPlacement.Inline("dua_banner")
+    val duaBanner = AdPlacement.Inline("dua_banner", reload = ReloadPolicy.ReuseShownAd)
 
     /** Dashboard – medium native before "Daily Worship Utilities" */
     val dashboardNative = AdPlacement.Inline("dashboard_native")
@@ -57,7 +57,7 @@ object Placements {
     /** Main/home screen – shown on feature-button clicks */
     val mainInter = AdPlacement.Interstitial(
         key = "main_inter",
-        interval = InterstitialInterval.Clicks(3),
+        interval = InterstitialInterval.Clicks(3), loadingDialog = LoadingDialog.ALWAYS
     )
 
     // ── App Open ──────────────────────────────────────────────────────────────

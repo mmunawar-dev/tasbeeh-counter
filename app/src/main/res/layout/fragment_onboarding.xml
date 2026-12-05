@@ -19,7 +19,7 @@
         android:layout_height="wrap_content"
         android:layout_above="@id/ad_slot_onboarding"
         android:paddingHorizontal="24dp"
-        android:paddingVertical="16dp">
+        android:paddingVertical="@dimen/_6sdp">
 
         <!-- Page Indicator Dots Container -->
         <LinearLayout

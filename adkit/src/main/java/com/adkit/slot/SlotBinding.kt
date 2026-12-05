@@ -88,6 +88,7 @@ internal class SlotBinding(
     fun start() {
         slot.binding?.end(changingConfigurations = false)
         slot.binding = this
+        slot.lastEntryKey = entry.key
         entry.bindings += this
         // Flags and the network are read synchronously: ad-free users, switched-off placements and offline slots
         // with nothing cached never see a shimmer
@@ -121,6 +122,8 @@ internal class SlotBinding(
     override fun reload() = request(InlineSlots.Mode.RELOAD)
 
     override fun detach() = end(changingConfigurations = false)
+
+    override fun destroy() = slots.destroy(this)
 
     /** The ad is being destroyed or parked: take it out of this slot first. */
     fun releaseIfShowing(ad: InlineAd) {
@@ -215,7 +218,7 @@ internal class SlotBinding(
         }
     }
 
-    private fun end(changingConfigurations: Boolean) {
+    internal fun end(changingConfigurations: Boolean) {
         if (ended) return
         ended = true
         owner.lifecycle.removeObserver(lifecycleObserver)

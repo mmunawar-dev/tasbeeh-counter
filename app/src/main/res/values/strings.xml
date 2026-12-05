@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Prayer Times &amp; Tasbeeh</string>
+    <string name="app_name">Prayer Times &amp; \nTasbeeh</string>
     <string name="sakinah_plus">Sakinah Plus</string>
 
     <!-- General / Navigation -->
@@ -324,7 +324,7 @@
     <!-- Onboarding Screen Localized Strings -->
     <string name="onboarding_title_1_tag">ACCURATE &amp; LOCALIZED</string>
     <string name="onboarding_title_1">Know Prayer Times</string>
-    <string name="onboarding_desc_1">Accurate daily prayer timetable calculated precisely for your location, sun position, and fiqh preferences.</string>
+    <string name="onboarding_desc_1">Daily prayer times for your location and fiqh</string>
 
     <!-- Dua Category Localized Titles &amp; Descriptions -->
     <string name="dua_count_single">1 Dua</string>
@@ -419,11 +419,11 @@
     <string name="calc_dubai_region">UAE, Gulf Countries</string>
     <string name="notif_prayer_time_title">%1$s Prayer Time (%2$s)</string>
     <string name="notif_prayer_time_body">It is now time for %1$s prayer in %2$s.</string>
-    <string name="onboarding_title_2">Remember Allah / Tasbeeh</string>
-    <string name="onboarding_desc_2">Perform your daily dhikr with a digital Tasbeeh counter featuring authentic presets, bead tactile modes, and goal tracking.</string>
+    <string name="onboarding_title_2">Daily Dhikr &amp; Tasbeeh</string>
+    <string name="onboarding_desc_2">Trace your daily remembrance and goals effortlessly</string>
     <string name="onboarding_title_2_tag">DIGITAL TASBEEH &amp; DHIKR</string>
-    <string name="onboarding_title_3">Qibla &amp; Guidance</string>
-    <string name="onboarding_desc_3">Find the exact direction of the Holy Kaaba with a precise compass, plus authentic daily Duas and Islamic calendar.</string>
+    <string name="onboarding_title_3">Find Qibla</string>
+    <string name="onboarding_desc_3">Locate the kaaba quickly with a real-time compass</string>
     <string name="onboarding_title_3_tag">QIBLA COMPASS &amp; DUAS</string>
     <string name="continuing_with_plan_format">Continuing with %1$s...</string>
     <string name="terms_toast_message">Terms &amp; Conditions: Ad-free pure Islamic companion.</string>

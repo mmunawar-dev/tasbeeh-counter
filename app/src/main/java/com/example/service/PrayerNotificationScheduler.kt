@@ -26,11 +26,11 @@ object PrayerNotificationScheduler {
 
   fun scheduleAll(context: Context) {
     try {
-      val city = SakinahPreferences.getSavedCity(context)
-      val madhab = SakinahPreferences.getSavedMadhab(context)
-      val method = SakinahPreferences.getSavedCalculationMethod(context)
-      val adjustments = SakinahPreferences.getSavedManualAdjustments(context)
-      val modes = SakinahPreferences.getSavedNotificationModes(context)
+      val city = MyPreferences.getSavedCity(context)
+      val madhab = MyPreferences.getSavedMadhab(context)
+      val method = MyPreferences.getSavedCalculationMethod(context)
+      val adjustments = MyPreferences.getSavedManualAdjustments(context)
+      val modes = MyPreferences.getSavedNotificationModes(context)
 
       val alarmManager = context.getSystemService(Context.ALARM_SERVICE) as? AlarmManager
       val workManager = WorkManager.getInstance(context)
@@ -85,7 +85,7 @@ object PrayerNotificationScheduler {
           if (triggerMs <= nowMs - 30_000L) {
             continue
           }
-          if (SakinahPreferences.isNotificationDeliveredRecently(context, occurrenceId)) {
+          if (MyPreferences.isNotificationDeliveredRecently(context, occurrenceId)) {
             Log.d(TAG, "Occurrence $occurrenceId already delivered. Skipping scheduling.")
             continue
           }

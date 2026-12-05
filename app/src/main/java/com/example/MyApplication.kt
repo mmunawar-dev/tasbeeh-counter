@@ -1,16 +1,26 @@
 package com.example
 
 import android.app.Application
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import com.adkit.AdKit
 import com.adkit.AdKitConfig
 import com.adkit.analytics.FirebaseAdAnalytics
 import com.adkit.flags.FirebaseFlagSource
-import com.example.ads.Placements
+import com.example.service.MyPreferences
 
-class SakinahApp : Application() {
+class MyApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
+
+        // Apply saved language (defaults to English) before any Activity is created
+        // so the first launch doesn't inherit the device's system locale.
+        val savedLang = MyPreferences.getSavedLanguage(this)
+        val currentLocales = AppCompatDelegate.getApplicationLocales()
+        if (currentLocales.isEmpty || currentLocales.toLanguageTags() != savedLang.code) {
+            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(savedLang.code))
+        }
 
         // ── AdKit initialisation ──
         AdKit.init(
@@ -29,11 +39,11 @@ class SakinahApp : Application() {
         )
 
         // Show app open ad when the user returns to the foreground
-        AdKit.appOpen.enable(
-            Placements.splashAppOpen,
-            skipOn = setOf(
-                com.example.ui.activities.SplashActivity::class.java,
-            ),
-        )
+//        AdKit.appOpen.enable(
+//            Placements.splashAppOpen,
+//            skipOn = setOf(
+//                com.example.ui.activities.SplashActivity::class.java,
+//            ),
+//        )
     }
 }

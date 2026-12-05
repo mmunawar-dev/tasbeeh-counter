@@ -41,6 +41,8 @@ import kotlinx.coroutines.launch
 
 class TasbeehFragment : BaseFragment<FragmentTasbeehBinding>(FragmentTasbeehBinding::inflate) {
 
+  override val analyticsScreenName: String = "tasbeeh"
+
   private val viewModel: SakinahViewModel by activityViewModels()
 
   private val styleBindings = mutableMapOf<TasbeehStyle, ItemTasbeehStyleBinding>()

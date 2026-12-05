@@ -27,6 +27,7 @@ import java.util.Locale
 
 class CalendarFragment : BaseFragment<FragmentCalendarBinding>(FragmentCalendarBinding::inflate) {
 
+  override val analyticsScreenName: String = "calendar"
   private val viewModel: SakinahViewModel by activityViewModels()
 
   private var viewingYear: Int = 2026

@@ -146,14 +146,14 @@ object PrayerNotificationManager {
 
     // Thread-safe and persistent deduplication safeguard
     synchronized(this) {
-      if (SakinahPreferences.isNotificationDeliveredRecently(context, dedupKey)) {
+      if (MyPreferences.isNotificationDeliveredRecently(context, dedupKey)) {
         Log.d(TAG, "Skipping duplicate notification for $dedupKey (already delivered)")
         return
       }
-      SakinahPreferences.recordNotificationDelivered(context, dedupKey)
+      MyPreferences.recordNotificationDelivered(context, dedupKey)
     }
 
-    val modes = SakinahPreferences.getSavedNotificationModes(context)
+    val modes = MyPreferences.getSavedNotificationModes(context)
     val mode = modes[prayerType] ?: PrayerNotificationMode.SOUND
 
     if (mode == PrayerNotificationMode.OFF) {
@@ -165,7 +165,7 @@ object PrayerNotificationManager {
       ?: return
     val notifId = NOTIFICATION_ID_BASE + prayerType.ordinal
 
-    val city = SakinahPreferences.getSavedCity(context)
+    val city = MyPreferences.getSavedCity(context)
     val prayerName = prayerType.getName(context)
     val title = context.getString(R.string.notif_prayer_time_title, prayerName, prayerType.arabicName)
     val message = context.getString(R.string.notif_prayer_time_body, prayerName, city.name)

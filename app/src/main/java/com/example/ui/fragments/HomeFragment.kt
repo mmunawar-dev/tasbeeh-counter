@@ -18,6 +18,7 @@ import com.adkit.attach
 import com.example.R
 import com.example.ads.AdRemoteConfig
 import com.example.ads.Placements
+import com.example.analytics.AppAnalytics
 import com.example.calculation.HijriCalendarHelper
 import com.example.calculation.PrayerCalculator
 import com.example.databinding.FragmentHomeBinding
@@ -35,6 +36,7 @@ import java.util.Calendar
 
 class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::inflate) {
 
+    override val analyticsScreenName: String = "home"
     private val viewModel: SakinahViewModel by activityViewModels()
     private var currentActivePrayerType: PrayerType? = null
 
@@ -43,7 +45,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::infl
         applyShimmerEffect(binding.btnOpenPremium)
 //        applyShimmerEffectOnTime(binding.pillHeroCountdown)
         binding.adsFramelayout.attach(viewLifecycleOwner, Placements.dashboardBanner)
-        AdKit.interstitials.preload(Placements.mainInter)
+//        AdKit.interstitials.preload(Placements.mainInter)
         setupClickListeners()
         observeViewModel()
     }
@@ -158,6 +160,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::infl
 
     private fun setupClickListeners() {
         binding.layoutLocationSelector.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "home_location")
             findNavController().navigateWithSlide(R.id.citySelectFragment)
         }
 
@@ -173,39 +176,48 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::infl
 
 
         binding.btnOpenPremium.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "home_premium")
             startActivity(Intent(requireContext(), PremiumActivity::class.java))
         }
 
         binding.btnOpenAppSettings.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "home_setting")
             findNavController().navigateWithSlide(R.id.appSettingsFragment)
         }
 
         binding.btnHeroPrayerTimes.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "prayer_times")
             navigateWithMainInter(R.id.prayerSettingsFragment)
         }
 
 
         binding.cardUtilAllahNames.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "allah_names")
             navigateWithMainInter(R.id.allahNamesFragment)
         }
 
         binding.cardUtilTasbeeh.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "tasbeeh")
             navigateWithMainInter(R.id.tasbeehFragment)
         }
 
         binding.cardUtilQibla.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "qibla_direction")
             navigateWithMainInter(R.id.qiblaFragment)
         }
 
         binding.cardUtilDuas.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "daily_duas")
             navigateWithMainInter(R.id.duaCategoriesFragment)
         }
 
         binding.cardUtilLiveMakkah.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "live_makkah")
             navigateWithMainInter(R.id.liveMakkahFragment)
         }
 
         binding.cardUtilLiveMadinah.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "live_madinah")
             navigateWithMainInter(R.id.liveMadinahFragment)
         }
 
@@ -213,7 +225,7 @@ class HomeFragment : BaseFragment<FragmentHomeBinding>(FragmentHomeBinding::infl
 
     private fun navigateWithMainInter(destinationId: Int) {
         if (AdKit.config.flags.bool(AdRemoteConfig.IS_INTER_ENABLE, true)) {
-            AdKit.interstitials.showOnAction(requireActivity(), Placements.mainInter) {
+            AdKit.interstitials.showOnAction(requireActivity(), Placements.mainInter,{}) {
                 if (isAdded) findNavController().navigateWithSlide(destinationId)
             }
         } else {

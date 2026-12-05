@@ -25,7 +25,7 @@ class AppOpenAds internal constructor(private val kit: AdKitCore) {
     private var placement: AdPlacement.AppOpen? = null
     private var skipOn: Set<Class<out Activity>> = emptySet()
     private var skipNext = false
-
+    private var isAdShowing = false
     // Placements preloaded at least once, preloaded again after an offline spell
     private val preloaded = LinkedHashSet<AdPlacement.AppOpen>()
 
@@ -56,7 +56,7 @@ class AppOpenAds internal constructor(private val kit: AdKitCore) {
      * (true = shown and closed); move on to the next screen there. Call it after
      * [com.adkit.consent.ConsentGate.gatherOnLaunch] has answered.
      */
-    fun showOnSplash(activity: Activity, placement: AdPlacement.AppOpen, onDone: (wasShown: Boolean) -> Unit) {
+    fun showOnSplash(activity: Activity, placement: AdPlacement.AppOpen, isShowing:(()->Unit)?=null, onDone: (wasShown: Boolean) -> Unit) {
         val unitId = unitIdOrNull(placement) ?: return onDone(false)
         engine.loadAndShow(
             activity = activity,
@@ -64,7 +64,7 @@ class AppOpenAds internal constructor(private val kit: AdKitCore) {
             unitId = unitId,
             timeoutMs = kit.config.splashTimeoutMs,
             loadingDialog = LoadingDialog.NONE,
-            onReward = null,
+            onReward = null, isShown = isShowing,
             afterDismiss = { preload(placement) },
             onDone = onDone,
         )

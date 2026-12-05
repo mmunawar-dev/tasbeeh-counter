@@ -5,11 +5,13 @@ import android.os.Bundle
 import android.view.View
 import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
+import com.example.analytics.AppAnalytics
 import com.example.databinding.FragmentDuaDetailBinding
 import com.example.viewmodel.SakinahViewModel
 
 class DuaDetailFragment : BaseFragment<FragmentDuaDetailBinding>(FragmentDuaDetailBinding::inflate) {
 
+    override val analyticsScreenName: String = "dua_detail"
     private val viewModel: SakinahViewModel by activityViewModels()
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {

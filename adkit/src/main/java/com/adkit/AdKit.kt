@@ -92,6 +92,17 @@ object AdKit {
 
     /** Waits for the first Remote Config fetch (or the timeout). Use it on the splash before the first ad. */
     suspend fun awaitFlags(timeoutMs: Long = 3_000): Boolean = config.flags.awaitReady(timeoutMs)
+
+    /** Detaches [slot] and destroys any loaded or cached ad associated with it. */
+    @JvmStatic
+    fun destroy(slot: AdSlotView) = slot.destroy()
+
+    /** Detaches every slot bound to [placement] (and [instance]) and destroys its cached ads. */
+    @JvmStatic
+    @JvmOverloads
+    fun destroy(placement: AdPlacement.Inline, instance: String = "") {
+        if (isInitialized) slots.destroy(placement, instance)
+    }
 }
 
 /** Shortcut for [InlineSlots.attach]: `binding.slot.attach(viewLifecycleOwner, Placements.homeTop)`. */
@@ -104,8 +115,8 @@ fun AdSlotView.attach(
 
 /** Hooks for the app's own counters (e.g. session premium after N ads). Called on the main thread. */
 interface FullScreenListener {
-    fun onShown(placement: AdPlacement, activity: Activity) {}
-    fun onDismissed(placement: AdPlacement) {}
+    fun onShown(placement: AdPlacement, activity: Activity)
+    fun onDismissed(placement: AdPlacement)
 }
 
 /** Shared state of the module. Main thread for everything that isn't marked otherwise. */

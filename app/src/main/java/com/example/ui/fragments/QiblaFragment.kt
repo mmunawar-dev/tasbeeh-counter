@@ -9,6 +9,7 @@ import androidx.compose.ui.platform.ViewCompositionStrategy
 import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.doOnAttach
 import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
@@ -16,6 +17,7 @@ import androidx.navigation.fragment.findNavController
 import com.adkit.attach
 import com.example.R
 import com.example.ads.Placements
+import com.example.analytics.AppAnalytics
 import com.example.calculation.QiblaCalculator
 import com.example.databinding.FragmentQiblaBinding
 import com.example.databinding.ItemCompassStyleBinding
@@ -30,6 +32,7 @@ import kotlinx.coroutines.launch
 
 class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::inflate) {
 
+  override val analyticsScreenName: String = "qibla"
   private val viewModel: SakinahViewModel by activityViewModels()
 
   private val styleBindings = mutableMapOf<CompassStyle, ItemCompassStyleBinding>()
@@ -40,11 +43,29 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
     super.onViewCreated(view, savedInstanceState)
 
+    // Allow the collapsible banner to expand beyond the slot and fragment bounds
+    // by disabling clip on the ad slot and every ancestor ViewGroup once attached.
+    binding.adSlotQibla.apply {
+      clipChildren = false
+      clipToPadding = false
+    }
+    view.doOnAttach { attachedView ->
+      var v: View? = attachedView
+      while (v != null) {
+        (v as? ViewGroup)?.apply {
+          clipChildren = false
+          clipToPadding = false
+        }
+        v = v.parent as? View
+      }
+    }
+
     binding.adSlotQibla.attach(viewLifecycleOwner, Placements.qiblaDirectionBanner)
 
     binding.btnQiblaBack.setOnClickListener { findNavController().navigateUp() }
 
     val openCitySelect = View.OnClickListener {
+      AppAnalytics.logClick(requireContext(), "qibla_location")
       findNavController().navigateWithSlide(R.id.citySelectFragment)
     }
     binding.layoutLocation.setOnClickListener(openCitySelect)
@@ -157,10 +178,11 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
   }
 
   override fun onDestroyView() {
-    super.onDestroyView()
+    binding.adSlotQibla.destroy()
     styleBindings.clear()
     renderedStyle = null
     lastAligned = null
     lastRotateText = null
+    super.onDestroyView()
   }
 }

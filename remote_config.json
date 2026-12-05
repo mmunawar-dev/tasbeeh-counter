@@ -1,0 +1,225 @@
+{
+  "conditions": [],
+  "parameters": {
+    "admob_banner_id": {
+      "defaultValue": { "useInAppDefault": true },
+      "valueType": "STRING",
+      "description": "Shared fallback banner ad-unit id"
+    },
+    "admob_native_id": {
+      "defaultValue": { "useInAppDefault": true },
+      "valueType": "STRING",
+      "description": "Shared fallback native ad-unit id"
+    },
+    "admob_interstitial_id": {
+      "defaultValue": { "useInAppDefault": true },
+      "valueType": "STRING",
+      "description": "Shared fallback interstitial ad-unit id"
+    },
+    "admob_app_open_id": {
+      "defaultValue": { "useInAppDefault": true },
+      "valueType": "STRING",
+      "description": "Shared fallback app-open ad-unit id"
+    },
+    "onboarding_banner_banner_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/1695458020" },
+      "valueType": "STRING",
+      "description": "Onboarding screen - inline adaptive banner"
+    },
+    "onboarding_banner_format": {
+      "defaultValue": { "value": "3" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 3 = inline adaptive banner"
+    },
+    "onboarding_banner_ad_type": {
+      "defaultValue": { "value": "1" },
+      "valueType": "NUMBER",
+      "description": "1 = banner enabled from Firebase"
+    },
+    "language_banner_banner_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/1565651420" },
+      "valueType": "STRING",
+      "description": "Language select - inline adaptive banner"
+    },
+    "language_banner_format": {
+      "defaultValue": { "value": "3" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 3 = inline adaptive banner"
+    },
+    "language_banner_ad_type": {
+      "defaultValue": { "value": "1" },
+      "valueType": "NUMBER",
+      "description": "1 = banner enabled from Firebase"
+    },
+    "dashboard_banner_banner_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/7859597038" },
+      "valueType": "STRING",
+      "description": "Dashboard - inline adaptive banner before daily worship"
+    },
+    "dashboard_banner_format": {
+      "defaultValue": { "value": "3" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 3 = inline adaptive banner"
+    },
+    "dashboard_banner_ad_type": {
+      "defaultValue": { "value": "1" },
+      "valueType": "NUMBER",
+      "description": "1 = banner enabled from Firebase"
+    },
+    "prayer_times_banner_banner_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/8258218130" },
+      "valueType": "STRING",
+      "description": "Prayer times screen - inline adaptive banner at the bottom"
+    },
+    "prayer_times_banner_format": {
+      "defaultValue": { "value": "3" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 3 = inline adaptive banner"
+    },
+    "prayer_times_banner_ad_type": {
+      "defaultValue": { "value": "1" },
+      "valueType": "NUMBER",
+      "description": "1 = banner enabled from Firebase"
+    },
+    "qibla_direction_banner_banner_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/1493499234" },
+      "valueType": "STRING",
+      "description": "Qibla direction - collapsible banner at the bottom"
+    },
+    "qibla_direction_banner_format": {
+      "defaultValue": { "value": "5" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 5 = collapsible bottom banner (expands upward)"
+    },
+    "qibla_direction_banner_ad_type": {
+      "defaultValue": { "value": "1" },
+      "valueType": "NUMBER",
+      "description": "1 = banner enabled from Firebase"
+    },
+    "dua_banner_banner_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/6950994999" },
+      "valueType": "STRING",
+      "description": "Dua screen - inline banner after 2 items"
+    },
+    "dua_banner_format": {
+      "defaultValue": { "value": "3" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 3 = inline adaptive banner (2 = inline fixed)"
+    },
+    "dua_banner_ad_type": {
+      "defaultValue": { "value": "1" },
+      "valueType": "NUMBER",
+      "description": "1 = banner enabled from Firebase"
+    },
+    "dashboard_native_native_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/3345636952" },
+      "valueType": "STRING",
+      "description": "Dashboard - medium native before daily worship"
+    },
+    "dashboard_native_format": {
+      "defaultValue": { "value": "8" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 8 = native medium"
+    },
+    "dashboard_native_ad_type": {
+      "defaultValue": { "value": "2" },
+      "valueType": "NUMBER",
+      "description": "2 = native enabled from Firebase"
+    },
+    "splash_native_native_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/8330370326" },
+      "valueType": "STRING",
+      "description": "Splash screen - medium native at the top"
+    },
+    "splash_native_format": {
+      "defaultValue": { "value": "8" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 8 = native medium"
+    },
+    "splash_native_ad_type": {
+      "defaultValue": { "value": "2" },
+      "valueType": "NUMBER",
+      "description": "2 = native enabled from Firebase"
+    },
+    "onboarding_native_native_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/9034232850" },
+      "valueType": "STRING",
+      "description": "Onboarding screen - native at the bottom"
+    },
+    "onboarding_native_format": {
+      "defaultValue": { "value": "8" },
+      "valueType": "NUMBER",
+      "description": "AdFormat code: 8 = native medium"
+    },
+    "onboarding_native_ad_type": {
+      "defaultValue": { "value": "2" },
+      "valueType": "NUMBER",
+      "description": "2 = native enabled from Firebase"
+    },
+    "splash_inter_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/5121753057" },
+      "valueType": "STRING",
+      "description": "Splash interstitial ad-unit id"
+    },
+    "splash_inter_enabled": {
+      "defaultValue": { "value": "true" },
+      "valueType": "BOOLEAN",
+      "description": "Enable/disable splash interstitial"
+    },
+    "splash_inter_interval": {
+      "defaultValue": { "value": "0" },
+      "valueType": "NUMBER",
+      "description": "Splash interstitial interval (0 = every time)"
+    },
+    "main_inter_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/2996931406" },
+      "valueType": "STRING",
+      "description": "Main/home interstitial on feature-button clicks"
+    },
+    "main_inter_enabled": {
+      "defaultValue": { "value": "true" },
+      "valueType": "BOOLEAN",
+      "description": "Enable/disable main interstitial"
+    },
+    "main_inter_interval": {
+      "defaultValue": { "value": "3" },
+      "valueType": "NUMBER",
+      "description": "Main interstitial click counter (show ad every N clicks)"
+    },
+    "splash_app_open_id": {
+      "defaultValue": { "value": "ca-app-pub-9241582313367481/6791212898" },
+      "valueType": "STRING",
+      "description": "Splash app-open ad-unit id"
+    },
+    "splash_app_open_enabled": {
+      "defaultValue": { "value": "true" },
+      "valueType": "BOOLEAN",
+      "description": "Enable/disable splash app-open"
+    },
+    "splash_app_open_cooldown_seconds": {
+      "defaultValue": { "value": "30" },
+      "valueType": "NUMBER",
+      "description": "Cooldown (seconds) before another app-open can show"
+    },
+    "is_splash_inter": {
+      "defaultValue": { "value": "false" },
+      "valueType": "BOOLEAN",
+      "description": "false = app-open on splash; true = interstitial on splash"
+    },
+    "inter_click_counter": {
+      "defaultValue": { "value": "3" },
+      "valueType": "NUMBER",
+      "description": "Global: how many clicks before an interstitial shows"
+    },
+    "inter_time_interval": {
+      "defaultValue": { "value": "30" },
+      "valueType": "NUMBER",
+      "description": "Global: time interval (seconds) between interstitials"
+    },
+    "is_inter_enable": {
+      "defaultValue": { "value": "true" },
+      "valueType": "BOOLEAN",
+      "description": "Global master switch for interstitial ads"
+    }
+  }
+}

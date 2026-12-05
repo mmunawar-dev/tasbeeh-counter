@@ -19,7 +19,7 @@ import com.example.model.*
 import com.example.repository.AladhanPrayerRepository
 import com.example.service.AudioPlayerService
 import com.example.service.PrayerNotificationScheduler
-import com.example.service.SakinahPreferences
+import com.example.service.MyPreferences
 import com.example.service.TasbeehSoundPlayer
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -65,21 +65,21 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
     val appContext = getApplication<Application>()
     TasbeehSoundPlayer.init(appContext)
 
-    val savedCity = SakinahPreferences.getSavedCity(appContext)
-    val savedMadhab = SakinahPreferences.getSavedMadhab(appContext)
-    val savedMethod = SakinahPreferences.getSavedCalculationMethod(appContext)
-    val savedModes = SakinahPreferences.getSavedNotificationModes(appContext)
-    val savedAdjustments = SakinahPreferences.getSavedManualAdjustments(appContext)
-    val savedTasbeehMode = SakinahPreferences.getTasbeehClickMode(appContext)
+    val savedCity = MyPreferences.getSavedCity(appContext)
+    val savedMadhab = MyPreferences.getSavedMadhab(appContext)
+    val savedMethod = MyPreferences.getSavedCalculationMethod(appContext)
+    val savedModes = MyPreferences.getSavedNotificationModes(appContext)
+    val savedAdjustments = MyPreferences.getSavedManualAdjustments(appContext)
+    val savedTasbeehMode = MyPreferences.getTasbeehClickMode(appContext)
 
     val initialBearing = QiblaCalculator.calculateQiblaBearing(
       savedCity.latitude,
       savedCity.longitude
     )
 
-    val isDark = SakinahPreferences.isDarkTheme(appContext)
+    val isDark = MyPreferences.isDarkTheme(appContext)
     val savedTheme = if (isDark) ThemeMode.DARK else ThemeMode.LIGHT
-    val savedLanguage = SakinahPreferences.getSavedLanguage(appContext)
+    val savedLanguage = MyPreferences.getSavedLanguage(appContext)
 
     _uiState.update {
       it.copy(
@@ -227,14 +227,14 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
 
   fun selectMadhab(madhab: Madhab) {
     _uiState.update { it.copy(selectedMadhab = madhab) }
-    SakinahPreferences.saveMadhab(getApplication(), madhab)
+    MyPreferences.saveMadhab(getApplication(), madhab)
     PrayerNotificationScheduler.scheduleAll(getApplication())
     fetchAladhanPrayerTimes()
   }
 
   fun selectCalculationMethod(method: CalculationMethod) {
     _uiState.update { it.copy(calculationMethod = method) }
-    SakinahPreferences.saveCalculationMethod(getApplication(), method)
+    MyPreferences.saveCalculationMethod(getApplication(), method)
     PrayerNotificationScheduler.scheduleAll(getApplication())
     fetchAladhanPrayerTimes()
   }
@@ -249,9 +249,9 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
         qiblaBearingDegrees = newBearing
       )
     }
-    SakinahPreferences.saveCity(getApplication(), city)
-    SakinahPreferences.saveMadhab(getApplication(), city.recommendedMadhab)
-    SakinahPreferences.saveCalculationMethod(getApplication(), city.recommendedMethod)
+    MyPreferences.saveCity(getApplication(), city)
+    MyPreferences.saveMadhab(getApplication(), city.recommendedMadhab)
+    MyPreferences.saveCalculationMethod(getApplication(), city.recommendedMethod)
     PrayerNotificationScheduler.scheduleAll(getApplication())
     fetchAladhanPrayerTimes()
   }
@@ -267,7 +267,7 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
       }
       val updated = state.notificationModes.toMutableMap()
       updated[prayerType] = next
-      SakinahPreferences.saveNotificationModes(getApplication(), updated)
+      MyPreferences.saveNotificationModes(getApplication(), updated)
       PrayerNotificationScheduler.scheduleAll(getApplication())
       state.copy(notificationModes = updated)
     }
@@ -277,7 +277,7 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
     _uiState.update { state ->
       val updated = state.notificationModes.toMutableMap()
       updated[prayerType] = mode
-      SakinahPreferences.saveNotificationModes(getApplication(), updated)
+      MyPreferences.saveNotificationModes(getApplication(), updated)
       PrayerNotificationScheduler.scheduleAll(getApplication())
       state.copy(notificationModes = updated)
     }
@@ -287,7 +287,7 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
 
   fun setThemeMode(mode: ThemeMode) {
     val isDark = mode == ThemeMode.DARK
-    SakinahPreferences.saveDarkTheme(getApplication(), isDark)
+    MyPreferences.saveDarkTheme(getApplication(), isDark)
     _uiState.update { it.copy(themeMode = mode) }
   }
 
@@ -336,7 +336,7 @@ class SakinahViewModel(application: Application) : AndroidViewModel(application)
       )
     }
 
-    SakinahPreferences.saveTasbeehClickMode(context, next)
+    MyPreferences.saveTasbeehClickMode(context, next)
 
     // Instant user feedback on mode switch
     when (next) {

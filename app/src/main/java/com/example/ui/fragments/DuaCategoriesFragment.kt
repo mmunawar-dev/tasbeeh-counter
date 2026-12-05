@@ -9,6 +9,7 @@ import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.R
+import com.example.analytics.AppAnalytics
 import com.example.databinding.FragmentDuaCategoriesBinding
 import com.example.databinding.FragmentDuaCategoriesBinding.inflate
 import com.example.model.DuaCategory
@@ -19,6 +20,7 @@ import kotlin.getValue
 
 class DuaCategoriesFragment : BaseFragment<FragmentDuaCategoriesBinding>(FragmentDuaCategoriesBinding::inflate) {
 
+    override val analyticsScreenName: String = "dua_categories"
     private val viewModel: SakinahViewModel by activityViewModels()
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -28,7 +30,8 @@ class DuaCategoriesFragment : BaseFragment<FragmentDuaCategoriesBinding>(Fragmen
             findNavController().navigateUp()
         }
 
-        val adapter = DuaCategoriesAdapter(DuaCategory.CATEGORIES) { selected ->
+        val adapter = DuaCategoriesAdapter(DuaCategory.CATEGORIES, viewLifecycleOwner) { selected ->
+            AppAnalytics.logClick(requireContext(), "dua_category")
             viewModel.selectDuaCategory(selected)
             findNavController().navigateWithSlide(R.id.duaListFragment)
         }

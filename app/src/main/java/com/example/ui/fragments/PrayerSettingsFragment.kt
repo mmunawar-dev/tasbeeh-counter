@@ -11,6 +11,7 @@ import androidx.navigation.fragment.findNavController
 import com.adkit.attach
 import com.example.R
 import com.example.ads.Placements
+import com.example.analytics.AppAnalytics
 import com.example.calculation.HijriCalendarHelper
 import com.example.calculation.PrayerCalculator
 import com.example.databinding.FragmentPrayerSettingsBinding
@@ -25,6 +26,7 @@ import java.util.Calendar
 
 class PrayerSettingsFragment : BaseFragment<FragmentPrayerSettingsBinding>(FragmentPrayerSettingsBinding::inflate) {
 
+  override val analyticsScreenName: String = "prayer_settings"
   private val viewModel: SakinahViewModel by activityViewModels()
   private var currentSchedule: PrayerCalculator.DailyPrayerSchedule? = null
 
@@ -38,14 +40,17 @@ class PrayerSettingsFragment : BaseFragment<FragmentPrayerSettingsBinding>(Fragm
     }
 
     binding.btnOpenCalendar.setOnClickListener {
+      AppAnalytics.logClick(requireContext(), "prayer_calendar")
       findNavController().navigateWithSlide(R.id.calendarFragment)
     }
 
     binding.cardSelectedDate.setOnClickListener {
+      AppAnalytics.logClick(requireContext(), "prayer_calendar")
       findNavController().navigateWithSlide(R.id.calendarFragment)
     }
 
     binding.cardFiqhInfo.setOnClickListener {
+      AppAnalytics.logClick(requireContext(), "prayer_fiqh")
       findNavController().navigateWithSlide(R.id.fiqhSelectFragment)
     }
 

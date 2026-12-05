@@ -1,8 +1,10 @@
 package com.example.network
 
+import androidx.annotation.Keep
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanResponse(
   val code: Int = 200,
@@ -10,6 +12,7 @@ data class AladhanResponse(
   val data: AladhanData? = null
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanData(
   val timings: AladhanTimings,
@@ -17,6 +20,7 @@ data class AladhanData(
   val meta: AladhanMeta? = null
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanTimings(
   @Json(name = "Fajr") val fajr: String = "",
@@ -30,6 +34,7 @@ data class AladhanTimings(
   @Json(name = "Midnight") val midnight: String = ""
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanDateMetadata(
   val readable: String = "",
@@ -38,6 +43,7 @@ data class AladhanDateMetadata(
   val gregorian: AladhanGregorian? = null
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanHijri(
   val date: String = "",
@@ -46,6 +52,7 @@ data class AladhanHijri(
   val year: String = ""
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanHijriMonth(
   val number: Int = 1,
@@ -53,6 +60,7 @@ data class AladhanHijriMonth(
   val ar: String = ""
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanGregorian(
   val date: String = "",
@@ -61,11 +69,13 @@ data class AladhanGregorian(
   val year: String = ""
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanWeekday(
   val en: String = ""
 )
 
+@Keep
 @JsonClass(generateAdapter = true)
 data class AladhanMeta(
   val latitude: Double? = null,

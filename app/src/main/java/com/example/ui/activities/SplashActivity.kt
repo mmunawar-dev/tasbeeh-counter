@@ -1,44 +1,51 @@
 package com.example.ui.activities
 
-import android.animation.ObjectAnimator
 import android.content.Context
 import android.content.Intent
-import android.graphics.Color
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.os.Bundle
 import android.text.SpannableString
 import android.text.Spanned
 import android.text.style.ForegroundColorSpan
-import android.view.animation.DecelerateInterpolator
+import android.view.View
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.content.ContextCompat
-import com.example.MainActivity
-import com.example.R
-import com.example.databinding.FragmentSplashBinding
-
 import androidx.appcompat.app.AppCompatDelegate
-import com.example.service.SakinahPreferences
-
+import androidx.core.content.ContextCompat
 import androidx.core.os.LocaleListCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import androidx.lifecycle.lifecycleScope
 import com.adkit.AdKit
+import com.adkit.attach
+import com.adkit.slot.SlotHandle
+import com.adkit.slot.SlotState
+import com.example.BuildConfig
+import com.example.MainActivity
+import com.example.R
 import com.example.ads.AdRemoteConfig
 import com.example.ads.Placements
+import com.example.analytics.AppAnalytics
+import com.example.databinding.FragmentSplashBinding
+import com.example.service.MyPreferences
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 class SplashActivity : AppCompatActivity() {
 
   private lateinit var binding: FragmentSplashBinding
-  private var progressAnimator: ObjectAnimator? = null
   private var hasNavigated = false
-  private var isAnimationFinished = false
-  private var isAdFlowFinished = false
+  private var hasTriggeredFullScreenAd = false
+  private var nativeTimeoutJob: Job? = null
+  private var nativeSlotHandle: SlotHandle? = null
 
   companion object {
-    private const val SPLASH_DURATION_MS = 3500L
+    private const val OFFLINE_OR_PREMIUM_DELAY_MS = 2_500L
+    private const val REMOTE_CONFIG_TIMEOUT_MS = 3_000L
+    private const val NATIVE_WAIT_TIMEOUT_MS = 6_000L
   }
 
   override fun onCreate(savedInstanceState: Bundle?) {
@@ -53,7 +60,7 @@ class SplashActivity : AppCompatActivity() {
       val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
       view.updatePadding(
         left = systemBars.left,
-        top = 0,
+        top = systemBars.top,
         right = systemBars.right,
         bottom = systemBars.bottom
       )
@@ -74,38 +81,121 @@ class SplashActivity : AppCompatActivity() {
       .setDuration(600)
       .start()
 
-    // Animate progress bar from 0 → 100
-    binding.progressBar.progress = 0
-    progressAnimator = ObjectAnimator.ofInt(binding.progressBar, "progress", 0, 100).apply {
-      duration = SPLASH_DURATION_MS
-      interpolator = DecelerateInterpolator()
-      addListener(object : android.animation.AnimatorListenerAdapter() {
-        override fun onAnimationEnd(animation: android.animation.Animator) {
-          isAnimationFinished = true
-          tryNavigateToNextScreen()
-        }
-      })
-      start()
+    startSplashFlow()
+  }
+
+  override fun onResume() {
+    super.onResume()
+    AppAnalytics.logScreenResume(this, "splash")
+  }
+
+  private fun startSplashFlow() {
+    // Variant 2: No internet OR premium user -> wait 2.5s with circular loader and navigate
+    if (!isNetworkAvailable() || AdKit.config.isAdFree()) {
+      scheduleSimpleNavigation()
+      return
     }
 
-    // Gather UMP consent, await Remote Config flags, then show splash App Open (or Interstitial if configured)
+    // In DEBUG builds, reset stored consent so the form always shows for testing.
+    // Remove this block before releasing to production.
+    if (BuildConfig.DEBUG) {
+      AdKit.consent.resetForTesting(this)
+    }
+
+    // Variant 1: Online & non-premium
+    // Remote Config fetch already started in MyApplication.onCreate(); run UMP consent in parallel.
     AdKit.consent.gatherOnLaunch(this) {
       lifecycleScope.launch {
-        AdKit.awaitFlags(3_000)
+        AdKit.awaitFlags(REMOTE_CONFIG_TIMEOUT_MS)
+
+        if (AdKit.config.isAdFree() || !isNetworkAvailable()) {
+          scheduleSimpleNavigation()
+          return@launch
+        }
+
         val useInter = AdKit.config.flags.bool(AdRemoteConfig.IS_SPLASH_INTER, false)
-        if (useInter) {
-          AdKit.interstitials.show(this@SplashActivity, Placements.splashInter) {
-            isAdFlowFinished = true
-            tryNavigateToNextScreen()
+
+        // Preload App Open (or Interstitial) in parallel while the native ad loads & renders
+//        if (useInter) {
+//          AdKit.interstitials.preload(Placements.splashInter)
+//        } else {
+//          AdKit.appOpen.preload(Placements.splashAppOpen)
+//        }
+
+        // Load top Native Medium ad; trigger preloaded App Open / Interstitial once it gets an impression
+        nativeSlotHandle = binding.adSlotSplashNative.attach(this@SplashActivity, Placements.splashNative) { state ->
+          when (state) {
+            is SlotState.Seen -> {
+              nativeTimeoutJob?.cancel()
+              triggerFullScreenAd(useInter)
+            }
+            is SlotState.Unavailable -> {
+              nativeTimeoutJob?.cancel()
+              triggerFullScreenAd(useInter)
+            }
+            else -> Unit
           }
-        } else {
-          AdKit.appOpen.showOnSplash(this@SplashActivity, Placements.splashAppOpen) {
-            isAdFlowFinished = true
-            tryNavigateToNextScreen()
-          }
+        }
+
+        // Safety timeout so splash never hangs if native ad takes too long
+        nativeTimeoutJob = launch {
+          delay(NATIVE_WAIT_TIMEOUT_MS)
+          triggerFullScreenAd(useInter)
         }
       }
     }
+  }
+
+  private fun scheduleSimpleNavigation() {
+    lifecycleScope.launch {
+      delay(OFFLINE_OR_PREMIUM_DELAY_MS)
+      navigateOnce()
+    }
+  }
+
+  private fun triggerFullScreenAd(useInter: Boolean) {
+    if (hasTriggeredFullScreenAd || hasNavigated || isFinishing || isDestroyed) return
+    hasTriggeredFullScreenAd = true
+
+    if (useInter) {
+      AdKit.interstitials.show(this, Placements.splashInter,{
+        hideNativeAd()
+      }) {
+        binding.adSlotSplashNative.visibility = View.VISIBLE
+
+        navigateOnce()
+      }
+    } else {
+      AdKit.appOpen.showOnSplash(this, Placements.splashAppOpen, isShowing = {
+        hideNativeAd()
+      }) {
+        binding.adSlotSplashNative.visibility = View.VISIBLE
+        navigateOnce()
+      }
+    }
+  }
+
+  private fun hideNativeAd() {
+    binding.adSlotSplashNative.visibility = View.GONE
+  }
+
+  private fun navigateOnce() {
+    if (hasNavigated || isFinishing || isDestroyed) return
+    // Do NOT navigate while the consent form is still on screen – it would be destroyed mid-answer
+    if (AdKit.consent.isFormShowing) {
+      binding.root.postDelayed(::navigateOnce, 500)
+      return
+    }
+    hasNavigated = true
+    navigateToNextScreen()
+  }
+
+  private fun isNetworkAvailable(): Boolean {
+    val cm = getSystemService(Context.CONNECTIVITY_SERVICE) as? ConnectivityManager ?: return false
+    val network = cm.activeNetwork ?: return false
+    val caps = cm.getNetworkCapabilities(network) ?: return false
+    return caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET) &&
+      caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED)
   }
 
   /**
@@ -134,12 +224,6 @@ class SplashActivity : AppCompatActivity() {
     binding.tvSplashAppName.text = spannable
   }
 
-  private fun tryNavigateToNextScreen() {
-    if (hasNavigated || !isAnimationFinished || !isAdFlowFinished) return
-    hasNavigated = true
-    navigateToNextScreen()
-  }
-
   private fun navigateToNextScreen() {
     val prefs = getSharedPreferences("sakinah_prefs", Context.MODE_PRIVATE)
     val isOnboarded = prefs.getBoolean("onboarding_completed", false)
@@ -153,19 +237,21 @@ class SplashActivity : AppCompatActivity() {
   }
 
   override fun onDestroy() {
+    nativeTimeoutJob?.cancel()
+    nativeTimeoutJob = null
+    binding.adSlotSplashNative.destroy()
+    AdKit.fullScreenListener = null
     super.onDestroy()
-    progressAnimator?.cancel()
-    progressAnimator = null
   }
 
   private fun applyTheme() {
-    val isDark = SakinahPreferences.isDarkTheme(this)
+    val isDark = MyPreferences.isDarkTheme(this)
     val mode = if (isDark) AppCompatDelegate.MODE_NIGHT_YES else AppCompatDelegate.MODE_NIGHT_NO
     AppCompatDelegate.setDefaultNightMode(mode)
   }
 
   private fun applySavedLanguage() {
-    val savedLang = SakinahPreferences.getSavedLanguage(this)
+    val savedLang = MyPreferences.getSavedLanguage(this)
     val currentLocales = AppCompatDelegate.getApplicationLocales()
     if (currentLocales.isEmpty || currentLocales.toLanguageTags() != savedLang.code) {
       AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(savedLang.code))

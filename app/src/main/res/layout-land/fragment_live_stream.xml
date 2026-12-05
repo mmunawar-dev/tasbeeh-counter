@@ -79,107 +79,120 @@
                     app:cardElevation="4dp"
                     app:strokeWidth="0dp">
 
-                    <!-- Real site photo -->
-                    <ImageView
-                        android:id="@+id/iv_live_site_bg"
+                    <WebView
+                        android:id="@+id/web_view_live_player"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <!-- Fallback / offline placeholder (hidden once player loads) -->
+                    <FrameLayout
+                        android:id="@+id/live_fallback_container"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
-                        android:contentDescription="Holy Site"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/makkah" />
+                        android:visibility="gone">
 
-                    <!-- Gradient scrim -->
-                    <View
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:background="#99000000" />
-
-                    <!-- Content inside hero card -->
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:orientation="vertical"
-                        android:padding="12dp">
-
-                        <LinearLayout
+                        <!-- Real site photo -->
+                        <ImageView
+                            android:id="@+id/iv_live_site_bg"
                             android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal">
+                            android:layout_height="match_parent"
+                            android:contentDescription="Holy Site"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/makkah" />
 
-                            <!-- Red LIVE pill -->
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:background="@drawable/bg_hero_live_badge"
-                                android:fontFamily="@font/montserrat_family"
-                                android:paddingHorizontal="8dp"
-                                android:paddingVertical="3dp"
-                                android:text="● LIVE"
-                                android:textColor="@color/white"
-                                android:textSize="10sp"
-                                android:textStyle="bold" />
+                        <!-- Gradient scrim -->
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="#99000000" />
 
-                            <View
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1" />
-
-                            <!-- 24/7 badge -->
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:background="@drawable/bg_badge_subtle"
-                                android:fontFamily="@font/montserrat_family"
-                                android:paddingHorizontal="8dp"
-                                android:paddingVertical="3dp"
-                                android:text="@string/live_badge_24_7"
-                                android:textColor="@color/white"
-                                android:textSize="10sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
-
-                        <!-- Center: emoji + stream status -->
+                        <!-- Content inside hero card -->
                         <LinearLayout
                             android:layout_width="match_parent"
                             android:layout_height="match_parent"
-                            android:gravity="center"
-                            android:orientation="vertical">
+                            android:orientation="vertical"
+                            android:padding="12dp">
 
-                            <FrameLayout
-                                android:layout_width="50dp"
-                                android:layout_height="50dp"
-                                android:background="@drawable/bg_circle_emerald_container">
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
 
+                                <!-- Red LIVE pill -->
                                 <TextView
-                                    android:id="@+id/tv_live_site_emoji"
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
-                                    android:layout_gravity="center"
-                                    android:text="🕋"
-                                    android:textSize="24sp" />
-                            </FrameLayout>
+                                    android:background="@drawable/bg_hero_live_badge"
+                                    android:fontFamily="@font/montserrat_family"
+                                    android:paddingHorizontal="8dp"
+                                    android:paddingVertical="3dp"
+                                    android:text="● LIVE"
+                                    android:textColor="@color/white"
+                                    android:textSize="10sp"
+                                    android:textStyle="bold" />
 
-                            <TextView
-                                android:id="@+id/tv_live_stream_status"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginTop="8dp"
-                                android:fontFamily="@font/montserrat_family"
-                                android:text="@string/streaming_live_sub"
-                                android:textColor="#F0F0F0"
-                                android:textSize="13sp"
-                                android:textStyle="bold" />
+                                <View
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1" />
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginTop="2dp"
-                                android:fontFamily="@font/montserrat_family"
-                                android:text="@string/official_broadcast"
-                                android:textColor="#AAFFFFFF"
-                                android:textSize="11sp" />
+                                <!-- 24/7 badge -->
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/bg_badge_subtle"
+                                    android:fontFamily="@font/montserrat_family"
+                                    android:paddingHorizontal="8dp"
+                                    android:paddingVertical="3dp"
+                                    android:text="@string/live_badge_24_7"
+                                    android:textColor="@color/white"
+                                    android:textSize="10sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+
+                            <!-- Center: emoji + stream status -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:gravity="center"
+                                android:orientation="vertical">
+
+                                <FrameLayout
+                                    android:layout_width="50dp"
+                                    android:layout_height="50dp"
+                                    android:background="@drawable/bg_circle_emerald_container">
+
+                                    <TextView
+                                        android:id="@+id/tv_live_site_emoji"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:text="🕋"
+                                        android:textSize="24sp" />
+                                </FrameLayout>
+
+                                <TextView
+                                    android:id="@+id/tv_live_stream_status"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="8dp"
+                                    android:fontFamily="@font/montserrat_family"
+                                    android:text="@string/streaming_live_sub"
+                                    android:textColor="#F0F0F0"
+                                    android:textSize="13sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="2dp"
+                                    android:fontFamily="@font/montserrat_family"
+                                    android:text="@string/official_broadcast"
+                                    android:textColor="#AAFFFFFF"
+                                    android:textSize="11sp" />
+                            </LinearLayout>
                         </LinearLayout>
-                    </LinearLayout>
+                    </FrameLayout>
                 </com.google.android.material.card.MaterialCardView>
             </LinearLayout>
 

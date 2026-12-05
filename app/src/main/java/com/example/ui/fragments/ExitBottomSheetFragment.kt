@@ -4,6 +4,7 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import com.example.analytics.AppAnalytics
 import com.example.databinding.FragmentExitBottomSheetBinding
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment
 
@@ -21,6 +22,11 @@ class ExitBottomSheetFragment(
   ): View {
     _binding = FragmentExitBottomSheetBinding.inflate(inflater, container, false)
     return binding.root
+  }
+
+  override fun onResume() {
+    super.onResume()
+    AppAnalytics.logScreenResume(requireContext(), "exit_bottom_sheet")
   }
 
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {

@@ -12,9 +12,10 @@ import androidx.core.view.updatePadding
 import androidx.recyclerview.widget.GridLayoutManager
 import com.adkit.attach
 import com.example.ads.Placements
+import com.example.analytics.AppAnalytics
 import com.example.databinding.FragmentLanguageSelectBinding
 import com.example.model.AppLanguage
-import com.example.service.SakinahPreferences
+import com.example.service.MyPreferences
 import com.example.ui.adapters.LanguageAdapter
 
 class LanguageActivity : AppCompatActivity() {
@@ -55,16 +56,22 @@ class LanguageActivity : AppCompatActivity() {
     binding.adSlotLanguage.attach(this, Placements.languageBanner)
 
     binding.btnLanguageApply.setOnClickListener {
-      SakinahPreferences.saveLanguage(this, selectedLanguage)
+      AppAnalytics.logClick(this, "language_apply")
+      MyPreferences.saveLanguage(this, selectedLanguage)
       val appLocale = LocaleListCompat.forLanguageTags(selectedLanguage.code)
       AppCompatDelegate.setApplicationLocales(appLocale)
       finish()
     }
   }
 
+  override fun onResume() {
+    super.onResume()
+    AppAnalytics.logScreenResume(this, "language")
+  }
+
   /**
    * Determines which language is currently active by checking AppCompat's stored locale first
-   * (which persists across process restarts), then falling back to SakinahPreferences.
+   * (which persists across process restarts), then falling back to MyPreferences.
    * This ensures the adapter always highlights the correct language after app relaunch.
    */
   private fun currentlyActiveLanguage(): AppLanguage {
@@ -78,11 +85,11 @@ class LanguageActivity : AppCompatActivity() {
           activeTag.startsWith(lang.code + "_")
       }
       if (match != null) {
-        // Keep SakinahPreferences in sync with AppCompat's authoritative value
-        SakinahPreferences.saveLanguage(this, match)
+        // Keep MyPreferences in sync with AppCompat's authoritative value
+        MyPreferences.saveLanguage(this, match)
         return match
       }
     }
-    return SakinahPreferences.getSavedLanguage(this)
+    return MyPreferences.getSavedLanguage(this)
   }
 }

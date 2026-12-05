@@ -11,13 +11,14 @@ import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import com.example.R
+import com.example.analytics.AppAnalytics
 import com.example.databinding.DialogRateUsBinding
 import com.example.databinding.FragmentAppSettingsBinding
 import com.example.model.ThemeMode
 import com.example.ui.activities.PremiumActivity
 import com.example.ui.navigation.navigateWithSlide
 import androidx.appcompat.app.AppCompatDelegate
-import com.example.service.SakinahPreferences
+import com.example.service.MyPreferences
 import com.example.viewmodel.SakinahViewModel
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.flow.collectLatest
@@ -26,6 +27,7 @@ import kotlinx.coroutines.launch
 class AppSettingsFragment :
     BaseFragment<FragmentAppSettingsBinding>(FragmentAppSettingsBinding::inflate) {
 
+    override val analyticsScreenName: String = "app_settings"
     private val viewModel: SakinahViewModel by activityViewModels()
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -36,29 +38,34 @@ class AppSettingsFragment :
         }
 
         val openPremium = {
+            AppAnalytics.logClick(requireContext(), "settings_premium")
             startActivity(Intent(requireContext(), PremiumActivity::class.java))
         }
         binding.cardSettingsPremium.setOnClickListener { openPremium() }
         binding.btnGoPremium.setOnClickListener { openPremium() }
 
         binding.rowSettingsLanguage.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "settings_language")
             findNavController().navigateWithSlide(R.id.languageSelectFragment)
         }
 
         binding.rowSettingsFiqh.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "settings_fiqh")
             findNavController().navigateWithSlide(R.id.fiqhSelectFragment)
         }
 
         binding.rowSettingsLocation.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "settings_location")
             findNavController().navigateWithSlide(R.id.citySelectFragment)
         }
 
         binding.rowSettingsPrayerNotifications.setOnClickListener {
+            AppAnalytics.logClick(requireContext(), "settings_prayer_notifications")
             findNavController().navigateWithSlide(R.id.prayerSettingsFragment)
         }
 
         binding.switchTheme.setOnCheckedChangeListener { _, isChecked ->
-            SakinahPreferences.saveDarkTheme(requireContext(), isChecked)
+            MyPreferences.saveDarkTheme(requireContext(), isChecked)
             val targetMode = if (isChecked) ThemeMode.DARK else ThemeMode.LIGHT
             if (viewModel.uiState.value.themeMode != targetMode) {
                 viewModel.setThemeMode(targetMode)

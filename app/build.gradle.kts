@@ -132,6 +132,7 @@ dependencies {
   implementation(libs.kotlinx.coroutines.core)
   implementation(libs.logging.interceptor)
   implementation(libs.moshi.kotlin)
+  // moshi-kotlin (kotlin-reflect) is not needed because all Moshi models use @JsonClass(generateAdapter = true) with KSP
   implementation(libs.okhttp)
   // implementation(libs.play.services.location)
   implementation(libs.retrofit)

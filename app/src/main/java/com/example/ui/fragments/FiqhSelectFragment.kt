@@ -20,6 +20,7 @@ import kotlinx.coroutines.launch
 
 class FiqhSelectFragment : BaseFragment<FragmentFiqhSelectBinding>(FragmentFiqhSelectBinding::inflate) {
 
+  override val analyticsScreenName: String = "fiqh_select"
   private val viewModel: SakinahViewModel by activityViewModels()
 
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {

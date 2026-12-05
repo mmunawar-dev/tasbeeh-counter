@@ -19,6 +19,7 @@ import androidx.core.view.isVisible
 
 class AllahNamesFragment : BaseFragment<FragmentAllahNamesBinding>(FragmentAllahNamesBinding::inflate) {
 
+  override val analyticsScreenName: String = "allah_names"
   private val viewModel: SakinahViewModel by activityViewModels()
   private var adapter: AllahNamesAdapter? = null
   private var currentSearch: String = ""

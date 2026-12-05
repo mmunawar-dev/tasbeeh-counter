@@ -10,7 +10,7 @@ import com.example.model.PrayerType
 import com.example.model.TasbeehClickMode
 import androidx.core.content.edit
 
-object SakinahPreferences {
+object MyPreferences {
 
   private const val PREFS_NAME = "sakinah_prefs"
 
@@ -223,7 +223,7 @@ object SakinahPreferences {
       favorites.add(duaId)
       true
     }
-    prefs.edit().putStringSet(KEY_FAVORITE_DUAS, favorites).apply()
+    prefs.edit { putStringSet(KEY_FAVORITE_DUAS, favorites) }
     return isNowFav
   }
 }

@@ -24,6 +24,7 @@ import kotlinx.coroutines.launch
 
 class CitySelectFragment : BaseFragment<FragmentCitySelectBinding>(FragmentCitySelectBinding::inflate) {
 
+  override val analyticsScreenName: String = "city_select"
   private val viewModel: SakinahViewModel by activityViewModels()
   private var adapter: CityAdapter? = null
   private var currentQuery: String = ""

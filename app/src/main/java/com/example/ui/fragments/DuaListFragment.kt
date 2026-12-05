@@ -6,6 +6,7 @@ import android.view.View
 import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.analytics.AppAnalytics
 import com.example.databinding.FragmentDuaListBinding
 import com.example.model.DuaItem
 import com.example.ui.activities.PremiumActivity
@@ -14,6 +15,7 @@ import com.example.viewmodel.SakinahViewModel
 
 class DuaListFragment : BaseFragment<FragmentDuaListBinding>(FragmentDuaListBinding::inflate) {
 
+  override val analyticsScreenName: String = "dua_list"
   private val viewModel: SakinahViewModel by activityViewModels()
 
   override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -25,6 +27,7 @@ class DuaListFragment : BaseFragment<FragmentDuaListBinding>(FragmentDuaListBind
 
     // Connect PRO button in toolbar to PremiumActivity as shown in reference design
     binding.btnDuaListPro.setOnClickListener {
+      AppAnalytics.logClick(requireContext(), "dua_list_premium")
       startActivity(Intent(requireContext(), PremiumActivity::class.java))
     }
 
@@ -35,7 +38,7 @@ class DuaListFragment : BaseFragment<FragmentDuaListBinding>(FragmentDuaListBind
 
       val items = DuaItem.DUA_ITEMS.filter { it.categoryId == category.id }
       // All duas are rendered in full descriptive detail directly on the cards, no navigation to separate detail screen
-      val adapter = DuaListAdapter(items, viewLifecycleOwner)
+      val adapter = DuaListAdapter(items)
       binding.rvDuasList.layoutManager = LinearLayoutManager(requireContext())
       binding.rvDuasList.adapter = adapter
     } else {

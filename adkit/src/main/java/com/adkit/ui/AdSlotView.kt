@@ -55,6 +55,7 @@ open class AdSlotView internal constructor(
     var bannerMaxHeightDp: Int = DEFAULT_BANNER_MAX_HEIGHT_DP
 
     internal var binding: SlotBinding? = null
+    internal var lastEntryKey: String? = null
 
     internal var displayedAd: InlineAd? = null
         private set
@@ -64,6 +65,8 @@ open class AdSlotView internal constructor(
     private var nativeView: NativeAdView? = null
 
     init {
+        clipChildren = false
+        clipToPadding = false
         val a = context.obtainStyledAttributes(attrs, R.styleable.AdSlotView, defStyleAttr, 0)
         if (a.hasValue(R.styleable.AdSlotView_adkit_bannerMaxHeight)) {
             val px = a.getDimensionPixelSize(R.styleable.AdSlotView_adkit_bannerMaxHeight, 0)
@@ -125,6 +128,12 @@ open class AdSlotView internal constructor(
         }
         // A banner lives in one slot at a time: this takes it out of the one that had it
         adView.detachFromParent()
+        if (ad.spec.format.isCollapsible) {
+            clipChildren = false
+            clipToPadding = false
+            adView.clipChildren = false
+            adView.clipToPadding = false
+        }
         addView(adView, LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL))
         visibility = VISIBLE
         displayedAd = ad
@@ -142,6 +151,20 @@ open class AdSlotView internal constructor(
         nativeView = view
         visibility = VISIBLE
         displayedAd = ad
+    }
+
+    /**
+     * Detaches this slot and destroys any loaded or cached ad associated with it (e.g. a collapsible banner
+     * when leaving a fragment). Safe to call in `onDestroyView()` before `super.onDestroyView()`.
+     */
+    fun destroy() {
+        if (com.adkit.AdKit.isInitialized) {
+            com.adkit.AdKit.slots.destroy(this)
+        } else {
+            binding?.detach()
+            displayedAd?.destroy()
+            collapse()
+        }
     }
 
     /** No ad: the slot collapses. */

@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">Namaz Vakitleri &amp; Tesbih</string>
+    <string name="app_name">Namaz Vakitleri &amp;\nTesbih</string>
     <string name="sakinah_plus">Sakinah Plus</string>
 
     <!-- General / Navigation -->

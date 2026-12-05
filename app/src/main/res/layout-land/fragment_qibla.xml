@@ -6,6 +6,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/sk_background"
+    android:clipChildren="false"
+    android:clipToPadding="false"
     android:orientation="vertical"
     tools:context=".ui.fragments.QiblaFragment">
 
@@ -301,10 +303,20 @@
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 
-    <!-- Bottom Banner Ad -->
-    <com.adkit.ui.AdSlotView
-        android:id="@+id/ad_slot_qibla"
+    <!-- Bottom Banner Ad — collapsible_bottom (format 5) expands upward from bottom of screen -->
+    <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <com.adkit.ui.AdSlotView
+            android:id="@+id/ad_slot_qibla"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:clipChildren="false"
+            android:clipToPadding="false" />
+    </FrameLayout>
 
 </LinearLayout>

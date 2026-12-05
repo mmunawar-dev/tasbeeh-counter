@@ -6,12 +6,14 @@ import android.widget.Toast
 import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import com.example.R
+import com.example.analytics.AppAnalytics
 import com.example.databinding.FragmentPremiumBinding
 import com.example.model.PremiumPlan
 import com.example.viewmodel.SakinahViewModel
 
 class PremiumFragment : BaseFragment<FragmentPremiumBinding>(FragmentPremiumBinding::inflate) {
 
+  override val analyticsScreenName: String = "premium"
   private val viewModel: SakinahViewModel by activityViewModels()
   private var selectedPlan = PremiumPlan.WEEKLY
 
@@ -28,15 +30,18 @@ class PremiumFragment : BaseFragment<FragmentPremiumBinding>(FragmentPremiumBind
 
     // Option cards selection
     binding.cardMonthly.setOnClickListener {
+      AppAnalytics.logClick(requireContext(), "monthly_plan")
       updatePlanSelection(PremiumPlan.WEEKLY)
     }
 
     binding.cardPlanYearly.setOnClickListener {
+      AppAnalytics.logClick(requireContext(), "yearly_plan")
       updatePlanSelection(PremiumPlan.YEARLY)
     }
 
     // Continue CTA Button
     binding.btnPremiumContinue.setOnClickListener {
+      AppAnalytics.logClick(requireContext(), "premium_continue")
       Toast.makeText(
         requireContext(),
         "Starting 3-Day Free Trial for ${selectedPlan.title}...",

@@ -15,6 +15,7 @@ import com.adkit.attach
 import com.example.MainActivity
 import com.example.R
 import com.example.ads.Placements
+import com.example.analytics.AppAnalytics
 import com.example.databinding.FragmentOnboardingBinding
 import com.example.ui.adapters.OnboardingAdapter
 
@@ -58,11 +59,18 @@ class OnboardingActivity : AppCompatActivity() {
     binding.btnOnboardingNext.setOnClickListener {
       val current = binding.vpOnboarding.currentItem
       if (current < adapter.pages.lastIndex) {
+        AppAnalytics.logClick(this, "onboarding_next")
         binding.vpOnboarding.currentItem = current + 1
       } else {
+        AppAnalytics.logClick(this, "onboarding_get_started")
         completeOnboarding()
       }
     }
+  }
+
+  override fun onResume() {
+    super.onResume()
+    AppAnalytics.logScreenResume(this, "onboarding")
   }
 
   private fun completeOnboarding() {

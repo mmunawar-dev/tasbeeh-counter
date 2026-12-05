@@ -4,7 +4,6 @@ import android.os.Bundle
 import android.util.Log
 import android.view.View
 import androidx.fragment.app.activityViewModels
-import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.GridLayoutManager
 import com.adkit.attach
@@ -12,11 +11,10 @@ import com.example.ads.Placements
 import com.example.databinding.FragmentLanguageSelectBinding
 import com.example.ui.adapters.LanguageAdapter
 import com.example.viewmodel.SakinahViewModel
-import kotlinx.coroutines.flow.collectLatest
-import kotlinx.coroutines.launch
 
 class LanguageSelectFragment : BaseFragment<FragmentLanguageSelectBinding>(FragmentLanguageSelectBinding::inflate) {
 
+  override val analyticsScreenName: String = "language_select"
   private val viewModel: SakinahViewModel by activityViewModels()
   private var languageAdapter: LanguageAdapter? = null
 
@@ -46,7 +44,7 @@ class LanguageSelectFragment : BaseFragment<FragmentLanguageSelectBinding>(Fragm
     binding.btnLanguageApply.setOnClickListener {
       Log.d("LanguageActivity_screen", "onViewCreated: language :${pendingLanguage.nativeName}")
       viewModel.selectLanguage(pendingLanguage)
-      com.example.service.SakinahPreferences.saveLanguage(requireContext(), pendingLanguage)
+      com.example.service.MyPreferences.saveLanguage(requireContext(), pendingLanguage)
       val appLocale = androidx.core.os.LocaleListCompat.forLanguageTags(pendingLanguage.code)
       androidx.appcompat.app.AppCompatDelegate.setApplicationLocales(appLocale)
       findNavController().navigateUp()
@@ -63,10 +61,10 @@ class LanguageSelectFragment : BaseFragment<FragmentLanguageSelectBinding>(Fragm
           activeTag.startsWith(lang.code + "_")
       }
       if (match != null) {
-        com.example.service.SakinahPreferences.saveLanguage(requireContext(), match)
+        com.example.service.MyPreferences.saveLanguage(requireContext(), match)
         return match
       }
     }
-    return com.example.service.SakinahPreferences.getSavedLanguage(requireContext())
+    return com.example.service.MyPreferences.getSavedLanguage(requireContext())
   }
 }
