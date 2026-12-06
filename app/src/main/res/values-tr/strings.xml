@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Kalibrasyon: Telefonu mıknatıslardan uzakta 8 şeklinde hareket ettirin</string>
+    <string name="qibla_no_compass_sensor">Cihazınız pusula sensörünü desteklemiyor</string>
     <string name="qibla_aligned">KUTLU KÂBE İLE HİZALANDI</string>
     <string name="tasbeeh_mode">TESBİH MODU</string>
     <string name="tap_to_increment">Zikri artırmak için taneye, düğmeye veya ekrana dokunun</string>
@@ -354,7 +355,7 @@
     <string name="btn_go_lifetime">ÖMÜR BOYUNU SEÇ</string>
     <string name="onboarding_title_1_tag">DOĞRU &amp; YERELLEŞTİRİLMİŞ</string>
     <string name="onboarding_title_1">Namaz Vakitlerini Öğren</string>
-    <string name="onboarding_desc_1">Konumunuz, güneş konumu ve fıkıh tercihleriniz için hassas olarak hesaplanan günlük namaz takvimi.</string>
+    <string name="onboarding_desc_1">Konumunuz ve fıkhınız için günlük namaz vakitleri</string>
     <string name="error_no_browser">Cihazda tarayıcı yok</string>
     <string name="rate_dialog_title">Uygulamamızı Değerlendirin</string>
     <string name="rate_dialog_subtitle">Google Play\'de bizi değerlendirmek için yıldızlara dokunun. Geri bildiriminiz gelişmemize yardımcı olur!</string>
@@ -389,11 +390,11 @@
     <string name="calc_dubai_region">BAE, Körfez Ülkeleri</string>
     <string name="notif_prayer_time_title">%1$s Namaz Vakti (%2$s)</string>
     <string name="notif_prayer_time_body">%2$s için şimdi %1$s namazı vaktidir.</string>
-    <string name="onboarding_title_2">Allah\'ı An / Tesbih</string>
-    <string name="onboarding_desc_2">Otantik önayarlar, tesbih tanesi modları ve hedef takibi içeren dijital Tesbih sayacı ile günlük zikrinizi yapın.</string>
+    <string name="onboarding_title_2">Günlük Zikir &amp; Tesbih</string>
+    <string name="onboarding_desc_2">Günlük zikirlerinizi ve hedeflerinizi zahmetsizce takip edin</string>
     <string name="onboarding_title_2_tag">DİJİTAL TESBİH &amp; ZİKİR</string>
-    <string name="onboarding_title_3">Kıble &amp; Rehberlik</string>
-    <string name="onboarding_desc_3">Hassas pusula ile Kutsal Kabe\'nin tam yönünü bulun, ayrıca günlük dualar ve İslami takvim.</string>
+    <string name="onboarding_title_3">Kıbleyi Bul</string>
+    <string name="onboarding_desc_3">Gerçek zamanlı pusula ile Kabe\'yi hızla bulun</string>
     <string name="onboarding_title_3_tag">KIBLE PUSULASI &amp; DUALAR</string>
     <string name="continuing_with_plan_format">%1$s ile devam ediliyor...</string>
     <string name="terms_toast_message">Şartlar ve Koşullar: Reklamsız saf İslami yardımcı.</string>

@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">کالیبراسیون: گوشی را به شکل عدد ۸ انگلیسی در هوا حرکت دهید</string>
+    <string name="qibla_no_compass_sensor">دستگاه شما از حسگر قطب‌نما پشتیبانی نمی‌کند</string>
     <string name="qibla_aligned">هم‌جهت با کعبه معظمه</string>
     <string name="tasbeeh_mode">حالت تسبیح</string>
     <string name="tap_to_increment">برای افزایش ذکر، دانه تسبیح یا صفحه را لمس کنید</string>
@@ -348,7 +349,7 @@
     <string name="btn_go_lifetime">انتخاب مادام‌العمر</string>
     <string name="onboarding_title_1_tag">دقیق و بومی‌سازی شده</string>
     <string name="onboarding_title_1">آگاهی از اوقات نماز</string>
-    <string name="onboarding_desc_1">جدول روزانه دقیق اوقات شرعی محاسبه شده برای موقعیت مکانی، موقعیت خورشید و تنظیمات فقهی شما.</string>
+    <string name="onboarding_desc_1">اوقات شرعی روزانه متناسب با مکان و فقه شما</string>
     <string name="error_no_browser">دستگاه مرورگر ندارد</string>
     <string name="rate_dialog_title">به برنامه ما امتیاز دهید</string>
     <string name="rate_dialog_subtitle">برای امتیاز دادن به ما در گوگل پلی روی ستاره‌ها ضربه بزنید. بازخورد شما به بهبود ما کمک می‌کند!</string>
@@ -383,11 +384,11 @@
     <string name="calc_dubai_region">امارات، کشورهای خلیج فارس</string>
     <string name="notif_prayer_time_title">وقت نماز %1$s (%2$s)</string>
     <string name="notif_prayer_time_body">اکنون وقت نماز %1$s در %2$s است.</string>
-    <string name="onboarding_title_2">یاد خدا / تسبیح</string>
-    <string name="onboarding_desc_2">ذکر روزانه خود را با تسبیح‌شمار دیجیتال همراه با اذکار معتبر و پیگیری هدف انجام دهید.</string>
+    <string name="onboarding_title_2">ذکر و تسبیح روزانه</string>
+    <string name="onboarding_desc_2">ذکرهای روزانه و اهداف خود را به آسانی دنبال کنید</string>
     <string name="onboarding_title_2_tag">تسبیح دیجیتال و ذکر</string>
-    <string name="onboarding_title_3">قبله و هدایت</string>
-    <string name="onboarding_desc_3">جهت دقیق کعبه مشرفه را با قطب‌نمای دقیق به همراه دعاهای روزانه و تقویم اسلامی بیابید.</string>
+    <string name="onboarding_title_3">یافتن قبله</string>
+    <string name="onboarding_desc_3">کعبه را به سرعت با قطب‌نمای لحظه‌ای بیابید</string>
     <string name="onboarding_title_3_tag">قطب‌نمای قبله و دعاها</string>
     <string name="continuing_with_plan_format">ادامه با %1$s...</string>
     <string name="terms_toast_message">شرایط و ضوابط: همراه اسلامی خالص و بدون تبلیغات.</string>

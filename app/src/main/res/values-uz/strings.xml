@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Kalibrlash: Telefonni 8 shaklida harakatlantiring</string>
+    <string name="qibla_no_compass_sensor">Qurilmangiz kompas sensorini qo\'llab-quvvatlamaydi</string>
     <string name="qibla_aligned">MUQADDAS KA\ BAGA TO‘G‘RILANDI</string>
     <string name="tasbeeh_mode">TASBEH REJIMI</string>
     <string name="tap_to_increment">Zikr sanash uchun ekranga teging</string>
@@ -348,7 +349,7 @@
     <string name="btn_go_lifetime">UMRBOD TANLANG</string>
     <string name="onboarding_title_1_tag">ANIQ VA MOSLASHGAN</string>
     <string name="onboarding_title_1">Namoz vaqtlarini bilib oling</string>
-    <string name="onboarding_desc_1">Joylashuvingiz, quyosh holati va fiqh afzalliklaringiz asosida aniq hisoblangan kundalik namoz jadvali.</string>
+    <string name="onboarding_desc_1">Joylashuvingiz va fiqhingizga mos kundalik namoz vaqtlari</string>
     <string name="error_no_browser">Qurilmada brauzer yoʻq</string>
     <string name="rate_dialog_title">Ilovamizni baholang</string>
     <string name="rate_dialog_subtitle">Google Play\ da bizni baholash uchun yulduzlarga bosing. Sizning fikringiz rivojlanishimizga yordam beradi!</string>
@@ -383,11 +384,11 @@
     <string name="calc_dubai_region">BAA, Ko\ rfaz davlatlari</string>
     <string name="notif_prayer_time_title">%1$s namoz vaqti (%2$s)</string>
     <string name="notif_prayer_time_body">Hozir %2$s shahrida %1$s namozi vaqti bo\ ldi.</string>
-    <string name="onboarding_title_2">Allohni zikr qilish / Tasbeh</string>
-    <string name="onboarding_desc_2">Haqiqiy zikrlar, tasbeh donalari va maqsadlarni kuzatish imkoniyatiga ega raqamli tasbeh hisoblagichi bilan kunlik zikringizni bajaring.</string>
+    <string name="onboarding_title_2">Kunlik Zikr va Tasbeh</string>
+    <string name="onboarding_desc_2">Kunlik zikr va maqsadlaringizni osonlik bilan kuzatib boring</string>
     <string name="onboarding_title_2_tag">RAQAMLI TASBEH VA ZIKR</string>
-    <string name="onboarding_title_3">Qibla va Hidoyat</string>
-    <string name="onboarding_desc_3">Aniq kompas yordamida Muqaddas Ka\ baning aniq yo\ nalishini toping, shuningdek kunlik duolar va islomiy taqvim.</string>
+    <string name="onboarding_title_3">Qiblani toping</string>
+    <string name="onboarding_desc_3">Jonli kompas yordamida Ka\'bani tezda toping</string>
     <string name="onboarding_title_3_tag">QIBLA KOMPASI VA DUOLAR</string>
     <string name="continuing_with_plan_format">%1$s bilan davom etilmoqda...</string>
     <string name="terms_toast_message">Shartlar va qoidalar: Reklamasiz sof islomiy hamroh.</string>

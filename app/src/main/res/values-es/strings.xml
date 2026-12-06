@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Calibrar: Mueva el teléfono en forma de 8 lejos de imanes</string>
+    <string name="qibla_no_compass_sensor">Tu dispositivo no es compatible con el sensor de brújula</string>
     <string name="qibla_aligned">ALINEADO CON LA SAGRADA KAABA</string>
     <string name="tasbeeh_mode">MODO TASBIH</string>
     <string name="tap_to_increment">Toque la cuenta, el botón o la pantalla para incrementar el Dhikr</string>
@@ -354,7 +355,7 @@
     <string name="btn_go_lifetime">ELEGIR DE POR VIDA</string>
     <string name="onboarding_title_1_tag">EXACTO Y LOCALIZADO</string>
     <string name="onboarding_title_1">Conoce los Horarios de Oración</string>
-    <string name="onboarding_desc_1">Horario diario de oración calculado con precisión para tu ubicación, posición solar y preferencias de fiqh.</string>
+    <string name="onboarding_desc_1">Horarios de oración diarios para tu ubicación y fiqh</string>
     <string name="error_no_browser">El dispositivo no tiene navegador</string>
     <string name="rate_dialog_title">Califica nuestra App</string>
     <string name="rate_dialog_subtitle">Toca las estrellas para calificarnos en Google Play. ¡Tu opinión nos ayuda a mejorar!</string>
@@ -389,11 +390,11 @@
     <string name="calc_dubai_region">EAU, Países del Golfo</string>
     <string name="notif_prayer_time_title">Hora de oración %1$s (%2$s)</string>
     <string name="notif_prayer_time_body">Ya es hora de la oración %1$s en %2$s.</string>
-    <string name="onboarding_title_2">Recordar a Allah / Tasbeeh</string>
-    <string name="onboarding_desc_2">Realiza tu dhikr diario con un contador Tasbeeh digital con preajustes auténticos y seguimiento de metas.</string>
+    <string name="onboarding_title_2">Dhikr y Tasbeeh Diario</string>
+    <string name="onboarding_desc_2">Sigue tu recuerdo diario y tus metas sin esfuerzo</string>
     <string name="onboarding_title_2_tag">TASBEEH DIGITAL Y DHIKR</string>
-    <string name="onboarding_title_3">Qibla y Guía</string>
-    <string name="onboarding_desc_3">Encuentra la dirección exacta de la Kaaba con una brújula precisa, además de Duas diarias y calendario islámico.</string>
+    <string name="onboarding_title_3">Encuentra la Qibla</string>
+    <string name="onboarding_desc_3">Ubica la Kaaba rápidamente con una brújula en tiempo real</string>
     <string name="onboarding_title_3_tag">BRÚJULA QIBLA Y DUAS</string>
     <string name="continuing_with_plan_format">Continuando con %1$s...</string>
     <string name="terms_toast_message">Términos y condiciones: Compañero islámico puro y sin anuncios.</string>

@@ -84,6 +84,7 @@
     <string name="unlock_premium">Débloquer Sakinah Plus</string>
 
     <string name="qibla_calibrating">Calibrage : Déplacez le téléphone en forme de 8</string>
+    <string name="qibla_no_compass_sensor">Votre appareil ne prend pas en charge le capteur boussole</string>
     <string name="qibla_aligned">ALIGNÉ AVEC LA SAINTE KAABA</string>
     <string name="tasbeeh_mode">MODE TASBIH</string>
     <string name="tap_to_increment">Touchez pour incrémenter le Dhikr</string>
@@ -346,7 +347,7 @@
     <string name="btn_go_lifetime">CHOISIR À VIE</string>
     <string name="onboarding_title_1_tag">PRÉCIS ET LOCALISÉ</string>
     <string name="onboarding_title_1">Connaître les Horaires de Prière</string>
-    <string name="onboarding_desc_1">Horaire de prière quotidien calculé avec précision pour votre position, le soleil et vos préférences fiqh.</string>
+    <string name="onboarding_desc_1">Horaires de prière quotidiens selon votre position et votre fiqh</string>
     <string name="error_no_browser">L\ appareil n\ a pas de navigateur</string>
     <string name="rate_dialog_title">Évaluez notre Application</string>
     <string name="rate_dialog_subtitle">Appuyez sur les étoiles pour nous noter sur Google Play. Votre avis nous aide à nous améliorer !</string>
@@ -381,11 +382,11 @@
     <string name="calc_dubai_region">Émirats arabes unis, Pays du Golfe</string>
     <string name="notif_prayer_time_title">Heure de la prière %1$s (%2$s)</string>
     <string name="notif_prayer_time_body">Il est maintenant temps pour la prière %1$s à %2$s.</string>
-    <string name="onboarding_title_2">Se souvenir d\ Allah / Tasbeeh</string>
-    <string name="onboarding_desc_2">Accomplissez votre dhikr quotidien avec un compteur Tasbeeh numérique doté de préréglages authentiques et suivi d\ objectifs.</string>
+    <string name="onboarding_title_2">Dhikr &amp; Tasbeeh Quotidiens</string>
+    <string name="onboarding_desc_2">Suivez votre dhikr quotidien et vos objectifs sans effort</string>
     <string name="onboarding_title_2_tag">TASBEEH NUMÉRIQUE &amp; DHIKR</string>
-    <string name="onboarding_title_3">Qibla &amp; Guidance</string>
-    <string name="onboarding_desc_3">Trouvez la direction exacte de la Sainte Kaaba avec une boussole précise, plus des Duas quotidiennes et un calendrier islamique.</string>
+    <string name="onboarding_title_3">Trouver la Qibla</string>
+    <string name="onboarding_desc_3">Localisez la Kaaba rapidement avec une boussole en temps réel</string>
     <string name="onboarding_title_3_tag">BOUSSOLE QIBLA &amp; DUAS</string>
     <string name="continuing_with_plan_format">Poursuite avec %1$s...</string>
     <string name="terms_toast_message">Conditions générales : Compagnon islamique pur sans publicité.</string>

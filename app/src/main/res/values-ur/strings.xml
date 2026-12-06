@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">کیلیبریشن: فون کو مقناطیس سے دور ۸ کے ہندسے کی طرح گھمائیں</string>
+    <string name="qibla_no_compass_sensor">آپ کا آلہ کمپاس سینسر کو سپورٹ نہیں کرتا</string>
     <string name="qibla_aligned">خانہ کعبہ کی درست سمت میں</string>
     <string name="tasbeeh_mode">تسبیح کا موڈ</string>
     <string name="tap_to_increment">ذکر شمار کرنے کے لیے دانہ یا اسکرین چھوئیں</string>
@@ -362,7 +363,7 @@
     <!-- Onboarding Screen Localized Strings -->
     <string name="onboarding_title_1_tag">درست اور مقامی</string>
     <string name="onboarding_title_1">نماز کے اوقات جانیں</string>
-    <string name="onboarding_desc_1">آپ کے مقام، سورج کی پوزیشن اور فقہی ترجیحات کے عین مطابق روزانہ کا حسابی شیڈول۔</string>
+    <string name="onboarding_desc_1">آپ کے مقام اور فقہ کے مطابق روزانہ نماز کے اوقات</string>
 
     <string name="feature_no_ads_forever">ہمیشہ کے لیے اشتہارات سے پاک</string>
     <string name="feature_instant_load_times">فوری لوڈنگ کا وقت</string>
@@ -411,11 +412,11 @@
     <string name="calc_dubai_region">متحدہ عرب امارات، خلیجی ممالک</string>
     <string name="notif_prayer_time_title">%1$s کی نماز کا وقت (%2$s)</string>
     <string name="notif_prayer_time_body">%2$s میں اب %1$s کی نماز کا وقت ہو گیا ہے۔</string>
-    <string name="onboarding_title_2">اللہ کا ذکر / تسبیح</string>
-    <string name="onboarding_desc_2">اصلی اذکار، تسبیح کے دانوں اور ہدف کے ساتھ ڈیجیٹل تسبیح کاؤنٹر پر روزانہ ذکر کریں۔</string>
+    <string name="onboarding_title_2">روزانہ ذکر اور تسبیح</string>
+    <string name="onboarding_desc_2">اپنے روزانہ کے اذکار اور اہداف کو آسانی سے ٹریک کریں</string>
     <string name="onboarding_title_2_tag">ڈیجیٹل تسبیح اور ذکر</string>
-    <string name="onboarding_title_3">قبلہ اور رہنمائی</string>
-    <string name="onboarding_desc_3">درست کمپاس سے خانہ کعبہ کی سمت معلوم کریں، ساتھ ہی مسنون دعائیں اور اسلامی کیلنڈر۔</string>
+    <string name="onboarding_title_3">قبلہ تلاش کریں</string>
+    <string name="onboarding_desc_3">ریئل ٹائم کمپاس کے ساتھ خانہ کعبہ کی سمت جلدی معلوم کریں</string>
     <string name="onboarding_title_3_tag">قبلہ کمپاس اور دعائیں</string>
     <string name="continuing_with_plan_format">%1$s کے ساتھ جاری ہے...</string>
     <string name="terms_toast_message">شرائط و ضوابط: اشتہارات سے پاک خالص اسلامی ساتھی۔</string>

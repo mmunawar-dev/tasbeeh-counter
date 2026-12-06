@@ -47,6 +47,19 @@ import kotlin.math.cos
 import kotlin.math.sin
 
 /**
+ * Returns true if the device has a working compass sensor (magnetometer + rotation vector,
+ * or legacy orientation sensor).
+ */
+@Suppress("DEPRECATION")
+fun hasCompassSensor(context: Context): Boolean {
+  val sensorManager = context.getSystemService(Context.SENSOR_SERVICE) as? SensorManager ?: return false
+  val hasMagnetic = sensorManager.getDefaultSensor(Sensor.TYPE_MAGNETIC_FIELD) != null
+  val hasRotation = sensorManager.getDefaultSensor(Sensor.TYPE_ROTATION_VECTOR) != null
+  val hasOrientation = sensorManager.getDefaultSensor(Sensor.TYPE_ORIENTATION) != null
+  return (hasRotation && hasMagnetic) || hasOrientation
+}
+
+/**
  * Compass dial area (bezel, rotating rose, Qibla needle, phone indicator and center readout).
  * Hosts the live compass sensor and spring-smoothed heading. The surrounding screen chrome
  * lives in XML (fragment_qibla.xml) and is updated through [onHeadingChanged].
@@ -58,11 +71,16 @@ fun QiblaDial(
   onHeadingChanged: (smoothHeading: Float, relativeQiblaAngle: Float, isAligned: Boolean) -> Unit
 ) {
   val context = LocalContext.current
+  val compassSupported = remember(context) { hasCompassSensor(context) }
   var currentHeading by remember { mutableStateOf(0f) }
 
   // Listen to device compass sensor
-  DisposableEffect(Unit) {
+  DisposableEffect(compassSupported) {
+    if (!compassSupported) {
+      return@DisposableEffect onDispose {}
+    }
     val sensorManager = context.getSystemService(Context.SENSOR_SERVICE) as? SensorManager
+    @Suppress("DEPRECATION")
     val rotationSensor = sensorManager?.getDefaultSensor(Sensor.TYPE_ROTATION_VECTOR)
       ?: sensorManager?.getDefaultSensor(Sensor.TYPE_ORIENTATION)
 
@@ -100,10 +118,12 @@ fun QiblaDial(
 
   // Relative angle to the Kaaba from current phone orientation
   val relativeQiblaAngle = (qiblaBearingDegrees - smoothHeading + 360f) % 360f
-  val isAligned = relativeQiblaAngle in 356f..360f || relativeQiblaAngle in 0f..4f
+  val isAligned = compassSupported && (relativeQiblaAngle in 356f..360f || relativeQiblaAngle in 0f..4f)
 
-  LaunchedEffect(smoothHeading, qiblaBearingDegrees) {
-    onHeadingChanged(smoothHeading, relativeQiblaAngle, isAligned)
+  LaunchedEffect(compassSupported, smoothHeading, qiblaBearingDegrees) {
+    if (compassSupported) {
+      onHeadingChanged(smoothHeading, relativeQiblaAngle, isAligned)
+    }
   }
 
       // 3. Compass Visual Dial Area

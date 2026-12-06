@@ -100,6 +100,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Calibrate: Wave phone in a figure-8 motion away from magnets</string>
+    <string name="qibla_no_compass_sensor">Your device does not support the compass sensor</string>
     <string name="qibla_aligned">ALIGNED WITH HOLY KAABA</string>
     <string name="tasbeeh_mode">TASBEEH MODE</string>
     <string name="tap_to_increment">Tap bead, button, or screen to increment Dhikr</string>

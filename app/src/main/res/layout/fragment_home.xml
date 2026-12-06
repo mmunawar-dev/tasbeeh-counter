@@ -814,22 +814,23 @@
                             android:id="@+id/layoutCardTitle"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginHorizontal="@dimen/_7sdp"
+                            android:layout_marginHorizontal="@dimen/_5sdp"
                             android:layout_marginTop="@dimen/_5sdp">
 
                             <TextView
                                 android:id="@+id/txtAllahsName"
-                                android:layout_width="wrap_content"
+                                android:layout_width="0dp"
                                 android:layout_height="wrap_content"
-
+                                android:layout_marginEnd="@dimen/_4sdp"
+                                android:ellipsize="end"
                                 android:fontFamily="@font/montserrat_family"
+                                android:maxLines="1"
                                 android:text="@string/allahs_names_short"
                                 android:textColor="@color/card_allah_names_title"
-                                android:textSize="16sp"
+                                android:textSize="@dimen/_12sdp"
                                 android:textStyle="bold"
                                 app:layout_constraintBottom_toTopOf="@+id/txtAllahNameSubTitle"
                                 app:layout_constraintEnd_toStartOf="@id/arro1"
-                                app:layout_constraintHorizontal_chainStyle="spread_inside"
                                 app:layout_constraintStart_toStartOf="parent"
                                 app:layout_constraintTop_toTopOf="parent" />
 
@@ -841,7 +842,6 @@
                                 android:src="@drawable/arrow_forward"
                                 app:layout_constraintBottom_toBottomOf="parent"
                                 app:layout_constraintEnd_toEndOf="parent"
-                                app:layout_constraintStart_toEndOf="@id/txtAllahsName"
                                 app:layout_constraintTop_toTopOf="parent"
                                 app:tint="@color/card_allah_names_icon_tint" />
 
@@ -906,21 +906,23 @@
                             android:id="@+id/layoutCardTitleTasbeeh"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginHorizontal="@dimen/_7sdp"
+                            android:layout_marginHorizontal="@dimen/_5sdp"
                             android:layout_marginTop="@dimen/_5sdp">
 
                             <TextView
                                 android:id="@+id/txtTasbeehTitle"
-                                android:layout_width="wrap_content"
+                                android:layout_width="0dp"
                                 android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/_4sdp"
+                                android:ellipsize="end"
                                 android:fontFamily="@font/montserrat_family"
+                                android:maxLines="1"
                                 android:text="@string/tasbeeh_label"
                                 android:textColor="@color/card_tasbeeh_title"
-                                android:textSize="16sp"
+                                android:textSize="@dimen/_12sdp"
                                 android:textStyle="bold"
                                 app:layout_constraintBottom_toTopOf="@+id/tv_card_tasbeeh_subtitle"
                                 app:layout_constraintEnd_toStartOf="@id/arrowTasbeeh"
-                                app:layout_constraintHorizontal_chainStyle="spread_inside"
                                 app:layout_constraintStart_toStartOf="parent"
                                 app:layout_constraintTop_toTopOf="parent" />
 
@@ -932,7 +934,6 @@
                                 android:src="@drawable/arrow_forward"
                                 app:layout_constraintBottom_toBottomOf="parent"
                                 app:layout_constraintEnd_toEndOf="parent"
-                                app:layout_constraintStart_toEndOf="@id/txtTasbeehTitle"
                                 app:layout_constraintTop_toTopOf="parent"
                                 app:tint="@color/card_tasbeeh_icon_tint" />
 
@@ -1005,21 +1006,23 @@
                             android:id="@+id/layoutCardTitleQibla"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginHorizontal="@dimen/_7sdp"
+                            android:layout_marginHorizontal="@dimen/_5sdp"
                             android:layout_marginTop="@dimen/_5sdp">
 
                             <TextView
                                 android:id="@+id/txtQiblaTitle"
-                                android:layout_width="wrap_content"
+                                android:layout_width="0dp"
                                 android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/_4sdp"
+                                android:ellipsize="end"
                                 android:fontFamily="@font/montserrat_family"
+                                android:maxLines="1"
                                 android:text="@string/qibla_direction"
                                 android:textColor="@color/card_qibla_title"
-                                android:textSize="16sp"
+                                android:textSize="@dimen/_12sdp"
                                 android:textStyle="bold"
                                 app:layout_constraintBottom_toTopOf="@+id/tv_card_qibla_subtitle"
                                 app:layout_constraintEnd_toStartOf="@id/arrowQibla"
-                                app:layout_constraintHorizontal_chainStyle="spread_inside"
                                 app:layout_constraintStart_toStartOf="parent"
                                 app:layout_constraintTop_toTopOf="parent" />
 
@@ -1031,7 +1034,6 @@
                                 android:src="@drawable/arrow_forward"
                                 app:layout_constraintBottom_toBottomOf="parent"
                                 app:layout_constraintEnd_toEndOf="parent"
-                                app:layout_constraintStart_toEndOf="@id/txtQiblaTitle"
                                 app:layout_constraintTop_toTopOf="parent"
                                 app:tint="@color/card_qibla_icon_tint" />
 
@@ -1103,21 +1105,23 @@
                             android:id="@+id/layoutCardTitleDuas"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:layout_marginHorizontal="@dimen/_7sdp"
+                            android:layout_marginHorizontal="@dimen/_5sdp"
                             android:layout_marginTop="@dimen/_5sdp">
 
                             <TextView
                                 android:id="@+id/txtDuasTitle"
-                                android:layout_width="wrap_content"
+                                android:layout_width="0dp"
                                 android:layout_height="wrap_content"
+                                android:layout_marginEnd="@dimen/_4sdp"
+                                android:ellipsize="end"
                                 android:fontFamily="@font/montserrat_family"
+                                android:maxLines="1"
                                 android:text="@string/duas_label"
                                 android:textColor="@color/card_duas_title"
-                                android:textSize="16sp"
+                                android:textSize="@dimen/_12sdp"
                                 android:textStyle="bold"
                                 app:layout_constraintBottom_toTopOf="@+id/txtDuasSubTitle"
                                 app:layout_constraintEnd_toStartOf="@id/arrowDuas"
-                                app:layout_constraintHorizontal_chainStyle="spread_inside"
                                 app:layout_constraintStart_toStartOf="parent"
                                 app:layout_constraintTop_toTopOf="parent" />
 
@@ -1129,7 +1133,6 @@
                                 android:src="@drawable/arrow_forward"
                                 app:layout_constraintBottom_toBottomOf="parent"
                                 app:layout_constraintEnd_toEndOf="parent"
-                                app:layout_constraintStart_toEndOf="@id/txtDuasTitle"
                                 app:layout_constraintTop_toTopOf="parent"
                                 app:tint="@color/card_duas_icon_tint" />
 

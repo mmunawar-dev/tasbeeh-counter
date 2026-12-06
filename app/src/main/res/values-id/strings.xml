@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Kalibrasi: Gerakkan ponsel membentuk angka 8 jauh dari magnet</string>
+    <string name="qibla_no_compass_sensor">Perangkat Anda tidak mendukung sensor kompas</string>
     <string name="qibla_aligned">SEJAJAR DENGAN KA\ BAH SUCI</string>
     <string name="tasbeeh_mode">MODE TASBIH</string>
     <string name="tap_to_increment">Ketuk butiran, tombol, atau layar untuk menambah dzikir</string>
@@ -354,7 +355,7 @@
     <string name="btn_go_lifetime">PILIH SEUMUR HIDUP</string>
     <string name="onboarding_title_1_tag">AKURAT &amp; TERLOKALISASI</string>
     <string name="onboarding_title_1">Ketahui Waktu Sholat</string>
-    <string name="onboarding_desc_1">Jadwal sholat harian yang akurat dihitung tepat untuk lokasi, posisi matahari, dan preferensi fiqih Anda.</string>
+    <string name="onboarding_desc_1">Waktu sholat harian sesuai lokasi dan fikih Anda</string>
     <string name="error_no_browser">Perangkat tidak memiliki browser</string>
     <string name="rate_dialog_title">Nilai Aplikasi Kami</string>
     <string name="rate_dialog_subtitle">Ketuk bintang untuk menilai kami di Google Play. Masukan Anda membantu kami berkembang!</string>
@@ -389,11 +390,11 @@
     <string name="calc_dubai_region">UEA, Negara-negara Teluk</string>
     <string name="notif_prayer_time_title">Waktu Sholat %1$s (%2$s)</string>
     <string name="notif_prayer_time_body">Sekarang waktunya sholat %1$s di %2$s.</string>
-    <string name="onboarding_title_2">Mengingat Allah / Tasbih</string>
-    <string name="onboarding_desc_2">Lakukan zikir harian Anda dengan penghitung Tasbih digital yang dilengkapi preset autentik dan pelacakan target.</string>
+    <string name="onboarding_title_2">Zikir &amp; Tasbih Harian</string>
+    <string name="onboarding_desc_2">Pantau zikir harian dan target Anda dengan mudah</string>
     <string name="onboarding_title_2_tag">TASBIH DIGITAL &amp; ZIKIR</string>
-    <string name="onboarding_title_3">Kiblat &amp; Panduan</string>
-    <string name="onboarding_desc_3">Temukan arah pasti Kakbah Suci dengan kompas akurat, ditambah doa harian dan kalender Islam.</string>
+    <string name="onboarding_title_3">Temukan Kiblat</string>
+    <string name="onboarding_desc_3">Temukan arah Kakbah dengan cepat melalui kompas real-time</string>
     <string name="onboarding_title_3_tag">KOMPAS KIBLAT &amp; DOA</string>
     <string name="continuing_with_plan_format">Melanjutkan dengan %1$s...</string>
     <string name="terms_toast_message">Syarat &amp; Ketentuan: Pendamping Islami murni bebas iklan.</string>

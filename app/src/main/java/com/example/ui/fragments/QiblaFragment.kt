@@ -25,6 +25,7 @@ import com.example.model.CompassStyle
 import com.example.model.ThemeMode
 import com.example.ui.navigation.navigateWithSlide
 import com.example.ui.screens.QiblaDial
+import com.example.ui.screens.hasCompassSensor
 import com.example.ui.theme.SakinahTheme
 import com.example.viewmodel.SakinahViewModel
 import kotlinx.coroutines.flow.collectLatest
@@ -78,9 +79,14 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
       // Location update is already published to viewModel.uiState
     }
 
+    val compassSupported = hasCompassSensor(requireContext())
     buildStyleChips()
-    setupDial()
-    showRotateHint(0f, false, force = true)
+    setupDial(compassSupported)
+    if (compassSupported) {
+      showRotateHint(0f, false, force = true)
+    } else {
+      showUnsupportedSensorState()
+    }
 
     viewLifecycleOwner.lifecycleScope.launch {
       viewModel.uiState.collectLatest { state ->
@@ -128,7 +134,7 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
     }
   }
 
-  private fun setupDial() {
+  private fun setupDial(compassSupported: Boolean) {
     binding.composeQiblaDial.apply {
       setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
       setContent {
@@ -143,12 +149,24 @@ class QiblaFragment : BaseFragment<FragmentQiblaBinding>(FragmentQiblaBinding::i
             qiblaBearingDegrees = uiState.qiblaBearingDegrees,
             selectedStyle = uiState.selectedCompassStyle,
             onHeadingChanged = { _, relativeQiblaAngle, isAligned ->
-              showRotateHint(relativeQiblaAngle, isAligned, force = false)
+              if (compassSupported) {
+                showRotateHint(relativeQiblaAngle, isAligned, force = false)
+              }
             }
           )
         }
       }
     }
+  }
+
+  private fun showUnsupportedSensorState() {
+    if (!isBindingAvailable) return
+    val b = binding
+    b.tvStyleActiveBadge?.visibility = View.GONE
+    b.llQiblaAligned.visibility = View.GONE
+    b.llQiblaRotate.visibility = View.VISIBLE
+    b.tvQiblaRotate.text = getString(R.string.qibla_no_compass_sensor)
+    b.tvQiblaCalibrating.visibility = View.GONE
   }
 
   private fun showRotateHint(relativeQiblaAngle: Float, isAligned: Boolean, force: Boolean) {

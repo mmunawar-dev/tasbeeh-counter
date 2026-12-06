@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">Калибровка: Повращайте телефон «восьмёркой» вдали от магнитов</string>
+    <string name="qibla_no_compass_sensor">Ваше устройство не поддерживает датчик компаса</string>
     <string name="qibla_aligned">НАПРАВЛЕНО НА СВЯЩЕННУЮ КААБУ</string>
     <string name="tasbeeh_mode">РЕЖИМ ТАСБИХА</string>
     <string name="tap_to_increment">Коснитесь бусины или экрана для счёта</string>
@@ -348,7 +349,7 @@
     <string name="btn_go_lifetime">ВЫБРАТЬ ПОЖИЗНЕННЫЙ</string>
     <string name="onboarding_title_1_tag">ТОЧНЫЙ И ЛОКАЛИЗОВАННЫЙ</string>
     <string name="onboarding_title_1">Узнайте Время Намаза</string>
-    <string name="onboarding_desc_1">Точное ежедневное расписание намазов, рассчитанное для вашего местоположения, положения солнца и предпочтений фикха.</string>
+    <string name="onboarding_desc_1">Ежедневное время намаза для вашего местоположения и фикха</string>
     <string name="error_no_browser">На устройстве нет браузера</string>
     <string name="rate_dialog_title">Оцените наше приложение</string>
     <string name="rate_dialog_subtitle">Нажмите на звёзды, чтобы оценить нас в Google Play. Ваш отзыв помогает нам улучшаться!</string>
@@ -383,11 +384,11 @@
     <string name="calc_dubai_region">ОАЭ, страны Персидского залива</string>
     <string name="notif_prayer_time_title">Время намаза %1$s (%2$s)</string>
     <string name="notif_prayer_time_body">Наступило время намаза %1$s в городе %2$s.</string>
-    <string name="onboarding_title_2">Поминайте Аллаха / Тасбих</string>
-    <string name="onboarding_desc_2">Совершайте ежедневный зикр с цифровым счётчиком тасбих, готовыми пресетами и отслеживанием целей.</string>
+    <string name="onboarding_title_2">Ежедневный Зикр и Тасбих</string>
+    <string name="onboarding_desc_2">Легко отслеживайте ежедневное поминание и цели</string>
     <string name="onboarding_title_2_tag">ЦИФРОВОЙ ТАСБИХ И ЗИКР</string>
-    <string name="onboarding_title_3">Кибла и руководство</string>
-    <string name="onboarding_desc_3">Найдите точное направление на Священную Каабу с помощью точного компаса, а также ежедневные дуа и исламский календарь.</string>
+    <string name="onboarding_title_3">Найдите Киблу</string>
+    <string name="onboarding_desc_3">Быстро найдите Каабу с помощью компаса в реальном времени</string>
     <string name="onboarding_title_3_tag">КОМПАС КИБЛЫ И ДУА</string>
     <string name="continuing_with_plan_format">Продолжение с %1$s...</string>
     <string name="terms_toast_message">Условия использования: исламский спутник без рекламы.</string>

@@ -18,17 +18,17 @@ class OnboardingAdapter : RecyclerView.Adapter<OnboardingAdapter.OnboardingViewH
 
   val pages = listOf(
     OnboardingItem(
-      imageRes = R.drawable.img_prayer_real_1791484687970,
+      imageRes = R.drawable.onboarding_1,
       descriptionRes = R.string.onboarding_desc_1,
       subtitlePillRes = R.string.onboarding_title_1_tag
     ),
     OnboardingItem(
-      imageRes = R.drawable.img_tasbeeh_real_1791484707858,
+      imageRes = R.drawable.onboarding_2,
       descriptionRes = R.string.onboarding_desc_2,
       subtitlePillRes = R.string.onboarding_title_2_tag
     ),
     OnboardingItem(
-      imageRes = R.drawable.img_qibla_real_1791484726025,
+      imageRes = R.drawable.onboarding_3,
       descriptionRes = R.string.onboarding_desc_3,
       subtitlePillRes = R.string.onboarding_title_3_tag
     )

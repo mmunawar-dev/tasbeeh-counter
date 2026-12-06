@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">ক্যালিব্রেট: ফোনটিকে ৮ আকারে ঘোরান</string>
+    <string name="qibla_no_compass_sensor">আপনার ডিভাইস কম্পাস সেন্সর সমর্থন করে না</string>
     <string name="qibla_aligned">পবিত্র কাবার দিকে সঠিকভাবে নির্দেশিত</string>
     <string name="tasbeeh_mode">তাসবীহ মোড</string>
     <string name="tap_to_increment">যিকির বৃদ্ধি করতে স্ক্রিন বা বোতাম স্পর্শ করুন</string>
@@ -354,7 +355,7 @@
     <string name="btn_go_lifetime">আজীবন নির্বাচন করুন</string>
     <string name="onboarding_title_1_tag">সঠিক ও স্থানীয়করণ</string>
     <string name="onboarding_title_1">নামাজের সময় জানুন</string>
-    <string name="onboarding_desc_1">আপনার অবস্থান, সূর্যের অবস্থান এবং ফিকহ পছন্দ অনুযায়ী সঠিকভাবে হিসাব করা দৈনিক নামাজের সময়সূচী।</string>
+    <string name="onboarding_desc_1">আপনার অবস্থান ও ফিকহ অনুযায়ী দৈনিক নামাজের সময়</string>
     <string name="error_no_browser">ডিভাইসে ব্রাউজার নেই</string>
     <string name="rate_dialog_title">আমাদের অ্যাপ রেট করুন</string>
     <string name="rate_dialog_subtitle">Google Play-তে আমাদের রেট করতে তারায় ট্যাপ করুন। আপনার মতামত আমাদের উন্নত হতে সাহায্য করে!</string>
@@ -389,11 +390,11 @@
     <string name="calc_dubai_region">সংযুক্ত আরব আমিরাত, উপসাগরীয় দেশসমূহ</string>
     <string name="notif_prayer_time_title">%1$s নামাজের সময় (%2$s)</string>
     <string name="notif_prayer_time_body">%2$s-এ এখন %1$s নামাজের সময় হয়েছে।</string>
-    <string name="onboarding_title_2">আল্লাহকে স্মরণ / তাসবিহ</string>
-    <string name="onboarding_desc_2">অথেনটিক প্রিসেট, পুঁতি মোড এবং লক্ষ্য ট্র্যাকিং সহ ডিজিটাল তাসবিহ কাউন্টারে আপনার দৈনিক জিকর করুন।</string>
+    <string name="onboarding_title_2">দৈনিক জিকির ও তাসবিহ</string>
+    <string name="onboarding_desc_2">সহজেই আপনার দৈনিক জিকির ও লক্ষ্য অনুসরণ করুন</string>
     <string name="onboarding_title_2_tag">ডিজিটাল তাসবিহ ও জিকর</string>
-    <string name="onboarding_title_3">কিবলা ও দিকনির্দেশনা</string>
-    <string name="onboarding_desc_3">নির্ভুল কম্পাস দিয়ে পবিত্র কাবার সঠিক দিক খুঁজুন, সাথে দৈনন্দিন দোয়া ও ইসলামি ক্যালেন্ডার।</string>
+    <string name="onboarding_title_3">কিবলা খুঁজুন</string>
+    <string name="onboarding_desc_3">রিয়েল-টাইম কম্পাসের মাধ্যমে দ্রুত কাবা খুঁজুন</string>
     <string name="onboarding_title_3_tag">কিবলা কম্পাস ও দোয়া</string>
     <string name="continuing_with_plan_format">%1$s দিয়ে এগিয়ে যাচ্ছি...</string>
     <string name="terms_toast_message">শর্তাবলী: বিজ্ঞাপনমুক্ত খাঁটি ইসলামিক সঙ্গী।</string>

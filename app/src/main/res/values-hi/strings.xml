@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">कैलिब्रेट: फोन को 8 के आकार में घुमाएं</string>
+    <string name="qibla_no_compass_sensor">आपका डिवाइस कम्पास सेंसर को सपोर्ट नहीं करता है</string>
     <string name="qibla_aligned">पवित्र काबा की दिशा में संरेखित</string>
     <string name="tasbeeh_mode">तस्बीह मोड</string>
     <string name="tap_to_increment">गिनती बढ़ाने के लिए स्क्रीन या बटन दबाएं</string>
@@ -354,7 +355,7 @@
     <string name="btn_go_lifetime">आजीवन चुनें</string>
     <string name="onboarding_title_1_tag">सटीक और स्थानीय</string>
     <string name="onboarding_title_1">नमाज़ का समय जानें</string>
-    <string name="onboarding_desc_1">आपके स्थान, सूर्य की स्थिति और फिक्ह प्राथमिकताओं के अनुसार सटीक दैनिक नमाज़ तालिका।</string>
+    <string name="onboarding_desc_1">आपके स्थान और फ़िक़्ह के अनुसार दैनिक नमाज़ का समय</string>
     <string name="error_no_browser">डिवाइस में ब्राउज़र नहीं है</string>
     <string name="rate_dialog_title">हमारी ऐप रेट करें</string>
     <string name="rate_dialog_subtitle">Google Play पर हमें रेट करने के लिए स्टार टैप करें। आपकी प्रतिक्रिया हमें सुधारने में मदद करती है!</string>
@@ -389,11 +390,11 @@
     <string name="calc_dubai_region">यूएई, खाड़ी देश</string>
     <string name="notif_prayer_time_title">%1$s नमाज़ का समय (%2$s)</string>
     <string name="notif_prayer_time_body">%2$s में अब %1$s की नमाज़ का समय हो गया है।</string>
-    <string name="onboarding_title_2">अल्लाह को याद करें / तस्बीह</string>
-    <string name="onboarding_desc_2">प्रामाणिक प्रीसेट, मनका मोड और लक्ष्य ट्रैकिंग वाले डिजिटल तस्बीह काउंटर के साथ अपना दैनिक ज़िक्र करें।</string>
+    <string name="onboarding_title_2">दैनिक ज़िक्र और तस्बीह</string>
+    <string name="onboarding_desc_2">अपने दैनिक ज़िक्र और लक्ष्यों को आसानी से ट्रैक करें</string>
     <string name="onboarding_title_2_tag">डिजिटल तस्बीह और ज़िक्र</string>
-    <string name="onboarding_title_3">क़िबला और मार्गदर्शन</string>
-    <string name="onboarding_desc_3">सटीक कम्पास से पवित्र काबा की सही दिशा खोजें, साथ ही दैनिक दुआएं और इस्लामी कैलेंडर।</string>
+    <string name="onboarding_title_3">क़िबला खोजें</string>
+    <string name="onboarding_desc_3">रीयल-टाइम कम्पास से काबा की दिशा तुरंत खोजें</string>
     <string name="onboarding_title_3_tag">क़िबला कम्पास और दुआएं</string>
     <string name="continuing_with_plan_format">%1$s के साथ जारी...</string>
     <string name="terms_toast_message">नियम और शर्तें: विज्ञापन-मुक्त शुद्ध इस्लामी साथी।</string>

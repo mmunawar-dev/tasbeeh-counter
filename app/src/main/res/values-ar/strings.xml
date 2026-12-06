@@ -90,6 +90,7 @@
 
     <!-- Qibla & Tasbeeh -->
     <string name="qibla_calibrating">المعايرة: حرك الهاتف على شكل رقم 8 بعيداً عن المعادن</string>
+    <string name="qibla_no_compass_sensor">جهازك لا يدعم مستشعر البوصلة</string>
     <string name="qibla_aligned">في اتجاه الكعبة المشرفة</string>
     <string name="tasbeeh_mode">نمط التسبيح</string>
     <string name="tap_to_increment">المس الخرزة أو الشاشة لزيادة التسبيح</string>
@@ -368,7 +369,7 @@
     <!-- Onboarding -->
     <string name="onboarding_title_1_tag">دقيق ومحلي</string>
     <string name="onboarding_title_1">اعرف مواقيت الصلاة</string>
-    <string name="onboarding_desc_1">جدول صلاة يومي دقيق محسوب بدقة لموقعك وموضع الشمس وتفضيلاتك الفقهية.</string>
+    <string name="onboarding_desc_1">مواقيت صلاة يومية حسب موقعك ومذهبك الفقهي</string>
     <!-- Misc -->
     <string name="error_no_browser">الجهاز لا يحتوي على متصفح</string>
     <string name="rate_dialog_title">قيّم تطبيقنا</string>
@@ -402,11 +403,11 @@
     <string name="calc_dubai_region">الإمارات، دول الخليج</string>
     <string name="notif_prayer_time_title">وقت صلاة %1$s (%2$s)</string>
     <string name="notif_prayer_time_body">حان الآن موعد صلاة %1$s في %2$s.</string>
-    <string name="onboarding_title_2">اذكر الله / التسبيح</string>
-    <string name="onboarding_desc_2">أدِّ أذكارك اليومية بمسبحة رقمية تضم أذكاراً مأثورة وأنماطاً تفاعلية وتتبعاً للأهداف.</string>
+    <string name="onboarding_title_2">الذكر اليومي والتسبيح</string>
+    <string name="onboarding_desc_2">تابع أذكارك اليومية وأهدافك بكل سهولة</string>
     <string name="onboarding_title_2_tag">المسبحة الرقمية والذكر</string>
-    <string name="onboarding_title_3">القبلة والهداية</string>
-    <string name="onboarding_desc_3">اعرف الاتجاه الدقيق للكعبة المشرفة ببوصلة دقيقة، مع الأدعية اليومية والتقويم الهجري.</string>
+    <string name="onboarding_title_3">تحديد القبلة</string>
+    <string name="onboarding_desc_3">حدّد اتجاه الكعبة بسرعة ببوصلة فورية</string>
     <string name="onboarding_title_3_tag">بوصلة القبلة والأدعية</string>
     <string name="continuing_with_plan_format">المتابعة مع %1$s...</string>
     <string name="terms_toast_message">الشروط والأحكام: رفيق إسلامي نقي خالٍ من الإعلانات.</string>
